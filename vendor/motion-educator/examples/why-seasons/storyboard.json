@@ -1,0 +1,7662 @@
+{
+  "title": "Why do we have seasons?",
+  "question": "Why do we have seasons?",
+  "audience": "Curious viewers from about twelve up, anywhere in the world. They know the Earth goes round the Sun once a year; many believe summer is when the Earth is nearer the Sun.",
+  "promise": "Seasons come from the tilt of the Earth's axis, not from its distance to the Sun: the half of the Earth leaning toward the Sun gets steeper, more concentrated sunlight and longer days, and that is its summer.",
+  "language": "en",
+  "format": "1920x1080",
+  "duration": 56.512,
+  "fps": 60,
+  "poster": 17.5,
+  "captions": "pill",
+  "look": {
+    "accent": "#ffb43a",
+    "accent2": "#5fb0ff",
+    "mood": "A dark graphite stage. Amber is sunlight and summer, cool blue is winter, and they keep those meanings all film. The stage's light sits where the Sun is: left of the January Earth, right of the June Earth, high for the steep beam, low and blue for the December one. The Earth is the real globe from NASA's maps; the diagrams are thin glowing lines; panels are glass, headings are metal."
+  },
+  "music": {
+    "track": "Xceed Thru Johann (Mixkit 556)",
+    "bpm": 86,
+    "beat": 0.697674,
+    "offset": 0,
+    "start": 0.679,
+    "note": "A calm pulse with no lead melody, at -18 LUFS: the film has no voice, so the bed carries it. Starting 0.679 s in puts a beat on frame 0, and every shot is a whole number of beats long, so every cut is on the grid."
+  },
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "The Earth's axis is tilted 23.44 degrees from the upright of its orbit (its obliquity); the film shows 23.4°.",
+      "source": "NASA Goddard, Earth Fact Sheet (obliquity to orbit 23.44 deg); IAU value 23.4393 deg for epoch J2000"
+    },
+    {
+      "id": "f2",
+      "claim": "The Earth is closest to the Sun (perihelion, 147.1 million km) in early January, about 3 January, and farthest (aphelion, 152.1 million km) in early July, about 4 July. The difference is 5.0 million km: 5.0 / 152.1 = 3.3%.",
+      "source": "NASA Goddard, Earth Fact Sheet (perihelion 147.095, aphelion 152.100 million km); NASA Science, Milankovitch (Orbital) Cycles (perihelion on or about 3 January, aphelion about 4 July)"
+    },
+    {
+      "id": "f3",
+      "claim": "The Earth's orbit is nearly a circle: its eccentricity is 0.0167, so the Sun sits 1.67% of the orbit's half-width off its centre. The film's orbit is a circle seen at an angle, with the Sun offset by that amount; (1 - 0.0167) / (1 + 0.0167) = 0.967 = 147.1 / 152.1.",
+      "source": "NASA Goddard, Earth Fact Sheet (orbit eccentricity 0.0167)"
+    },
+    {
+      "id": "f4",
+      "claim": "The axis keeps pointing in the same direction in space all year (toward Polaris), so the northern half leans toward the Sun around the June solstice (20-21 June) and away from it around the December solstice (21-22 December). The slow 26,000-year drift of the axis is left out.",
+      "source": "NASA Space Place, What Causes the Seasons?; NOAA SciJinks, What Causes the Seasons?"
+    },
+    {
+      "id": "f5",
+      "claim": "Seasons are opposite in the two hemispheres: June to August is summer in the north and winter in the south, December to February the reverse. In early January the north is in winter.",
+      "source": "NASA Space Place, What Causes the Seasons?; NOAA National Weather Service, The Seasons, the Equinox and the Solstices"
+    },
+    {
+      "id": "f6",
+      "claim": "At 40 degrees north the noon Sun stands 90 - 40 + 23.44 = 73.44 degrees above the horizon at the June solstice and 90 - 40 - 23.44 = 26.56 degrees at the December solstice.",
+      "source": "Arithmetic from f1 (noon height = 90 - latitude + the Sun's declination); NOAA Global Monitoring Laboratory, Solar Calculator"
+    },
+    {
+      "id": "f7",
+      "claim": "A beam of sunlight of a given width covers ground in proportion to 1 / sin(the Sun's height): 1 / sin 73.44 = 1.043 widths in June, 1 / sin 26.56 = 2.236 widths in December, so 2.236 / 1.043 = 2.14 times the ground (captioned 'twice', shown as 2.1x). The light on each square metre falls in the same ratio. This is at noon at 40 N, ignoring the extra air the low beam crosses.",
+      "source": "Lambert's cosine law; arithmetic from f6; NASA Earth Observatory, Climate and Earth's Energy Budget (sunlight at a low angle is spread over more surface)"
+    },
+    {
+      "id": "f8",
+      "claim": "At 40 degrees north the longest day has 15 h 02 min of daylight and the shortest 9 h 20 min (captioned 'about nine hours of daylight, not fifteen'). The drawn paths use the Sun's height = asin(sin 40 sin d + cos 40 cos d cos(15 (t - 12))) with d = +23.44 and -23.44 degrees.",
+      "source": "U.S. Naval Observatory, Astronomical Applications: Comparative Lengths of Days and Nights (40 N: 15h02m, 9h20m)"
+    }
+  ],
+  "acts": [
+    {
+      "id": "hook",
+      "title": "Question",
+      "goal": "Ask the question in the viewer's own words, over the Earth and its leaning axis.",
+      "rail": false
+    },
+    {
+      "id": "distance",
+      "title": "Distance?",
+      "goal": "Meet the common guess head on: the Earth is closest to the Sun in the northern winter, so distance is not the cause."
+    },
+    {
+      "id": "tilt",
+      "title": "The tilt",
+      "goal": "Show what the tilt is, measure it, and show that the axis keeps its direction all year."
+    },
+    {
+      "id": "sunlight",
+      "title": "Sunlight",
+      "goal": "The mechanism: leaning toward the Sun means steep, concentrated light and long days; leaning away means low, spread light and short days."
+    },
+    {
+      "id": "recap",
+      "title": "Recap",
+      "goal": "The three ideas in one frame, then the line to remember.",
+      "rail": false
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "act": "hook",
+      "type": "object3d",
+      "start": 0.0,
+      "end": 2.093,
+      "script": "Why do we have seasons?",
+      "teaches": "Asks the question the whole film answers, over the object the answer is about.",
+      "screen": "The real Earth (NASA maps) fills the right of the frame, centre (1420, 510), 600 px across, lit from the left, a thin amber axis through its poles leaning 23.4 degrees to the right. On the left the title in metal type, two lines, 'Why do we / have seasons?', with 'seasons?' in amber.",
+      "motion": "The Earth turns slowly about its leaning axis from frame 0. The title arrives letter by letter with the words and a sheen crosses it; at the end the title lifts away as the camera starts back.",
+      "carries": "The Earth and its axis, which shrink onto the orbit.",
+      "transition": "No cut: the title leaves upward and the camera pulls back from the Earth.",
+      "sound": "The bed from its first beat, low. A soft shimmer as light crosses the title, after the question.",
+      "check": "The question is spoken and readable inside two seconds; frame 0 already shows the lit Earth and its axis.",
+      "facts": [
+        "f1"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "Frame 0 is a finished picture: the Earth on the right, lit from the left, its axis drawn through it and leaning.",
+          "draw": [
+            {
+              "glow": [
+                470,
+                520,
+                430
+              ],
+              "colour": "orange"
+            },
+            {
+              "planet": [
+                1420,
+                510,
+                300
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                1255,
+                890,
+                1585,
+                130
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "label": [
+                520,
+                520
+              ],
+              "text": "(title arrives by letter)",
+              "size": 46,
+              "colour": "white"
+            },
+            {
+              "camera": "orbit"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "The question is on screen within the first second and the Earth keeps turning about its leaning axis.",
+          "draw": [
+            {
+              "glow": [
+                470,
+                520,
+                430
+              ],
+              "colour": "orange"
+            },
+            {
+              "planet": [
+                1420,
+                510,
+                300
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                1255,
+                890,
+                1585,
+                130
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "title": [
+                104,
+                470
+              ],
+              "text": "Why do we\nhave seasons?",
+              "size": 132,
+              "align": "start",
+              "accent": "seasons?"
+            },
+            {
+              "move": [
+                1340,
+                280,
+                1500,
+                280
+              ],
+              "text": "turns"
+            },
+            {
+              "cut": "no cut: camera pulls back"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "act": "distance",
+      "type": "wide",
+      "start": 2.093,
+      "end": 5.581,
+      "caption": "Is it because we're *closer* to the Sun?",
+      "teaches": "States the common belief, out loud, as the viewer's own guess.",
+      "screen": "The orbit seen from above and to one side: an ellipse 1280 px wide centred (960, 455), the Sun at its middle, the Earth (150 px) on the right of the orbit with its axis. A dashed amber line joins Sun and Earth; a chip under it reads 'closer = summer?'. Top right, small: 'the orbit is almost a circle, seen at an angle · sizes not to scale'. The chapter rail appears top left.",
+      "motion": "The Earth shrinks from the hero shot onto the orbit while the ellipse draws itself around the Sun. The dashed line grows from the Sun to the Earth as 'closer' is said and the chip pops in with 'summer'.",
+      "carries": "The orbit, the Sun, the Earth and the Sun-to-Earth line.",
+      "transition": "No cut: the dashed line turns solid as the Earth stops.",
+      "sound": "A soft whoosh for the pull back; a small pop when the chip lands, after the line.",
+      "check": "The orbit is a closed, even ellipse; the guess carries its question mark; the Earth's axis leans the same way as in the first shot.",
+      "facts": [
+        "f2"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "The camera pulls back: the Earth shrinks onto its orbit, the Sun arrives in the middle.",
+          "draw": [
+            {
+              "curve": [
+                [
+                  1600.0,
+                  455.0
+                ],
+                [
+                  1590.3,
+                  411.6
+                ],
+                [
+                  1561.4,
+                  369.5
+                ],
+                [
+                  1514.3,
+                  330.0
+                ],
+                [
+                  1450.3,
+                  294.3
+                ],
+                [
+                  1371.4,
+                  263.5
+                ],
+                [
+                  1280.0,
+                  238.5
+                ],
+                [
+                  1178.9,
+                  220.1
+                ],
+                [
+                  1071.1,
+                  208.8
+                ],
+                [
+                  960.0,
+                  205.0
+                ],
+                [
+                  848.9,
+                  208.8
+                ],
+                [
+                  741.1,
+                  220.1
+                ],
+                [
+                  640.0,
+                  238.5
+                ],
+                [
+                  548.6,
+                  263.5
+                ],
+                [
+                  469.7,
+                  294.3
+                ],
+                [
+                  405.7,
+                  330.0
+                ],
+                [
+                  358.6,
+                  369.5
+                ],
+                [
+                  329.7,
+                  411.6
+                ],
+                [
+                  320.0,
+                  455.0
+                ],
+                [
+                  329.7,
+                  498.4
+                ],
+                [
+                  358.6,
+                  540.5
+                ],
+                [
+                  405.7,
+                  580.0
+                ],
+                [
+                  469.7,
+                  615.7
+                ],
+                [
+                  548.6,
+                  646.5
+                ],
+                [
+                  640.0,
+                  671.5
+                ],
+                [
+                  741.1,
+                  689.9
+                ],
+                [
+                  848.9,
+                  701.2
+                ],
+                [
+                  960.0,
+                  705.0
+                ],
+                [
+                  1071.1,
+                  701.2
+                ],
+                [
+                  1178.9,
+                  689.9
+                ],
+                [
+                  1280.0,
+                  671.5
+                ],
+                [
+                  1371.4,
+                  646.5
+                ],
+                [
+                  1450.3,
+                  615.7
+                ],
+                [
+                  1514.3,
+                  580.0
+                ],
+                [
+                  1561.4,
+                  540.5
+                ],
+                [
+                  1590.3,
+                  498.4
+                ],
+                [
+                  1600.0,
+                  455.0
+                ]
+              ],
+              "colour": "white",
+              "width": 5
+            },
+            {
+              "sun": [
+                970,
+                454,
+                64
+              ]
+            },
+            {
+              "planet": [
+                1480,
+                560,
+                150
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                1392,
+                747,
+                1568,
+                373
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "camera": "pull"
+            }
+          ]
+        },
+        {
+          "at": 0.5,
+          "note": "The guess is drawn as a guess: a dashed line from Sun to Earth, labelled as the distance, with a question mark.",
+          "draw": [
+            {
+              "curve": [
+                [
+                  1600.0,
+                  455.0
+                ],
+                [
+                  1590.3,
+                  411.6
+                ],
+                [
+                  1561.4,
+                  369.5
+                ],
+                [
+                  1514.3,
+                  330.0
+                ],
+                [
+                  1450.3,
+                  294.3
+                ],
+                [
+                  1371.4,
+                  263.5
+                ],
+                [
+                  1280.0,
+                  238.5
+                ],
+                [
+                  1178.9,
+                  220.1
+                ],
+                [
+                  1071.1,
+                  208.8
+                ],
+                [
+                  960.0,
+                  205.0
+                ],
+                [
+                  848.9,
+                  208.8
+                ],
+                [
+                  741.1,
+                  220.1
+                ],
+                [
+                  640.0,
+                  238.5
+                ],
+                [
+                  548.6,
+                  263.5
+                ],
+                [
+                  469.7,
+                  294.3
+                ],
+                [
+                  405.7,
+                  330.0
+                ],
+                [
+                  358.6,
+                  369.5
+                ],
+                [
+                  329.7,
+                  411.6
+                ],
+                [
+                  320.0,
+                  455.0
+                ],
+                [
+                  329.7,
+                  498.4
+                ],
+                [
+                  358.6,
+                  540.5
+                ],
+                [
+                  405.7,
+                  580.0
+                ],
+                [
+                  469.7,
+                  615.7
+                ],
+                [
+                  548.6,
+                  646.5
+                ],
+                [
+                  640.0,
+                  671.5
+                ],
+                [
+                  741.1,
+                  689.9
+                ],
+                [
+                  848.9,
+                  701.2
+                ],
+                [
+                  960.0,
+                  705.0
+                ],
+                [
+                  1071.1,
+                  701.2
+                ],
+                [
+                  1178.9,
+                  689.9
+                ],
+                [
+                  1280.0,
+                  671.5
+                ],
+                [
+                  1371.4,
+                  646.5
+                ],
+                [
+                  1450.3,
+                  615.7
+                ],
+                [
+                  1514.3,
+                  580.0
+                ],
+                [
+                  1561.4,
+                  540.5
+                ],
+                [
+                  1590.3,
+                  498.4
+                ],
+                [
+                  1600.0,
+                  455.0
+                ]
+              ],
+              "colour": "white",
+              "width": 5
+            },
+            {
+              "sun": [
+                970,
+                454,
+                64
+              ]
+            },
+            {
+              "planet": [
+                1586.0,
+                507.0,
+                75
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                1542,
+                601,
+                1630,
+                413
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "line": [
+                1050,
+                462,
+                1496.0,
+                499.0
+              ],
+              "dashed": true,
+              "colour": "orange"
+            },
+            {
+              "chip": [
+                1090,
+                524
+              ],
+              "text": "closer = summer?"
+            },
+            {
+              "move": [
+                1680,
+                560,
+                1700,
+                470
+              ],
+              "text": "orbits"
+            },
+            {
+              "label": [
+                1340,
+                92
+              ],
+              "text": "almost a circle, seen at an angle · not to scale",
+              "size": 46,
+              "colour": "white"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "The Earth has travelled on along its orbit; the dashed distance line follows it.",
+          "draw": [
+            {
+              "curve": [
+                [
+                  1600.0,
+                  455.0
+                ],
+                [
+                  1590.3,
+                  411.6
+                ],
+                [
+                  1561.4,
+                  369.5
+                ],
+                [
+                  1514.3,
+                  330.0
+                ],
+                [
+                  1450.3,
+                  294.3
+                ],
+                [
+                  1371.4,
+                  263.5
+                ],
+                [
+                  1280.0,
+                  238.5
+                ],
+                [
+                  1178.9,
+                  220.1
+                ],
+                [
+                  1071.1,
+                  208.8
+                ],
+                [
+                  960.0,
+                  205.0
+                ],
+                [
+                  848.9,
+                  208.8
+                ],
+                [
+                  741.1,
+                  220.1
+                ],
+                [
+                  640.0,
+                  238.5
+                ],
+                [
+                  548.6,
+                  263.5
+                ],
+                [
+                  469.7,
+                  294.3
+                ],
+                [
+                  405.7,
+                  330.0
+                ],
+                [
+                  358.6,
+                  369.5
+                ],
+                [
+                  329.7,
+                  411.6
+                ],
+                [
+                  320.0,
+                  455.0
+                ],
+                [
+                  329.7,
+                  498.4
+                ],
+                [
+                  358.6,
+                  540.5
+                ],
+                [
+                  405.7,
+                  580.0
+                ],
+                [
+                  469.7,
+                  615.7
+                ],
+                [
+                  548.6,
+                  646.5
+                ],
+                [
+                  640.0,
+                  671.5
+                ],
+                [
+                  741.1,
+                  689.9
+                ],
+                [
+                  848.9,
+                  701.2
+                ],
+                [
+                  960.0,
+                  705.0
+                ],
+                [
+                  1071.1,
+                  701.2
+                ],
+                [
+                  1178.9,
+                  689.9
+                ],
+                [
+                  1280.0,
+                  671.5
+                ],
+                [
+                  1371.4,
+                  646.5
+                ],
+                [
+                  1450.3,
+                  615.7
+                ],
+                [
+                  1514.3,
+                  580.0
+                ],
+                [
+                  1561.4,
+                  540.5
+                ],
+                [
+                  1590.3,
+                  498.4
+                ],
+                [
+                  1600.0,
+                  455.0
+                ]
+              ],
+              "colour": "white",
+              "width": 5
+            },
+            {
+              "sun": [
+                970,
+                454,
+                64
+              ]
+            },
+            {
+              "planet": [
+                1600.0,
+                455.0,
+                75
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                1556,
+                549,
+                1644,
+                361
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "line": [
+                1050,
+                454,
+                1510.0,
+                455.0
+              ],
+              "dashed": true,
+              "colour": "orange"
+            },
+            {
+              "chip": [
+                1090,
+                524
+              ],
+              "text": "closer = summer?"
+            },
+            {
+              "label": [
+                1340,
+                92
+              ],
+              "text": "almost a circle, seen at an angle · not to scale",
+              "size": 46,
+              "colour": "white"
+            },
+            {
+              "cut": "the line becomes a measure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "act": "distance",
+      "type": "diagram",
+      "start": 5.581,
+      "end": 9.07,
+      "caption": "But we're closest in *early January,*",
+      "teaches": "The fact that breaks the belief: the Earth is nearest the Sun in early January.",
+      "screen": "Same orbit. The Earth sits at the closest point (13 degrees past the December position). A solid amber line from the Sun carries '147.1 million km' and a chip 'closest · early January'. Opposite, a ghost Earth on a dashed blue line carries '152.1 million km' and 'farthest · early July'. The Sun is drawn off the middle by the orbit's real eccentricity (1.67%), so the two lines are in the ratio of the two numbers.",
+      "motion": "On 'But' the dashed line turns solid and the near distance appears at its value with 'closest'; the far side's ghost, line and number follow as 'January' is said. Nothing counts up.",
+      "carries": "The January Earth, which the camera goes to.",
+      "transition": "The camera pushes in on the January Earth; the orbit and labels fall away.",
+      "sound": "A tick as the line locks into a measurement, just before the line starts.",
+      "check": "147.1 sits on the January side and 152.1 on the July side; the drawn lengths differ by about 3%, not more.",
+      "facts": [
+        "f2",
+        "f3"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "The Earth stops at its closest point; the dashed line turns solid and takes its value.",
+          "draw": [
+            {
+              "curve": [
+                [
+                  1600.0,
+                  455.0
+                ],
+                [
+                  1590.3,
+                  411.6
+                ],
+                [
+                  1561.4,
+                  369.5
+                ],
+                [
+                  1514.3,
+                  330.0
+                ],
+                [
+                  1450.3,
+                  294.3
+                ],
+                [
+                  1371.4,
+                  263.5
+                ],
+                [
+                  1280.0,
+                  238.5
+                ],
+                [
+                  1178.9,
+                  220.1
+                ],
+                [
+                  1071.1,
+                  208.8
+                ],
+                [
+                  960.0,
+                  205.0
+                ],
+                [
+                  848.9,
+                  208.8
+                ],
+                [
+                  741.1,
+                  220.1
+                ],
+                [
+                  640.0,
+                  238.5
+                ],
+                [
+                  548.6,
+                  263.5
+                ],
+                [
+                  469.7,
+                  294.3
+                ],
+                [
+                  405.7,
+                  330.0
+                ],
+                [
+                  358.6,
+                  369.5
+                ],
+                [
+                  329.7,
+                  411.6
+                ],
+                [
+                  320.0,
+                  455.0
+                ],
+                [
+                  329.7,
+                  498.4
+                ],
+                [
+                  358.6,
+                  540.5
+                ],
+                [
+                  405.7,
+                  580.0
+                ],
+                [
+                  469.7,
+                  615.7
+                ],
+                [
+                  548.6,
+                  646.5
+                ],
+                [
+                  640.0,
+                  671.5
+                ],
+                [
+                  741.1,
+                  689.9
+                ],
+                [
+                  848.9,
+                  701.2
+                ],
+                [
+                  960.0,
+                  705.0
+                ],
+                [
+                  1071.1,
+                  701.2
+                ],
+                [
+                  1178.9,
+                  689.9
+                ],
+                [
+                  1280.0,
+                  671.5
+                ],
+                [
+                  1371.4,
+                  646.5
+                ],
+                [
+                  1450.3,
+                  615.7
+                ],
+                [
+                  1514.3,
+                  580.0
+                ],
+                [
+                  1561.4,
+                  540.5
+                ],
+                [
+                  1590.3,
+                  498.4
+                ],
+                [
+                  1600.0,
+                  455.0
+                ]
+              ],
+              "colour": "white",
+              "width": 5
+            },
+            {
+              "sun": [
+                970,
+                454,
+                64
+              ]
+            },
+            {
+              "planet": [
+                1583.6,
+                398.8,
+                75
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                1539,
+                492,
+                1628,
+                305
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "line": [
+                1046,
+                448,
+                1497.6,
+                406.8
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "label": [
+                1270,
+                372
+              ],
+              "text": "147.1 million km",
+              "size": 50,
+              "colour": "orange"
+            },
+            {
+              "label": [
+                1340,
+                92
+              ],
+              "text": "almost a circle, seen at an angle · not to scale",
+              "size": 46,
+              "colour": "white"
+            }
+          ]
+        },
+        {
+          "at": 0.5,
+          "note": "Its label says when: early January. Across the orbit a ghost Earth marks the farthest point, in early July.",
+          "draw": [
+            {
+              "curve": [
+                [
+                  1600.0,
+                  455.0
+                ],
+                [
+                  1590.3,
+                  411.6
+                ],
+                [
+                  1561.4,
+                  369.5
+                ],
+                [
+                  1514.3,
+                  330.0
+                ],
+                [
+                  1450.3,
+                  294.3
+                ],
+                [
+                  1371.4,
+                  263.5
+                ],
+                [
+                  1280.0,
+                  238.5
+                ],
+                [
+                  1178.9,
+                  220.1
+                ],
+                [
+                  1071.1,
+                  208.8
+                ],
+                [
+                  960.0,
+                  205.0
+                ],
+                [
+                  848.9,
+                  208.8
+                ],
+                [
+                  741.1,
+                  220.1
+                ],
+                [
+                  640.0,
+                  238.5
+                ],
+                [
+                  548.6,
+                  263.5
+                ],
+                [
+                  469.7,
+                  294.3
+                ],
+                [
+                  405.7,
+                  330.0
+                ],
+                [
+                  358.6,
+                  369.5
+                ],
+                [
+                  329.7,
+                  411.6
+                ],
+                [
+                  320.0,
+                  455.0
+                ],
+                [
+                  329.7,
+                  498.4
+                ],
+                [
+                  358.6,
+                  540.5
+                ],
+                [
+                  405.7,
+                  580.0
+                ],
+                [
+                  469.7,
+                  615.7
+                ],
+                [
+                  548.6,
+                  646.5
+                ],
+                [
+                  640.0,
+                  671.5
+                ],
+                [
+                  741.1,
+                  689.9
+                ],
+                [
+                  848.9,
+                  701.2
+                ],
+                [
+                  960.0,
+                  705.0
+                ],
+                [
+                  1071.1,
+                  701.2
+                ],
+                [
+                  1178.9,
+                  689.9
+                ],
+                [
+                  1280.0,
+                  671.5
+                ],
+                [
+                  1371.4,
+                  646.5
+                ],
+                [
+                  1450.3,
+                  615.7
+                ],
+                [
+                  1514.3,
+                  580.0
+                ],
+                [
+                  1561.4,
+                  540.5
+                ],
+                [
+                  1590.3,
+                  498.4
+                ],
+                [
+                  1600.0,
+                  455.0
+                ]
+              ],
+              "colour": "white",
+              "width": 5
+            },
+            {
+              "sun": [
+                970,
+                454,
+                64
+              ]
+            },
+            {
+              "planet": [
+                1583.6,
+                398.8,
+                75
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                1539,
+                492,
+                1628,
+                305
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "line": [
+                1046,
+                448,
+                1497.6,
+                406.8
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "label": [
+                1270,
+                372
+              ],
+              "text": "147.1 million km",
+              "size": 50,
+              "colour": "orange"
+            },
+            {
+              "chip": [
+                1200,
+                142
+              ],
+              "text": "closest · early January"
+            },
+            {
+              "dot": [
+                336.4,
+                511.2,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "line": [
+                894,
+                460,
+                376.4,
+                507.2
+              ],
+              "colour": "blue",
+              "width": 5,
+              "dashed": true
+            },
+            {
+              "label": [
+                632,
+                556
+              ],
+              "text": "152.1 million km",
+              "size": 50,
+              "colour": "blue"
+            },
+            {
+              "chip": [
+                404,
+                388
+              ],
+              "text": "farthest · early July"
+            },
+            {
+              "label": [
+                1340,
+                92
+              ],
+              "text": "almost a circle, seen at an angle · not to scale",
+              "size": 46,
+              "colour": "white"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "Both distances are read at their values; the camera starts toward the January Earth.",
+          "draw": [
+            {
+              "curve": [
+                [
+                  1600.0,
+                  455.0
+                ],
+                [
+                  1590.3,
+                  411.6
+                ],
+                [
+                  1561.4,
+                  369.5
+                ],
+                [
+                  1514.3,
+                  330.0
+                ],
+                [
+                  1450.3,
+                  294.3
+                ],
+                [
+                  1371.4,
+                  263.5
+                ],
+                [
+                  1280.0,
+                  238.5
+                ],
+                [
+                  1178.9,
+                  220.1
+                ],
+                [
+                  1071.1,
+                  208.8
+                ],
+                [
+                  960.0,
+                  205.0
+                ],
+                [
+                  848.9,
+                  208.8
+                ],
+                [
+                  741.1,
+                  220.1
+                ],
+                [
+                  640.0,
+                  238.5
+                ],
+                [
+                  548.6,
+                  263.5
+                ],
+                [
+                  469.7,
+                  294.3
+                ],
+                [
+                  405.7,
+                  330.0
+                ],
+                [
+                  358.6,
+                  369.5
+                ],
+                [
+                  329.7,
+                  411.6
+                ],
+                [
+                  320.0,
+                  455.0
+                ],
+                [
+                  329.7,
+                  498.4
+                ],
+                [
+                  358.6,
+                  540.5
+                ],
+                [
+                  405.7,
+                  580.0
+                ],
+                [
+                  469.7,
+                  615.7
+                ],
+                [
+                  548.6,
+                  646.5
+                ],
+                [
+                  640.0,
+                  671.5
+                ],
+                [
+                  741.1,
+                  689.9
+                ],
+                [
+                  848.9,
+                  701.2
+                ],
+                [
+                  960.0,
+                  705.0
+                ],
+                [
+                  1071.1,
+                  701.2
+                ],
+                [
+                  1178.9,
+                  689.9
+                ],
+                [
+                  1280.0,
+                  671.5
+                ],
+                [
+                  1371.4,
+                  646.5
+                ],
+                [
+                  1450.3,
+                  615.7
+                ],
+                [
+                  1514.3,
+                  580.0
+                ],
+                [
+                  1561.4,
+                  540.5
+                ],
+                [
+                  1590.3,
+                  498.4
+                ],
+                [
+                  1600.0,
+                  455.0
+                ]
+              ],
+              "colour": "white",
+              "width": 5
+            },
+            {
+              "sun": [
+                970,
+                454,
+                64
+              ]
+            },
+            {
+              "planet": [
+                1583.6,
+                398.8,
+                75
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                1539,
+                492,
+                1628,
+                305
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "line": [
+                1046,
+                448,
+                1497.6,
+                406.8
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "label": [
+                1270,
+                372
+              ],
+              "text": "147.1 million km",
+              "size": 50,
+              "colour": "orange"
+            },
+            {
+              "chip": [
+                1200,
+                142
+              ],
+              "text": "closest · early January"
+            },
+            {
+              "dot": [
+                336.4,
+                511.2,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "label": [
+                632,
+                556
+              ],
+              "text": "152.1 million km",
+              "size": 50,
+              "colour": "blue"
+            },
+            {
+              "chip": [
+                404,
+                388
+              ],
+              "text": "farthest · early July"
+            },
+            {
+              "camera": "push"
+            },
+            {
+              "cut": "push in to the Earth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "act": "distance",
+      "type": "object3d",
+      "start": 9.07,
+      "end": 11.86,
+      "caption": "in the middle of *northern winter.*",
+      "teaches": "Closest to the Sun, and yet it is winter in the north: distance cannot be the cause.",
+      "screen": "The January Earth from the side, centre (1180, 450), 580 px across. Sunlight comes from the left as parallel rays; the axis leans to the right, away from the Sun, and the Arctic is in the dark. Chips: 'early January' top left; 'north: winter', in cool blue, beside the northern half. The stage turns cool blue.",
+      "motion": "A fast push in: the Earth grows from its place on the orbit to fill the right of the frame while the rays streak in from the left. 'north: winter' lands as 'winter' is said; the globe keeps turning.",
+      "carries": "The Earth, which dims behind the type and returns in s06.",
+      "transition": "A flash on the cut; the Earth dims behind the incoming type.",
+      "sound": "A whoosh for the push in, before the words.",
+      "check": "The lit side faces left; the axis leans right; the north polar cap is on the dark side; 'north: winter' points at the northern half.",
+      "facts": [
+        "f2",
+        "f5"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "The January Earth fills the right of the frame, seen from the side: sunlight comes from the left, the axis leans away from it.",
+          "draw": [
+            {
+              "glow": [
+                80,
+                450,
+                380
+              ],
+              "colour": "blue"
+            },
+            {
+              "arrow": [
+                60,
+                250,
+                850,
+                250
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                60,
+                350,
+                850,
+                350
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                60,
+                450,
+                850,
+                450
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                60,
+                550,
+                850,
+                550
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                60,
+                650,
+                850,
+                650
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "planet": [
+                1180,
+                450,
+                290
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                1021,
+                817,
+                1339,
+                83
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "chip": [
+                150,
+                150
+              ],
+              "text": "early January"
+            },
+            {
+              "camera": "push"
+            }
+          ]
+        },
+        {
+          "at": 0.5,
+          "note": "The rays have reached the globe: the day side faces left, and the north, tipped away, is in the dark.",
+          "draw": [
+            {
+              "glow": [
+                80,
+                450,
+                380
+              ],
+              "colour": "blue"
+            },
+            {
+              "arrow": [
+                60,
+                250,
+                850,
+                250
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                60,
+                350,
+                850,
+                350
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                60,
+                450,
+                850,
+                450
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                60,
+                550,
+                850,
+                550
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                60,
+                650,
+                850,
+                650
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "planet": [
+                1180,
+                450,
+                290
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                1021,
+                817,
+                1339,
+                83
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "chip": [
+                150,
+                150
+              ],
+              "text": "early January"
+            },
+            {
+              "move": [
+                1300,
+                120,
+                1420,
+                160
+              ],
+              "text": "north in the dark"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "The north, tipped away from the Sun, is labelled: winter. The top of the globe sits in the dark.",
+          "draw": [
+            {
+              "glow": [
+                80,
+                450,
+                380
+              ],
+              "colour": "blue"
+            },
+            {
+              "arrow": [
+                60,
+                250,
+                850,
+                250
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                60,
+                350,
+                850,
+                350
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                60,
+                450,
+                850,
+                450
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                60,
+                550,
+                850,
+                550
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                60,
+                650,
+                850,
+                650
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "planet": [
+                1180,
+                450,
+                290
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                1021,
+                817,
+                1339,
+                83
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "chip": [
+                150,
+                150
+              ],
+              "text": "early January"
+            },
+            {
+              "chip": [
+                1490,
+                190
+              ],
+              "text": "north: winter"
+            },
+            {
+              "line": [
+                1500,
+                270,
+                1330,
+                300
+              ],
+              "colour": "blue"
+            },
+            {
+              "cut": "flash: the answer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "act": "tilt",
+      "type": "type",
+      "start": 11.86,
+      "end": 13.953,
+      "script": "Not the distance.",
+      "teaches": "The turn, first half: the guess is dismissed.",
+      "screen": "One line of metal type, centred at y = 430: 'Not the distance.' Behind it the stage's floor and a warm amber light; nothing else. The second line's place below is empty.",
+      "motion": "A flash and a shock ring on the cut. 'Not the distance.' slams in (scale from 1.5, blur to sharp); the stage light settles; a slow push of 2%.",
+      "carries": "The line of type, which stays as the second line arrives under it.",
+      "transition": "No cut: the second line arrives under the first.",
+      "sound": "The film's first big hit on the cut.",
+      "check": "The line is readable for over a second before the second line arrives; nothing else is on screen.",
+      "facts": [
+        "f2"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "A flash; the first line slams in with the first sentence: the guess is dismissed in type.",
+          "draw": [
+            {
+              "glow": [
+                960,
+                520,
+                480
+              ],
+              "colour": "orange"
+            },
+            {
+              "title": [
+                960,
+                430
+              ],
+              "text": "Not the distance.",
+              "size": 150
+            },
+            {
+              "camera": "push"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "The first line holds alone, readable, on a slow push; the second line's place below it is still empty.",
+          "draw": [
+            {
+              "glow": [
+                960,
+                520,
+                480
+              ],
+              "colour": "orange"
+            },
+            {
+              "title": [
+                960,
+                430
+              ],
+              "text": "Not the distance.",
+              "size": 150
+            },
+            {
+              "camera": "push"
+            },
+            {
+              "cut": "no cut: the second line arrives"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s05b",
+      "act": "tilt",
+      "type": "type",
+      "start": 13.953,
+      "end": 16.047,
+      "script": "It's the tilt.",
+      "teaches": "The turn, second half: the answer is the tilt.",
+      "screen": "The same type, now two lines: 'Not the distance.' and 'It's the tilt.' The word 'tilt.' is amber and is itself set leaning 23.4 degrees.",
+      "motion": "'It's the tilt.' slams in under the first line; the accent word swings from upright to its 23.4 degree lean; a beat of stillness; a sheen crosses; then the type is thrown up.",
+      "carries": "The lean of the word, which becomes the lean of the axis.",
+      "transition": "The type lifts away fast with a vertical blur; the Earth is already arriving behind it.",
+      "sound": "A whoosh as the type is thrown up.",
+      "check": "The leaning word does not collide with the line above; the beat after it is held before the throw.",
+      "facts": [
+        "f1"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "With 'It's the tilt' the second line lands; its accent word leans by 23.4 degrees.",
+          "draw": [
+            {
+              "glow": [
+                960,
+                520,
+                480
+              ],
+              "colour": "orange"
+            },
+            {
+              "title": [
+                960,
+                430
+              ],
+              "text": "Not the distance.\nIt's the tilt.",
+              "size": 150,
+              "accent": "tilt."
+            },
+            {
+              "move": [
+                1250,
+                700,
+                1330,
+                560
+              ],
+              "text": "the word leans 23.4°"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "A beat of silence on the answer, then the type is thrown up and the Earth returns behind it.",
+          "draw": [
+            {
+              "glow": [
+                960,
+                520,
+                480
+              ],
+              "colour": "orange"
+            },
+            {
+              "title": [
+                960,
+                400
+              ],
+              "text": "Not the distance.\nIt's the tilt.",
+              "size": 150,
+              "accent": "tilt."
+            },
+            {
+              "move": [
+                1500,
+                300,
+                1500,
+                130
+              ],
+              "text": "type thrown up"
+            },
+            {
+              "cut": "whip up, the Earth returns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "act": "tilt",
+      "type": "object3d",
+      "start": 16.047,
+      "end": 18.837,
+      "caption": "Earth's axis leans *23.4 degrees,*",
+      "teaches": "What the tilt is: the angle between the Earth's axis and the upright of its orbit, 23.4 degrees.",
+      "screen": "The Earth exactly from the side, centre (700, 470), 540 px across, its equator ringed. A level line through it is the orbit's plane (chip on the left: 'orbit's plane'); a dashed white upright stands through the centre; the amber axis leans from it. An amber arc between upright and axis, 335 px from the centre. On the right '23.4°' in large amber numerals, under it 'the tilt of Earth's axis'.",
+      "motion": "The Earth arrives upright. As 'leans' is said the axis, and the globe with it, swings out to exactly 23.44 degrees and the arc opens with it; the number appears at its value with 'twenty-three'. The globe keeps spinning about the leaning axis.",
+      "carries": "The Earth with its axis, back onto the orbit.",
+      "transition": "The camera pulls back: the Earth shrinks onto the orbit.",
+      "sound": "A tick as the number locks, between the words.",
+      "check": "The angle drawn between the dashed upright and the axis measures 23.4 degrees; the number never shows another value.",
+      "facts": [
+        "f1"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "The Earth, large on the left, seen exactly from the side. A dashed upright stands through its centre; the orbit's plane runs level.",
+          "draw": [
+            {
+              "glow": [
+                1400,
+                300,
+                420
+              ],
+              "colour": "orange"
+            },
+            {
+              "line": [
+                100,
+                470,
+                1140,
+                470
+              ],
+              "colour": "white",
+              "width": 4
+            },
+            {
+              "planet": [
+                700,
+                470,
+                270
+              ]
+            },
+            {
+              "line": [
+                700,
+                80,
+                700,
+                860
+              ],
+              "dashed": true
+            },
+            {
+              "chip": [
+                130,
+                494
+              ],
+              "text": "orbit's plane"
+            },
+            {
+              "camera": "push"
+            }
+          ]
+        },
+        {
+          "at": 0.5,
+          "note": "The axis swings out from the upright to its true lean and the arc between them opens.",
+          "draw": [
+            {
+              "glow": [
+                1400,
+                300,
+                420
+              ],
+              "colour": "orange"
+            },
+            {
+              "line": [
+                100,
+                470,
+                1140,
+                470
+              ],
+              "colour": "white",
+              "width": 4
+            },
+            {
+              "planet": [
+                700,
+                470,
+                270
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                552,
+                812,
+                848,
+                128
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "line": [
+                700,
+                80,
+                700,
+                860
+              ],
+              "dashed": true
+            },
+            {
+              "curve": [
+                [
+                  700,
+                  135
+                ],
+                [
+                  735,
+                  137
+                ],
+                [
+                  770,
+                  142
+                ],
+                [
+                  804,
+                  151
+                ],
+                [
+                  833,
+                  163
+                ]
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "move": [
+                720,
+                110,
+                840,
+                120
+              ],
+              "text": "axis leans"
+            },
+            {
+              "chip": [
+                878,
+                92
+              ],
+              "text": "axis"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "The number stands at its value beside the arc, and the globe keeps spinning about the leaning axis.",
+          "draw": [
+            {
+              "glow": [
+                1400,
+                300,
+                420
+              ],
+              "colour": "orange"
+            },
+            {
+              "line": [
+                100,
+                470,
+                1140,
+                470
+              ],
+              "colour": "white",
+              "width": 4
+            },
+            {
+              "planet": [
+                700,
+                470,
+                270
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                552,
+                812,
+                848,
+                128
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "line": [
+                700,
+                80,
+                700,
+                860
+              ],
+              "dashed": true
+            },
+            {
+              "curve": [
+                [
+                  700,
+                  135
+                ],
+                [
+                  735,
+                  137
+                ],
+                [
+                  770,
+                  142
+                ],
+                [
+                  804,
+                  151
+                ],
+                [
+                  833,
+                  163
+                ]
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "chip": [
+                878,
+                92
+              ],
+              "text": "axis"
+            },
+            {
+              "number": [
+                1430,
+                420
+              ],
+              "text": "23.4°",
+              "size": 230,
+              "colour": "orange"
+            },
+            {
+              "label": [
+                1430,
+                500
+              ],
+              "text": "the tilt of Earth's axis",
+              "size": 50,
+              "colour": "ink"
+            },
+            {
+              "cut": "camera pulls back to the orbit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "act": "tilt",
+      "type": "wide",
+      "start": 18.837,
+      "end": 21.628,
+      "caption": "and points the *same way* all year.",
+      "teaches": "The axis keeps its direction in space as the Earth goes round the Sun.",
+      "screen": "The orbit view. The Earth travels from late winter (right) past March (far side) to June (left). At December, March, June and September a small marker stays: a disc with an amber axis line. All four axis lines are parallel. Chips name the four months; under the Sun, amber words: 'same direction, all year'.",
+      "motion": "The Earth runs at a steady rate to June, anticlockwise; the December marker is behind it, March's pops as it passes, September's is drawn ahead; the axis lines glow once together on 'same way'. The axis never turns.",
+      "carries": "The orbit with its four markers; the Earth at June.",
+      "transition": "The camera pushes in on the June Earth.",
+      "sound": "A soft whoosh for the pull back; a small tick as the last marker is left.",
+      "check": "The four axis lines are exactly parallel; June is on the left of the Sun and December on the right.",
+      "facts": [
+        "f4"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "Back on the orbit. The Earth leaves December and its axis mark stays behind.",
+          "draw": [
+            {
+              "curve": [
+                [
+                  1600.0,
+                  455.0
+                ],
+                [
+                  1590.3,
+                  411.6
+                ],
+                [
+                  1561.4,
+                  369.5
+                ],
+                [
+                  1514.3,
+                  330.0
+                ],
+                [
+                  1450.3,
+                  294.3
+                ],
+                [
+                  1371.4,
+                  263.5
+                ],
+                [
+                  1280.0,
+                  238.5
+                ],
+                [
+                  1178.9,
+                  220.1
+                ],
+                [
+                  1071.1,
+                  208.8
+                ],
+                [
+                  960.0,
+                  205.0
+                ],
+                [
+                  848.9,
+                  208.8
+                ],
+                [
+                  741.1,
+                  220.1
+                ],
+                [
+                  640.0,
+                  238.5
+                ],
+                [
+                  548.6,
+                  263.5
+                ],
+                [
+                  469.7,
+                  294.3
+                ],
+                [
+                  405.7,
+                  330.0
+                ],
+                [
+                  358.6,
+                  369.5
+                ],
+                [
+                  329.7,
+                  411.6
+                ],
+                [
+                  320.0,
+                  455.0
+                ],
+                [
+                  329.7,
+                  498.4
+                ],
+                [
+                  358.6,
+                  540.5
+                ],
+                [
+                  405.7,
+                  580.0
+                ],
+                [
+                  469.7,
+                  615.7
+                ],
+                [
+                  548.6,
+                  646.5
+                ],
+                [
+                  640.0,
+                  671.5
+                ],
+                [
+                  741.1,
+                  689.9
+                ],
+                [
+                  848.9,
+                  701.2
+                ],
+                [
+                  960.0,
+                  705.0
+                ],
+                [
+                  1071.1,
+                  701.2
+                ],
+                [
+                  1178.9,
+                  689.9
+                ],
+                [
+                  1280.0,
+                  671.5
+                ],
+                [
+                  1371.4,
+                  646.5
+                ],
+                [
+                  1450.3,
+                  615.7
+                ],
+                [
+                  1514.3,
+                  580.0
+                ],
+                [
+                  1561.4,
+                  540.5
+                ],
+                [
+                  1590.3,
+                  498.4
+                ],
+                [
+                  1600.0,
+                  455.0
+                ]
+              ],
+              "colour": "white",
+              "width": 5
+            },
+            {
+              "sun": [
+                970,
+                454,
+                64
+              ]
+            },
+            {
+              "planet": [
+                1540.0,
+                349.3,
+                70
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                1499,
+                437,
+                1581,
+                262
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "dot": [
+                1600.0,
+                455.0,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "line": [
+                1572,
+                515,
+                1628,
+                395
+              ],
+              "colour": "orange",
+              "width": 6
+            },
+            {
+              "chip": [
+                1480,
+                560
+              ],
+              "text": "December"
+            },
+            {
+              "move": [
+                1560,
+                330,
+                1380,
+                250
+              ],
+              "text": "orbits"
+            },
+            {
+              "camera": "pull"
+            }
+          ]
+        },
+        {
+          "at": 0.5,
+          "note": "March is passed; every mark the Earth leaves leans the same way.",
+          "draw": [
+            {
+              "curve": [
+                [
+                  1600.0,
+                  455.0
+                ],
+                [
+                  1590.3,
+                  411.6
+                ],
+                [
+                  1561.4,
+                  369.5
+                ],
+                [
+                  1514.3,
+                  330.0
+                ],
+                [
+                  1450.3,
+                  294.3
+                ],
+                [
+                  1371.4,
+                  263.5
+                ],
+                [
+                  1280.0,
+                  238.5
+                ],
+                [
+                  1178.9,
+                  220.1
+                ],
+                [
+                  1071.1,
+                  208.8
+                ],
+                [
+                  960.0,
+                  205.0
+                ],
+                [
+                  848.9,
+                  208.8
+                ],
+                [
+                  741.1,
+                  220.1
+                ],
+                [
+                  640.0,
+                  238.5
+                ],
+                [
+                  548.6,
+                  263.5
+                ],
+                [
+                  469.7,
+                  294.3
+                ],
+                [
+                  405.7,
+                  330.0
+                ],
+                [
+                  358.6,
+                  369.5
+                ],
+                [
+                  329.7,
+                  411.6
+                ],
+                [
+                  320.0,
+                  455.0
+                ],
+                [
+                  329.7,
+                  498.4
+                ],
+                [
+                  358.6,
+                  540.5
+                ],
+                [
+                  405.7,
+                  580.0
+                ],
+                [
+                  469.7,
+                  615.7
+                ],
+                [
+                  548.6,
+                  646.5
+                ],
+                [
+                  640.0,
+                  671.5
+                ],
+                [
+                  741.1,
+                  689.9
+                ],
+                [
+                  848.9,
+                  701.2
+                ],
+                [
+                  960.0,
+                  705.0
+                ],
+                [
+                  1071.1,
+                  701.2
+                ],
+                [
+                  1178.9,
+                  689.9
+                ],
+                [
+                  1280.0,
+                  671.5
+                ],
+                [
+                  1371.4,
+                  646.5
+                ],
+                [
+                  1450.3,
+                  615.7
+                ],
+                [
+                  1514.3,
+                  580.0
+                ],
+                [
+                  1561.4,
+                  540.5
+                ],
+                [
+                  1590.3,
+                  498.4
+                ],
+                [
+                  1600.0,
+                  455.0
+                ]
+              ],
+              "colour": "white",
+              "width": 5
+            },
+            {
+              "sun": [
+                970,
+                454,
+                64
+              ]
+            },
+            {
+              "dot": [
+                1600.0,
+                455.0,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "line": [
+                1572,
+                515,
+                1628,
+                395
+              ],
+              "colour": "orange",
+              "width": 6
+            },
+            {
+              "chip": [
+                1480,
+                560
+              ],
+              "text": "December"
+            },
+            {
+              "dot": [
+                960.0,
+                205.0,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "line": [
+                932,
+                265,
+                988,
+                145
+              ],
+              "colour": "orange",
+              "width": 6
+            },
+            {
+              "chip": [
+                1050,
+                150
+              ],
+              "text": "March"
+            },
+            {
+              "planet": [
+                469.7,
+                294.3,
+                70
+              ],
+              "light": "right"
+            },
+            {
+              "line": [
+                429,
+                382,
+                511,
+                207
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "move": [
+                600,
+                240,
+                430,
+                310
+              ],
+              "text": "orbits"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "Four marks, four parallel axes; the Earth arrives at June, on the left of the Sun.",
+          "draw": [
+            {
+              "curve": [
+                [
+                  1600.0,
+                  455.0
+                ],
+                [
+                  1590.3,
+                  411.6
+                ],
+                [
+                  1561.4,
+                  369.5
+                ],
+                [
+                  1514.3,
+                  330.0
+                ],
+                [
+                  1450.3,
+                  294.3
+                ],
+                [
+                  1371.4,
+                  263.5
+                ],
+                [
+                  1280.0,
+                  238.5
+                ],
+                [
+                  1178.9,
+                  220.1
+                ],
+                [
+                  1071.1,
+                  208.8
+                ],
+                [
+                  960.0,
+                  205.0
+                ],
+                [
+                  848.9,
+                  208.8
+                ],
+                [
+                  741.1,
+                  220.1
+                ],
+                [
+                  640.0,
+                  238.5
+                ],
+                [
+                  548.6,
+                  263.5
+                ],
+                [
+                  469.7,
+                  294.3
+                ],
+                [
+                  405.7,
+                  330.0
+                ],
+                [
+                  358.6,
+                  369.5
+                ],
+                [
+                  329.7,
+                  411.6
+                ],
+                [
+                  320.0,
+                  455.0
+                ],
+                [
+                  329.7,
+                  498.4
+                ],
+                [
+                  358.6,
+                  540.5
+                ],
+                [
+                  405.7,
+                  580.0
+                ],
+                [
+                  469.7,
+                  615.7
+                ],
+                [
+                  548.6,
+                  646.5
+                ],
+                [
+                  640.0,
+                  671.5
+                ],
+                [
+                  741.1,
+                  689.9
+                ],
+                [
+                  848.9,
+                  701.2
+                ],
+                [
+                  960.0,
+                  705.0
+                ],
+                [
+                  1071.1,
+                  701.2
+                ],
+                [
+                  1178.9,
+                  689.9
+                ],
+                [
+                  1280.0,
+                  671.5
+                ],
+                [
+                  1371.4,
+                  646.5
+                ],
+                [
+                  1450.3,
+                  615.7
+                ],
+                [
+                  1514.3,
+                  580.0
+                ],
+                [
+                  1561.4,
+                  540.5
+                ],
+                [
+                  1590.3,
+                  498.4
+                ],
+                [
+                  1600.0,
+                  455.0
+                ]
+              ],
+              "colour": "white",
+              "width": 5
+            },
+            {
+              "sun": [
+                970,
+                454,
+                64
+              ]
+            },
+            {
+              "dot": [
+                1600.0,
+                455.0,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "line": [
+                1572,
+                515,
+                1628,
+                395
+              ],
+              "colour": "orange",
+              "width": 6
+            },
+            {
+              "chip": [
+                1480,
+                560
+              ],
+              "text": "December"
+            },
+            {
+              "dot": [
+                960.0,
+                205.0,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "line": [
+                932,
+                265,
+                988,
+                145
+              ],
+              "colour": "orange",
+              "width": 6
+            },
+            {
+              "chip": [
+                1050,
+                150
+              ],
+              "text": "March"
+            },
+            {
+              "dot": [
+                960.0,
+                705.0,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "line": [
+                932,
+                765,
+                988,
+                645
+              ],
+              "colour": "orange",
+              "width": 6
+            },
+            {
+              "chip": [
+                1050,
+                690
+              ],
+              "text": "September"
+            },
+            {
+              "planet": [
+                320.0,
+                455.0,
+                75
+              ],
+              "light": "right"
+            },
+            {
+              "line": [
+                276,
+                549,
+                364,
+                361
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "chip": [
+                230,
+                560
+              ],
+              "text": "June"
+            },
+            {
+              "label": [
+                960,
+                600
+              ],
+              "text": "same direction, all year",
+              "size": 46,
+              "colour": "orange"
+            },
+            {
+              "cut": "push in to the June Earth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "act": "sunlight",
+      "type": "object3d",
+      "start": 21.628,
+      "end": 25.116,
+      "caption": "So in June, the north leans *toward* the Sun.",
+      "teaches": "In June the same axis points the northern half toward the Sun.",
+      "screen": "The June Earth from the side, centre (760, 450), 580 px across. The Sun is now on the right: amber rays come in from the right edge. The axis leans right, toward them; the Arctic is in the light. Chips: 'June' top left, 'north: summer' in amber upper right, 'south: winter' in blue lower right. The 40th parallel is ringed and a dot on the sunlit limb marks noon at 40° N.",
+      "motion": "A push in from the orbit. The rays arrive from the right; 'north: summer' lands with 'northern half', 'south: winter' just after; at the end of the line the 40 degree ring, the noon dot and a six-ray beam appear.",
+      "carries": "The noon dot at 40° N and the six rays on it, which the dive follows.",
+      "transition": "The dive: the camera closes on the dot and rolls.",
+      "sound": "A whoosh for the push in; a small pop for the noon mark, after the line.",
+      "check": "The lit side faces right; the axis is the same line as in s06; the dot sits on the 40th parallel on the lit side.",
+      "facts": [
+        "f4",
+        "f5",
+        "f6"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "The June Earth, from the side. Now the Sun is on the right, and the same leaning axis points toward it.",
+          "draw": [
+            {
+              "glow": [
+                1840,
+                450,
+                420
+              ],
+              "colour": "orange"
+            },
+            {
+              "arrow": [
+                1860,
+                330,
+                1090,
+                330
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1860,
+                450,
+                1090,
+                450
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1860,
+                570,
+                1090,
+                570
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "planet": [
+                760,
+                450,
+                290
+              ],
+              "light": "right"
+            },
+            {
+              "line": [
+                601,
+                817,
+                919,
+                83
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "chip": [
+                150,
+                150
+              ],
+              "text": "June"
+            },
+            {
+              "camera": "push"
+            }
+          ]
+        },
+        {
+          "at": 0.5,
+          "note": "Both halves are named: summer in the north, winter in the south.",
+          "draw": [
+            {
+              "glow": [
+                1840,
+                450,
+                420
+              ],
+              "colour": "orange"
+            },
+            {
+              "arrow": [
+                1860,
+                330,
+                1090,
+                330
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1860,
+                450,
+                1090,
+                450
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1860,
+                570,
+                1090,
+                570
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "planet": [
+                760,
+                450,
+                290
+              ],
+              "light": "right"
+            },
+            {
+              "line": [
+                601,
+                817,
+                919,
+                83
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "chip": [
+                150,
+                150
+              ],
+              "text": "June"
+            },
+            {
+              "chip": [
+                1210,
+                150
+              ],
+              "text": "north: summer"
+            },
+            {
+              "chip": [
+                1210,
+                734
+              ],
+              "text": "south: winter"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "The 40th parallel is ringed and a dot marks noon on it, on the sunlit side; six fine rays, one beam, arrive at the dot.",
+          "draw": [
+            {
+              "glow": [
+                1840,
+                450,
+                420
+              ],
+              "colour": "orange"
+            },
+            {
+              "arrow": [
+                1860,
+                330,
+                1090,
+                330
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1860,
+                450,
+                1090,
+                450
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1860,
+                570,
+                1090,
+                570
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "planet": [
+                760,
+                450,
+                290
+              ],
+              "light": "right"
+            },
+            {
+              "line": [
+                601,
+                817,
+                919,
+                83
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "chip": [
+                150,
+                150
+              ],
+              "text": "June"
+            },
+            {
+              "chip": [
+                1210,
+                150
+              ],
+              "text": "north: summer"
+            },
+            {
+              "chip": [
+                1210,
+                734
+              ],
+              "text": "south: winter"
+            },
+            {
+              "dot": [
+                1038,
+                367,
+                14
+              ],
+              "colour": "orange"
+            },
+            {
+              "chip": [
+                1108,
+                264
+              ],
+              "text": "noon at 40° N"
+            },
+            {
+              "cut": "the dive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "act": "sunlight",
+      "type": "macro",
+      "start": 25.116,
+      "end": 27.907,
+      "caption": "Its sunlight comes in *steep,*",
+      "teaches": "Seen from the ground at 40° N, the June Sun is high: its light comes down steeply.",
+      "screen": "The dive: the camera closes on the noon mark and rolls by 73.4 degrees until the ground there is level. The globe grows past the frame and fades; the same six rays now come down steeply from the upper right onto a level ground line at y = 740.",
+      "motion": "The camera closes and rolls on 'sunlight' (power2.in), so the rays turn from horizontal to 73 degrees; the ground diagram takes over exactly where the rays land, on 'steep'.",
+      "carries": "The six rays and the ground, which stay for the next shot.",
+      "transition": "No cut: the ground diagram is already in place.",
+      "sound": "A whoosh for the dive, ending on the ground.",
+      "check": "The rays never jump between the globe and the ground diagram; the beam lands at 73 degrees.",
+      "facts": [
+        "f6"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "The dive starts: the camera closes on the noon mark at 40° N and begins to roll; the six rays of the beam stay on the mark.",
+          "draw": [
+            {
+              "glow": [
+                1840,
+                300,
+                420
+              ],
+              "colour": "orange"
+            },
+            {
+              "planet": [
+                500,
+                640,
+                620
+              ],
+              "light": "right"
+            },
+            {
+              "arrow": [
+                1860,
+                420,
+                1100,
+                420
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1860,
+                432,
+                1100,
+                432
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1860,
+                444,
+                1100,
+                444
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1860,
+                456,
+                1100,
+                456
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1860,
+                468,
+                1100,
+                468
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1860,
+                480,
+                1100,
+                480
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "dot": [
+                1090,
+                450,
+                14
+              ],
+              "colour": "orange"
+            },
+            {
+              "camera": "push"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "The dive ends on the ground at 40 degrees north, at noon in June: the camera has rolled until the ground is level, the globe fades under it, and the six rays it followed come down 73 degrees above the horizon.",
+          "draw": [
+            {
+              "glow": [
+                1300,
+                80,
+                380
+              ],
+              "colour": "orange"
+            },
+            {
+              "bar": [
+                0,
+                840,
+                1920,
+                100
+              ],
+              "colour": "ink"
+            },
+            {
+              "arrow": [
+                1132,
+                -40,
+                900,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1184,
+                -40,
+                952,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1236,
+                -40,
+                1004,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1288,
+                -40,
+                1056,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1341,
+                -40,
+                1109,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1393,
+                -40,
+                1161,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "curve": [
+                [
+                  300,
+                  1000
+                ],
+                [
+                  620,
+                  800
+                ],
+                [
+                  1030,
+                  742
+                ],
+                [
+                  1440,
+                  800
+                ],
+                [
+                  1760,
+                  1000
+                ]
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "move": [
+                1380,
+                150,
+                1240,
+                560
+              ],
+              "text": "the same six rays"
+            },
+            {
+              "camera": "push"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "act": "sunlight",
+      "type": "diagram",
+      "start": 27.907,
+      "end": 31.395,
+      "caption": "packed onto a *small patch* of ground.",
+      "teaches": "The mechanism: a beam arriving steeply lands on a small patch of ground, so the patch is bright.",
+      "screen": "The ground at 40° N as a level slab marked in tiles. One beam of six parallel amber rays, 250 px across, comes down at 73.4 degrees and lights a patch 261 px wide: one tile, bright. An arc reads '73°'. A measure across the beam reads 'one beam'; one under the patch reads '1×'. Left, a glass panel: 'Noon at 40° N · June', 'Sun's height 73°', 'Ground one beam lights 1×', and a gauge, 'Light on each m²', full.",
+      "motion": "The patch lights with 'packed'; the tiles tick in, the arc and the measures draw with 'small patch'; the panel's rows arrive one by one and its gauge fills. A slow push.",
+      "carries": "The ground, the beam and the panel: the same picture returns in s12 with one thing changed.",
+      "transition": "A vertical whip down to the orbit.",
+      "sound": "A tick as the gauge fills, between the lines.",
+      "check": "The patch is exactly as wide as the beam's width divided by sin 73.4 degrees; the six rays are evenly spaced and parallel.",
+      "facts": [
+        "f6",
+        "f7"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "The whole beam has landed: six rays, a small bright patch of ground under them.",
+          "draw": [
+            {
+              "glow": [
+                1300,
+                80,
+                380
+              ],
+              "colour": "orange"
+            },
+            {
+              "bar": [
+                0,
+                840,
+                1920,
+                100
+              ],
+              "colour": "ink"
+            },
+            {
+              "arrow": [
+                1132,
+                -40,
+                900,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1184,
+                -40,
+                952,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1236,
+                -40,
+                1004,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1288,
+                -40,
+                1056,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1341,
+                -40,
+                1109,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1393,
+                -40,
+                1161,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "bar": [
+                900,
+                774,
+                261,
+                34
+              ],
+              "colour": "orange"
+            },
+            {
+              "panel": [
+                110,
+                236,
+                640,
+                312
+              ],
+              "title": "Noon at 40° N · June",
+              "rows": [
+                "Sun's height   73°",
+                "Ground one beam lights   1×",
+                "Light on each m²  ▮▮▮▮▮▮▮"
+              ]
+            },
+            {
+              "label": [
+                1500,
+                690
+              ],
+              "text": "73°",
+              "size": 60,
+              "colour": "orange"
+            }
+          ]
+        },
+        {
+          "at": 0.5,
+          "note": "The patch is measured: one tile of ground for this beam. The panel holds the two readings.",
+          "draw": [
+            {
+              "glow": [
+                1300,
+                80,
+                380
+              ],
+              "colour": "orange"
+            },
+            {
+              "bar": [
+                0,
+                840,
+                1920,
+                100
+              ],
+              "colour": "ink"
+            },
+            {
+              "arrow": [
+                1132,
+                -40,
+                900,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1184,
+                -40,
+                952,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1236,
+                -40,
+                1004,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1288,
+                -40,
+                1056,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1341,
+                -40,
+                1109,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1393,
+                -40,
+                1161,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "bar": [
+                900,
+                774,
+                261,
+                34
+              ],
+              "colour": "orange"
+            },
+            {
+              "panel": [
+                110,
+                236,
+                640,
+                312
+              ],
+              "title": "Noon at 40° N · June",
+              "rows": [
+                "Sun's height   73°",
+                "Ground one beam lights   1×",
+                "Light on each m²  ▮▮▮▮▮▮▮"
+              ]
+            },
+            {
+              "label": [
+                1500,
+                690
+              ],
+              "text": "73°",
+              "size": 60,
+              "colour": "orange"
+            },
+            {
+              "bracket": [
+                900,
+                1161,
+                818
+              ],
+              "text": "1×"
+            },
+            {
+              "cut": "whip down to the orbit"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "The panel's gauge fills: all the light of the beam on one tile of ground. The camera holds on a slow push.",
+          "draw": [
+            {
+              "glow": [
+                1300,
+                80,
+                380
+              ],
+              "colour": "orange"
+            },
+            {
+              "bar": [
+                0,
+                840,
+                1920,
+                100
+              ],
+              "colour": "ink"
+            },
+            {
+              "arrow": [
+                1132,
+                -40,
+                900,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1184,
+                -40,
+                952,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1236,
+                -40,
+                1004,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1288,
+                -40,
+                1056,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1341,
+                -40,
+                1109,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1393,
+                -40,
+                1161,
+                740
+              ],
+              "colour": "orange",
+              "width": 5
+            },
+            {
+              "bar": [
+                900,
+                774,
+                261,
+                34
+              ],
+              "colour": "orange"
+            },
+            {
+              "panel": [
+                110,
+                236,
+                640,
+                312
+              ],
+              "title": "Noon at 40° N · June",
+              "rows": [
+                "Sun's height   73°",
+                "Ground one beam lights   1×",
+                "Light on each m²  ▮▮▮▮▮▮▮"
+              ]
+            },
+            {
+              "label": [
+                1500,
+                690
+              ],
+              "text": "73°",
+              "size": 60,
+              "colour": "orange"
+            },
+            {
+              "bracket": [
+                900,
+                1161,
+                818
+              ],
+              "text": "1×"
+            },
+            {
+              "cut": "whip down to the orbit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "act": "sunlight",
+      "type": "wide",
+      "start": 31.395,
+      "end": 34.884,
+      "caption": "But six months later, it leans *away.*",
+      "teaches": "Half a year later the axis has not turned, so the north now leans away from the Sun.",
+      "screen": "The orbit view with its markers. The Earth runs from June (left) along the near side, past September, to December (right). At December a blue chip: 'north: winter'. The month chips for June and December stay.",
+      "motion": "The Earth sweeps half the orbit with 'six months later', its axis never turning; it lands at December with a small push in and the chip pops on 'away'. The stage turns blue.",
+      "carries": "The December Earth's lean, which sets the low Sun of the next shot.",
+      "transition": "A horizontal whip back to the ground at 40° N.",
+      "sound": "A whoosh on the whip in; a pop for the chip after 'away'.",
+      "check": "The Earth's axis stays parallel to the markers through the whole sweep; at December the top of the axis points away from the Sun.",
+      "facts": [
+        "f4",
+        "f5"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "The orbit again: the Earth leaves June and runs the near side, past September.",
+          "draw": [
+            {
+              "curve": [
+                [
+                  1600.0,
+                  455.0
+                ],
+                [
+                  1590.3,
+                  411.6
+                ],
+                [
+                  1561.4,
+                  369.5
+                ],
+                [
+                  1514.3,
+                  330.0
+                ],
+                [
+                  1450.3,
+                  294.3
+                ],
+                [
+                  1371.4,
+                  263.5
+                ],
+                [
+                  1280.0,
+                  238.5
+                ],
+                [
+                  1178.9,
+                  220.1
+                ],
+                [
+                  1071.1,
+                  208.8
+                ],
+                [
+                  960.0,
+                  205.0
+                ],
+                [
+                  848.9,
+                  208.8
+                ],
+                [
+                  741.1,
+                  220.1
+                ],
+                [
+                  640.0,
+                  238.5
+                ],
+                [
+                  548.6,
+                  263.5
+                ],
+                [
+                  469.7,
+                  294.3
+                ],
+                [
+                  405.7,
+                  330.0
+                ],
+                [
+                  358.6,
+                  369.5
+                ],
+                [
+                  329.7,
+                  411.6
+                ],
+                [
+                  320.0,
+                  455.0
+                ],
+                [
+                  329.7,
+                  498.4
+                ],
+                [
+                  358.6,
+                  540.5
+                ],
+                [
+                  405.7,
+                  580.0
+                ],
+                [
+                  469.7,
+                  615.7
+                ],
+                [
+                  548.6,
+                  646.5
+                ],
+                [
+                  640.0,
+                  671.5
+                ],
+                [
+                  741.1,
+                  689.9
+                ],
+                [
+                  848.9,
+                  701.2
+                ],
+                [
+                  960.0,
+                  705.0
+                ],
+                [
+                  1071.1,
+                  701.2
+                ],
+                [
+                  1178.9,
+                  689.9
+                ],
+                [
+                  1280.0,
+                  671.5
+                ],
+                [
+                  1371.4,
+                  646.5
+                ],
+                [
+                  1450.3,
+                  615.7
+                ],
+                [
+                  1514.3,
+                  580.0
+                ],
+                [
+                  1561.4,
+                  540.5
+                ],
+                [
+                  1590.3,
+                  498.4
+                ],
+                [
+                  1600.0,
+                  455.0
+                ]
+              ],
+              "colour": "white",
+              "width": 5
+            },
+            {
+              "sun": [
+                970,
+                454,
+                64
+              ]
+            },
+            {
+              "dot": [
+                320.0,
+                455.0,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "line": [
+                292,
+                515,
+                348,
+                395
+              ],
+              "colour": "orange",
+              "width": 6
+            },
+            {
+              "chip": [
+                230,
+                560
+              ],
+              "text": "June"
+            },
+            {
+              "dot": [
+                960.0,
+                205.0,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "line": [
+                932,
+                265,
+                988,
+                145
+              ],
+              "colour": "orange",
+              "width": 6
+            },
+            {
+              "dot": [
+                1600.0,
+                455.0,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "line": [
+                1572,
+                515,
+                1628,
+                395
+              ],
+              "colour": "orange",
+              "width": 6
+            },
+            {
+              "planet": [
+                592.9,
+                659.8,
+                75
+              ],
+              "light": "right"
+            },
+            {
+              "line": [
+                549,
+                753,
+                637,
+                566
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "move": [
+                480,
+                700,
+                760,
+                760
+              ],
+              "text": "half a year"
+            },
+            {
+              "camera": "down"
+            }
+          ]
+        },
+        {
+          "at": 0.5,
+          "note": "Half way: the Earth crosses the near side of the orbit, past September; its axis line stays parallel to every marker.",
+          "draw": [
+            {
+              "curve": [
+                [
+                  1600.0,
+                  455.0
+                ],
+                [
+                  1590.3,
+                  411.6
+                ],
+                [
+                  1561.4,
+                  369.5
+                ],
+                [
+                  1514.3,
+                  330.0
+                ],
+                [
+                  1450.3,
+                  294.3
+                ],
+                [
+                  1371.4,
+                  263.5
+                ],
+                [
+                  1280.0,
+                  238.5
+                ],
+                [
+                  1178.9,
+                  220.1
+                ],
+                [
+                  1071.1,
+                  208.8
+                ],
+                [
+                  960.0,
+                  205.0
+                ],
+                [
+                  848.9,
+                  208.8
+                ],
+                [
+                  741.1,
+                  220.1
+                ],
+                [
+                  640.0,
+                  238.5
+                ],
+                [
+                  548.6,
+                  263.5
+                ],
+                [
+                  469.7,
+                  294.3
+                ],
+                [
+                  405.7,
+                  330.0
+                ],
+                [
+                  358.6,
+                  369.5
+                ],
+                [
+                  329.7,
+                  411.6
+                ],
+                [
+                  320.0,
+                  455.0
+                ],
+                [
+                  329.7,
+                  498.4
+                ],
+                [
+                  358.6,
+                  540.5
+                ],
+                [
+                  405.7,
+                  580.0
+                ],
+                [
+                  469.7,
+                  615.7
+                ],
+                [
+                  548.6,
+                  646.5
+                ],
+                [
+                  640.0,
+                  671.5
+                ],
+                [
+                  741.1,
+                  689.9
+                ],
+                [
+                  848.9,
+                  701.2
+                ],
+                [
+                  960.0,
+                  705.0
+                ],
+                [
+                  1071.1,
+                  701.2
+                ],
+                [
+                  1178.9,
+                  689.9
+                ],
+                [
+                  1280.0,
+                  671.5
+                ],
+                [
+                  1371.4,
+                  646.5
+                ],
+                [
+                  1450.3,
+                  615.7
+                ],
+                [
+                  1514.3,
+                  580.0
+                ],
+                [
+                  1561.4,
+                  540.5
+                ],
+                [
+                  1590.3,
+                  498.4
+                ],
+                [
+                  1600.0,
+                  455.0
+                ]
+              ],
+              "colour": "white",
+              "width": 5
+            },
+            {
+              "sun": [
+                970,
+                454,
+                64
+              ]
+            },
+            {
+              "dot": [
+                320.0,
+                455.0,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "line": [
+                292,
+                515,
+                348,
+                395
+              ],
+              "colour": "orange",
+              "width": 6
+            },
+            {
+              "chip": [
+                230,
+                560
+              ],
+              "text": "June"
+            },
+            {
+              "dot": [
+                960.0,
+                205.0,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "line": [
+                932,
+                265,
+                988,
+                145
+              ],
+              "colour": "orange",
+              "width": 6
+            },
+            {
+              "dot": [
+                960.0,
+                705.0,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "line": [
+                932,
+                765,
+                988,
+                645
+              ],
+              "colour": "orange",
+              "width": 6
+            },
+            {
+              "planet": [
+                1015.8,
+                704.0,
+                78
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                970,
+                801,
+                1062,
+                607
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "move": [
+                900,
+                760,
+                1300,
+                720
+              ],
+              "text": "six months"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "It reaches December. The axis has not turned, so the north now leans away from the Sun.",
+          "draw": [
+            {
+              "curve": [
+                [
+                  1600.0,
+                  455.0
+                ],
+                [
+                  1590.3,
+                  411.6
+                ],
+                [
+                  1561.4,
+                  369.5
+                ],
+                [
+                  1514.3,
+                  330.0
+                ],
+                [
+                  1450.3,
+                  294.3
+                ],
+                [
+                  1371.4,
+                  263.5
+                ],
+                [
+                  1280.0,
+                  238.5
+                ],
+                [
+                  1178.9,
+                  220.1
+                ],
+                [
+                  1071.1,
+                  208.8
+                ],
+                [
+                  960.0,
+                  205.0
+                ],
+                [
+                  848.9,
+                  208.8
+                ],
+                [
+                  741.1,
+                  220.1
+                ],
+                [
+                  640.0,
+                  238.5
+                ],
+                [
+                  548.6,
+                  263.5
+                ],
+                [
+                  469.7,
+                  294.3
+                ],
+                [
+                  405.7,
+                  330.0
+                ],
+                [
+                  358.6,
+                  369.5
+                ],
+                [
+                  329.7,
+                  411.6
+                ],
+                [
+                  320.0,
+                  455.0
+                ],
+                [
+                  329.7,
+                  498.4
+                ],
+                [
+                  358.6,
+                  540.5
+                ],
+                [
+                  405.7,
+                  580.0
+                ],
+                [
+                  469.7,
+                  615.7
+                ],
+                [
+                  548.6,
+                  646.5
+                ],
+                [
+                  640.0,
+                  671.5
+                ],
+                [
+                  741.1,
+                  689.9
+                ],
+                [
+                  848.9,
+                  701.2
+                ],
+                [
+                  960.0,
+                  705.0
+                ],
+                [
+                  1071.1,
+                  701.2
+                ],
+                [
+                  1178.9,
+                  689.9
+                ],
+                [
+                  1280.0,
+                  671.5
+                ],
+                [
+                  1371.4,
+                  646.5
+                ],
+                [
+                  1450.3,
+                  615.7
+                ],
+                [
+                  1514.3,
+                  580.0
+                ],
+                [
+                  1561.4,
+                  540.5
+                ],
+                [
+                  1590.3,
+                  498.4
+                ],
+                [
+                  1600.0,
+                  455.0
+                ]
+              ],
+              "colour": "white",
+              "width": 5
+            },
+            {
+              "sun": [
+                970,
+                454,
+                64
+              ]
+            },
+            {
+              "dot": [
+                320.0,
+                455.0,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "line": [
+                292,
+                515,
+                348,
+                395
+              ],
+              "colour": "orange",
+              "width": 6
+            },
+            {
+              "chip": [
+                230,
+                560
+              ],
+              "text": "June"
+            },
+            {
+              "dot": [
+                960.0,
+                205.0,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "line": [
+                932,
+                265,
+                988,
+                145
+              ],
+              "colour": "orange",
+              "width": 6
+            },
+            {
+              "dot": [
+                960.0,
+                705.0,
+                30
+              ],
+              "colour": "white"
+            },
+            {
+              "line": [
+                932,
+                765,
+                988,
+                645
+              ],
+              "colour": "orange",
+              "width": 6
+            },
+            {
+              "planet": [
+                1600.0,
+                455.0,
+                80
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                1553,
+                555,
+                1647,
+                355
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "chip": [
+                1480,
+                560
+              ],
+              "text": "December"
+            },
+            {
+              "chip": [
+                1330,
+                146
+              ],
+              "text": "north: winter"
+            },
+            {
+              "cut": "whip back to the ground"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "act": "sunlight",
+      "type": "diagram",
+      "start": 34.884,
+      "end": 37.674,
+      "caption": "Now the same light comes in *low,*",
+      "teaches": "The same beam, from a December Sun, arrives at a low angle.",
+      "screen": "The same slab and the same six rays, now cool blue-white. The June beam stays as a dashed amber ghost with its one-tile patch outlined. The measure across the beam now reads 'the same beam'. The panel's readings are blank while the beam moves.",
+      "motion": "On 'same sunlight' the beam swings down about the patch's left end from 73.4 to 26.6 degrees; the patch stretches with it, always the beam's width over the sine of its height; it lands on 'low'.",
+      "carries": "The low beam, which is measured in the next shot.",
+      "transition": "No cut: the measure draws.",
+      "sound": "A low whoosh as the beam swings, under the voice.",
+      "check": "At every moment of the swing the patch is the beam's width over the sine of its height; the ghost beam stays at 73 degrees.",
+      "facts": [
+        "f6",
+        "f7"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "The same ground, the same beam. The June beam stays as a dashed ghost while the beam swings down.",
+          "draw": [
+            {
+              "glow": [
+                1840,
+                300,
+                380
+              ],
+              "colour": "blue"
+            },
+            {
+              "bar": [
+                0,
+                840,
+                1920,
+                100
+              ],
+              "colour": "ink"
+            },
+            {
+              "line": [
+                1132,
+                -40,
+                900,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1184,
+                -40,
+                952,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1236,
+                -40,
+                1004,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1288,
+                -40,
+                1056,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1341,
+                -40,
+                1109,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1393,
+                -40,
+                1161,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "arrow": [
+                1554,
+                -40,
+                900,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1620,
+                -40,
+                965,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1685,
+                -40,
+                1031,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1750,
+                -40,
+                1096,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1816,
+                -40,
+                1161,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1881,
+                -40,
+                1226,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "panel": [
+                110,
+                236,
+                640,
+                312
+              ],
+              "title": "Noon at 40° N · June",
+              "rows": [
+                "Sun's height   73°",
+                "Ground one beam lights   1×",
+                "Light on each m²  ▮▮▮▮▮▮▮"
+              ]
+            },
+            {
+              "move": [
+                1420,
+                150,
+                1700,
+                380
+              ],
+              "text": "the Sun is lower"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "At 27 degrees the six rays land far apart: the patch has stretched along the ground.",
+          "draw": [
+            {
+              "glow": [
+                1840,
+                300,
+                380
+              ],
+              "colour": "blue"
+            },
+            {
+              "bar": [
+                0,
+                840,
+                1920,
+                100
+              ],
+              "colour": "ink"
+            },
+            {
+              "line": [
+                1132,
+                -40,
+                900,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1184,
+                -40,
+                952,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1236,
+                -40,
+                1004,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1288,
+                -40,
+                1056,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1341,
+                -40,
+                1109,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1393,
+                -40,
+                1161,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "arrow": [
+                1960,
+                210,
+                900,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1960,
+                266,
+                1012,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1960,
+                322,
+                1124,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1960,
+                378,
+                1235,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1960,
+                434,
+                1347,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1960,
+                490,
+                1459,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "bar": [
+                900,
+                774,
+                559,
+                34
+              ],
+              "colour": "blue"
+            },
+            {
+              "panel": [
+                110,
+                236,
+                640,
+                312
+              ],
+              "title": "Noon at 40° N · December",
+              "rows": [
+                "Sun's height   27°",
+                "Ground one beam lights   2.1×",
+                "Light on each m²  ▮▮▮▯▯▯▯"
+              ]
+            },
+            {
+              "label": [
+                1700,
+                690
+              ],
+              "text": "27°",
+              "size": 60,
+              "colour": "blue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "act": "sunlight",
+      "type": "diagram",
+      "start": 37.674,
+      "end": 40.465,
+      "caption": "and spreads over *twice* the ground,",
+      "teaches": "The same beam, arriving low, is spread over about twice the ground.",
+      "screen": "The same diagram: the beam at 26.6 degrees and its patch 559 px wide, 2.1 tiles, visibly dimmer. Under the ground, '1×' (the June tile) and '2.1×'. The arc reads '27°'. The panel reads 'December', 'Sun's height 27°', 'Ground one beam lights 2.1×'.",
+      "motion": "'2.1×' draws under the patch with 'twice'; the panel's readings land. A slow push.",
+      "carries": "The panel, which the camera moves to.",
+      "transition": "The camera pushes in on the panel's gauge.",
+      "sound": "A tick as '2.1×' locks.",
+      "check": "The December patch is 2.14 times the June one (559 px against 261 px).",
+      "facts": [
+        "f6",
+        "f7"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "The beam has landed low: the patch is measured against the June tile.",
+          "draw": [
+            {
+              "glow": [
+                1840,
+                300,
+                380
+              ],
+              "colour": "blue"
+            },
+            {
+              "bar": [
+                0,
+                840,
+                1920,
+                100
+              ],
+              "colour": "ink"
+            },
+            {
+              "line": [
+                1132,
+                -40,
+                900,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1184,
+                -40,
+                952,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1236,
+                -40,
+                1004,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1288,
+                -40,
+                1056,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1341,
+                -40,
+                1109,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1393,
+                -40,
+                1161,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "arrow": [
+                1960,
+                210,
+                900,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1960,
+                266,
+                1012,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1960,
+                322,
+                1124,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1960,
+                378,
+                1235,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1960,
+                434,
+                1347,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1960,
+                490,
+                1459,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "bar": [
+                900,
+                774,
+                559,
+                34
+              ],
+              "colour": "blue"
+            },
+            {
+              "panel": [
+                110,
+                236,
+                640,
+                312
+              ],
+              "title": "Noon at 40° N · December",
+              "rows": [
+                "Sun's height   27°",
+                "Ground one beam lights   2.1×",
+                "Light on each m²  ▮▮▮▯▯▯▯"
+              ]
+            },
+            {
+              "label": [
+                1700,
+                690
+              ],
+              "text": "27°",
+              "size": 60,
+              "colour": "blue"
+            },
+            {
+              "bracket": [
+                900,
+                1161,
+                780
+              ],
+              "text": "1×"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "'2.1×' is drawn under the stretched patch, against the June tile's '1×'; the panel's December readings land.",
+          "draw": [
+            {
+              "glow": [
+                1840,
+                300,
+                380
+              ],
+              "colour": "blue"
+            },
+            {
+              "bar": [
+                0,
+                840,
+                1920,
+                100
+              ],
+              "colour": "ink"
+            },
+            {
+              "line": [
+                1132,
+                -40,
+                900,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1184,
+                -40,
+                952,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1236,
+                -40,
+                1004,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1288,
+                -40,
+                1056,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1341,
+                -40,
+                1109,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "line": [
+                1393,
+                -40,
+                1161,
+                740
+              ],
+              "colour": "orange",
+              "width": 4,
+              "dashed": true
+            },
+            {
+              "arrow": [
+                1960,
+                210,
+                900,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1960,
+                266,
+                1012,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1960,
+                322,
+                1124,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1960,
+                378,
+                1235,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1960,
+                434,
+                1347,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "arrow": [
+                1960,
+                490,
+                1459,
+                740
+              ],
+              "colour": "blue",
+              "width": 5
+            },
+            {
+              "bar": [
+                900,
+                774,
+                559,
+                34
+              ],
+              "colour": "blue"
+            },
+            {
+              "panel": [
+                110,
+                236,
+                640,
+                312
+              ],
+              "title": "Noon at 40° N · December",
+              "rows": [
+                "Sun's height   27°",
+                "Ground one beam lights   2.1×",
+                "Light on each m²  ▮▮▮▯▯▯▯"
+              ]
+            },
+            {
+              "bracket": [
+                900,
+                1459,
+                818
+              ],
+              "text": "2.1×",
+              "colour": "blue"
+            },
+            {
+              "move": [
+                940,
+                860,
+                1420,
+                860
+              ],
+              "text": "twice the ground"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s13b",
+      "act": "sunlight",
+      "type": "ui",
+      "start": 40.465,
+      "end": 42.558,
+      "caption": "so each bit gets *less.*",
+      "teaches": "Spread twice as wide, each square metre gets about half the light.",
+      "screen": "The panel fills the left half of the frame, 1.45 times its size; its last row, 'Light on each m²', is lit, its blue gauge at 47% of June's (261 / 559), with June's full amber level ghosted behind it. The diagram behind is dimmed.",
+      "motion": "A push in on the panel; the gauge row glows once on 'less'; June's level ghosts in behind the blue bar so the drop reads as a drop.",
+      "carries": "The ground line behind, which becomes the horizon of the chart.",
+      "transition": "The panel falls away; the beams fade, the ground stays and the sky above it becomes a chart.",
+      "sound": "A soft low tone as the gauge row glows.",
+      "check": "The blue gauge stands at 261 / 559 = 47% of the amber June level.",
+      "facts": [
+        "f6",
+        "f7"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "The camera pushes in on the panel; the diagram behind dims.",
+          "draw": [
+            {
+              "glow": [
+                1840,
+                300,
+                380
+              ],
+              "colour": "blue"
+            },
+            {
+              "panel": [
+                110,
+                236,
+                640,
+                312
+              ],
+              "title": "Noon at 40° N · December",
+              "rows": [
+                "Sun's height   27°",
+                "Ground one beam lights   2.1×",
+                "Light on each m²  ▮▮▮▯▯▯▯"
+              ]
+            },
+            {
+              "camera": "push"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "The panel fills the left half; the gauge row glows, its blue bar at 47% with June's full level ghosted behind it.",
+          "draw": [
+            {
+              "glow": [
+                1840,
+                300,
+                380
+              ],
+              "colour": "blue"
+            },
+            {
+              "panel": [
+                120,
+                200,
+                930,
+                452
+              ],
+              "title": "Noon at 40° N · December",
+              "rows": [
+                "Sun's height   27°",
+                "Ground one beam lights   2.1×",
+                "Light on each m²  ▮▮▮▯▯▯▯"
+              ]
+            },
+            {
+              "bar": [
+                700,
+                600,
+                160,
+                30
+              ],
+              "colour": "blue"
+            },
+            {
+              "label": [
+                1400,
+                560
+              ],
+              "text": "47% of June's",
+              "colour": "blue"
+            },
+            {
+              "cut": "the panel falls away"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "act": "sunlight",
+      "type": "chart",
+      "start": 42.558,
+      "end": 45.349,
+      "caption": "The days get *shorter,* too:",
+      "teaches": "The winter Sun is up for less of the day.",
+      "screen": "A chart on the same ground line: time of day left to right (6:00, noon, 18:00 under the horizon), the Sun's height up. Two paths computed for 40° N: June's, amber, high and wide (peak 73 degrees), and December's, blue, low and narrow (peak 27 degrees). A small Sun rides each. Under the horizon an amber bar and a blue bar span each day. Top right: 'the Sun's path · 40° N'.",
+      "motion": "The June Sun rises and draws its path, its bar growing under the horizon, and its chip lands as it completes; December's path follows, lower and later, with 'shorter'.",
+      "carries": "Both paths and both bars, which the chips then name.",
+      "transition": "No cut: the chips land on the same chart.",
+      "sound": "A tick as each path completes.",
+      "check": "Both paths peak at noon; June at 73 degrees, December at 27, on the same scale.",
+      "facts": [
+        "f6",
+        "f8"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "The ground stays as the horizon and a clock runs along it. The June Sun rises on the left.",
+          "draw": [
+            {
+              "line": [
+                120,
+                740,
+                1800,
+                740
+              ],
+              "width": 7
+            },
+            {
+              "label": [
+                600,
+                850
+              ],
+              "text": "6:00",
+              "size": 46,
+              "colour": "ink"
+            },
+            {
+              "label": [
+                960,
+                850
+              ],
+              "text": "noon",
+              "size": 46,
+              "colour": "ink"
+            },
+            {
+              "label": [
+                1320,
+                850
+              ],
+              "text": "18:00",
+              "size": 46,
+              "colour": "ink"
+            },
+            {
+              "curve": [
+                [
+                  525.0,
+                  729.4
+                ],
+                [
+                  540.0,
+                  713.8
+                ],
+                [
+                  555.0,
+                  697.8
+                ],
+                [
+                  570.0,
+                  681.5
+                ],
+                [
+                  585.0,
+                  664.9
+                ],
+                [
+                  600.0,
+                  648.1
+                ],
+                [
+                  615.0,
+                  631.1
+                ],
+                [
+                  630.0,
+                  614.0
+                ],
+                [
+                  645.0,
+                  596.6
+                ],
+                [
+                  660.0,
+                  579.1
+                ],
+                [
+                  675.0,
+                  561.5
+                ],
+                [
+                  690.0,
+                  543.8
+                ],
+                [
+                  705.0,
+                  526.0
+                ],
+                [
+                  720.0,
+                  508.2
+                ],
+                [
+                  735.0,
+                  490.4
+                ],
+                [
+                  750.0,
+                  472.6
+                ],
+                [
+                  765.0,
+                  454.9
+                ],
+                [
+                  780.0,
+                  437.3
+                ],
+                [
+                  795.0,
+                  419.8
+                ],
+                [
+                  810.0,
+                  402.6
+                ],
+                [
+                  825.0,
+                  385.7
+                ],
+                [
+                  840.0,
+                  369.2
+                ]
+              ],
+              "colour": "orange"
+            },
+            {
+              "sun": [
+                840.0,
+                369.2,
+                26
+              ]
+            },
+            {
+              "move": [
+                540,
+                520,
+                700,
+                330
+              ],
+              "text": "June Sun"
+            },
+            {
+              "camera": "pull"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "The June path is whole: high and long. The December path starts lower and later.",
+          "draw": [
+            {
+              "line": [
+                120,
+                740,
+                1800,
+                740
+              ],
+              "width": 7
+            },
+            {
+              "label": [
+                600,
+                850
+              ],
+              "text": "6:00",
+              "size": 46,
+              "colour": "ink"
+            },
+            {
+              "label": [
+                960,
+                850
+              ],
+              "text": "noon",
+              "size": 46,
+              "colour": "ink"
+            },
+            {
+              "label": [
+                1320,
+                850
+              ],
+              "text": "18:00",
+              "size": 46,
+              "colour": "ink"
+            },
+            {
+              "curve": [
+                [
+                  525.0,
+                  729.4
+                ],
+                [
+                  540.0,
+                  713.8
+                ],
+                [
+                  555.0,
+                  697.8
+                ],
+                [
+                  570.0,
+                  681.5
+                ],
+                [
+                  585.0,
+                  664.9
+                ],
+                [
+                  600.0,
+                  648.1
+                ],
+                [
+                  615.0,
+                  631.1
+                ],
+                [
+                  630.0,
+                  614.0
+                ],
+                [
+                  645.0,
+                  596.6
+                ],
+                [
+                  660.0,
+                  579.1
+                ],
+                [
+                  675.0,
+                  561.5
+                ],
+                [
+                  690.0,
+                  543.8
+                ],
+                [
+                  705.0,
+                  526.0
+                ],
+                [
+                  720.0,
+                  508.2
+                ],
+                [
+                  735.0,
+                  490.4
+                ],
+                [
+                  750.0,
+                  472.6
+                ],
+                [
+                  765.0,
+                  454.9
+                ],
+                [
+                  780.0,
+                  437.3
+                ],
+                [
+                  795.0,
+                  419.8
+                ],
+                [
+                  810.0,
+                  402.6
+                ],
+                [
+                  825.0,
+                  385.7
+                ],
+                [
+                  840.0,
+                  369.2
+                ],
+                [
+                  855.0,
+                  353.2
+                ],
+                [
+                  870.0,
+                  338.1
+                ],
+                [
+                  885.0,
+                  323.9
+                ],
+                [
+                  900.0,
+                  311.2
+                ],
+                [
+                  915.0,
+                  300.3
+                ],
+                [
+                  930.0,
+                  291.9
+                ],
+                [
+                  945.0,
+                  286.5
+                ],
+                [
+                  960.0,
+                  284.7
+                ],
+                [
+                  975.0,
+                  286.5
+                ],
+                [
+                  990.0,
+                  291.9
+                ],
+                [
+                  1005.0,
+                  300.3
+                ],
+                [
+                  1020.0,
+                  311.2
+                ],
+                [
+                  1035.0,
+                  323.9
+                ],
+                [
+                  1050.0,
+                  338.1
+                ],
+                [
+                  1065.0,
+                  353.2
+                ],
+                [
+                  1080.0,
+                  369.2
+                ],
+                [
+                  1095.0,
+                  385.7
+                ],
+                [
+                  1110.0,
+                  402.6
+                ],
+                [
+                  1125.0,
+                  419.8
+                ],
+                [
+                  1140.0,
+                  437.3
+                ],
+                [
+                  1155.0,
+                  454.9
+                ],
+                [
+                  1170.0,
+                  472.6
+                ],
+                [
+                  1185.0,
+                  490.4
+                ],
+                [
+                  1200.0,
+                  508.2
+                ],
+                [
+                  1215.0,
+                  526.0
+                ],
+                [
+                  1230.0,
+                  543.8
+                ],
+                [
+                  1245.0,
+                  561.5
+                ],
+                [
+                  1260.0,
+                  579.1
+                ],
+                [
+                  1275.0,
+                  596.6
+                ],
+                [
+                  1290.0,
+                  614.0
+                ],
+                [
+                  1305.0,
+                  631.1
+                ],
+                [
+                  1320.0,
+                  648.1
+                ],
+                [
+                  1335.0,
+                  664.9
+                ],
+                [
+                  1350.0,
+                  681.5
+                ],
+                [
+                  1365.0,
+                  697.8
+                ],
+                [
+                  1380.0,
+                  713.8
+                ],
+                [
+                  1395.0,
+                  729.4
+                ]
+              ],
+              "colour": "orange"
+            },
+            {
+              "chip": [
+                640,
+                186
+              ],
+              "text": "June · 15 h of daylight"
+            },
+            {
+              "curve": [
+                [
+                  690.0,
+                  735.3
+                ],
+                [
+                  705.0,
+                  720.4
+                ],
+                [
+                  720.0,
+                  705.9
+                ],
+                [
+                  735.0,
+                  692.0
+                ],
+                [
+                  750.0,
+                  678.5
+                ],
+                [
+                  765.0,
+                  665.7
+                ],
+                [
+                  780.0,
+                  653.4
+                ],
+                [
+                  795.0,
+                  641.9
+                ],
+                [
+                  810.0,
+                  631.1
+                ],
+                [
+                  825.0,
+                  621.0
+                ],
+                [
+                  840.0,
+                  611.9
+                ],
+                [
+                  855.0,
+                  603.6
+                ],
+                [
+                  870.0,
+                  596.3
+                ],
+                [
+                  885.0,
+                  590.0
+                ],
+                [
+                  900.0,
+                  584.8
+                ],
+                [
+                  915.0,
+                  580.7
+                ],
+                [
+                  930.0,
+                  577.7
+                ],
+                [
+                  945.0,
+                  575.9
+                ],
+                [
+                  960.0,
+                  575.3
+                ],
+                [
+                  975.0,
+                  575.9
+                ]
+              ],
+              "colour": "blue"
+            },
+            {
+              "sun": [
+                975.0,
+                575.9,
+                22
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s14b",
+      "act": "sunlight",
+      "type": "chart",
+      "start": 45.349,
+      "end": 48.14,
+      "caption": "about *9 hours* of daylight, not *15.*",
+      "teaches": "About 9 hours of daylight in December against 15 in June, at 40° N.",
+      "screen": "The same chart with its two chips: 'June · 15 h of daylight' above the amber peak and 'December · 9 h 20 min' above the blue one. The two bars under the horizon are the two days' lengths.",
+      "motion": "The December chip lands with '9 hours', beside the June chip already there; a slow push while both are read.",
+      "carries": "The amber and blue paths, which shrink into the third recap card.",
+      "transition": "The chart fades as three cards rise over it.",
+      "sound": "A tick for each chip.",
+      "check": "The June bar is 15.0/24 of the day's width and the December bar 9.3/24.",
+      "facts": [
+        "f8"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "The June path is whole: high and long. The December path starts lower and later.",
+          "draw": [
+            {
+              "line": [
+                120,
+                740,
+                1800,
+                740
+              ],
+              "width": 7
+            },
+            {
+              "label": [
+                600,
+                850
+              ],
+              "text": "6:00",
+              "size": 46,
+              "colour": "ink"
+            },
+            {
+              "label": [
+                960,
+                850
+              ],
+              "text": "noon",
+              "size": 46,
+              "colour": "ink"
+            },
+            {
+              "label": [
+                1320,
+                850
+              ],
+              "text": "18:00",
+              "size": 46,
+              "colour": "ink"
+            },
+            {
+              "curve": [
+                [
+                  525.0,
+                  729.4
+                ],
+                [
+                  540.0,
+                  713.8
+                ],
+                [
+                  555.0,
+                  697.8
+                ],
+                [
+                  570.0,
+                  681.5
+                ],
+                [
+                  585.0,
+                  664.9
+                ],
+                [
+                  600.0,
+                  648.1
+                ],
+                [
+                  615.0,
+                  631.1
+                ],
+                [
+                  630.0,
+                  614.0
+                ],
+                [
+                  645.0,
+                  596.6
+                ],
+                [
+                  660.0,
+                  579.1
+                ],
+                [
+                  675.0,
+                  561.5
+                ],
+                [
+                  690.0,
+                  543.8
+                ],
+                [
+                  705.0,
+                  526.0
+                ],
+                [
+                  720.0,
+                  508.2
+                ],
+                [
+                  735.0,
+                  490.4
+                ],
+                [
+                  750.0,
+                  472.6
+                ],
+                [
+                  765.0,
+                  454.9
+                ],
+                [
+                  780.0,
+                  437.3
+                ],
+                [
+                  795.0,
+                  419.8
+                ],
+                [
+                  810.0,
+                  402.6
+                ],
+                [
+                  825.0,
+                  385.7
+                ],
+                [
+                  840.0,
+                  369.2
+                ],
+                [
+                  855.0,
+                  353.2
+                ],
+                [
+                  870.0,
+                  338.1
+                ],
+                [
+                  885.0,
+                  323.9
+                ],
+                [
+                  900.0,
+                  311.2
+                ],
+                [
+                  915.0,
+                  300.3
+                ],
+                [
+                  930.0,
+                  291.9
+                ],
+                [
+                  945.0,
+                  286.5
+                ],
+                [
+                  960.0,
+                  284.7
+                ],
+                [
+                  975.0,
+                  286.5
+                ],
+                [
+                  990.0,
+                  291.9
+                ],
+                [
+                  1005.0,
+                  300.3
+                ],
+                [
+                  1020.0,
+                  311.2
+                ],
+                [
+                  1035.0,
+                  323.9
+                ],
+                [
+                  1050.0,
+                  338.1
+                ],
+                [
+                  1065.0,
+                  353.2
+                ],
+                [
+                  1080.0,
+                  369.2
+                ],
+                [
+                  1095.0,
+                  385.7
+                ],
+                [
+                  1110.0,
+                  402.6
+                ],
+                [
+                  1125.0,
+                  419.8
+                ],
+                [
+                  1140.0,
+                  437.3
+                ],
+                [
+                  1155.0,
+                  454.9
+                ],
+                [
+                  1170.0,
+                  472.6
+                ],
+                [
+                  1185.0,
+                  490.4
+                ],
+                [
+                  1200.0,
+                  508.2
+                ],
+                [
+                  1215.0,
+                  526.0
+                ],
+                [
+                  1230.0,
+                  543.8
+                ],
+                [
+                  1245.0,
+                  561.5
+                ],
+                [
+                  1260.0,
+                  579.1
+                ],
+                [
+                  1275.0,
+                  596.6
+                ],
+                [
+                  1290.0,
+                  614.0
+                ],
+                [
+                  1305.0,
+                  631.1
+                ],
+                [
+                  1320.0,
+                  648.1
+                ],
+                [
+                  1335.0,
+                  664.9
+                ],
+                [
+                  1350.0,
+                  681.5
+                ],
+                [
+                  1365.0,
+                  697.8
+                ],
+                [
+                  1380.0,
+                  713.8
+                ],
+                [
+                  1395.0,
+                  729.4
+                ]
+              ],
+              "colour": "orange"
+            },
+            {
+              "chip": [
+                640,
+                186
+              ],
+              "text": "June · 15 h of daylight"
+            },
+            {
+              "curve": [
+                [
+                  690.0,
+                  735.3
+                ],
+                [
+                  705.0,
+                  720.4
+                ],
+                [
+                  720.0,
+                  705.9
+                ],
+                [
+                  735.0,
+                  692.0
+                ],
+                [
+                  750.0,
+                  678.5
+                ],
+                [
+                  765.0,
+                  665.7
+                ],
+                [
+                  780.0,
+                  653.4
+                ],
+                [
+                  795.0,
+                  641.9
+                ],
+                [
+                  810.0,
+                  631.1
+                ],
+                [
+                  825.0,
+                  621.0
+                ],
+                [
+                  840.0,
+                  611.9
+                ],
+                [
+                  855.0,
+                  603.6
+                ],
+                [
+                  870.0,
+                  596.3
+                ],
+                [
+                  885.0,
+                  590.0
+                ],
+                [
+                  900.0,
+                  584.8
+                ],
+                [
+                  915.0,
+                  580.7
+                ],
+                [
+                  930.0,
+                  577.7
+                ],
+                [
+                  945.0,
+                  575.9
+                ],
+                [
+                  960.0,
+                  575.3
+                ],
+                [
+                  975.0,
+                  575.9
+                ]
+              ],
+              "colour": "blue"
+            },
+            {
+              "sun": [
+                975.0,
+                575.9,
+                22
+              ]
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "Both days are measured along the horizon: about 15 hours of daylight against about 9.",
+          "draw": [
+            {
+              "line": [
+                120,
+                740,
+                1800,
+                740
+              ],
+              "width": 7
+            },
+            {
+              "label": [
+                600,
+                850
+              ],
+              "text": "6:00",
+              "size": 46,
+              "colour": "ink"
+            },
+            {
+              "label": [
+                960,
+                850
+              ],
+              "text": "noon",
+              "size": 46,
+              "colour": "ink"
+            },
+            {
+              "label": [
+                1320,
+                850
+              ],
+              "text": "18:00",
+              "size": 46,
+              "colour": "ink"
+            },
+            {
+              "curve": [
+                [
+                  525.0,
+                  729.4
+                ],
+                [
+                  540.0,
+                  713.8
+                ],
+                [
+                  555.0,
+                  697.8
+                ],
+                [
+                  570.0,
+                  681.5
+                ],
+                [
+                  585.0,
+                  664.9
+                ],
+                [
+                  600.0,
+                  648.1
+                ],
+                [
+                  615.0,
+                  631.1
+                ],
+                [
+                  630.0,
+                  614.0
+                ],
+                [
+                  645.0,
+                  596.6
+                ],
+                [
+                  660.0,
+                  579.1
+                ],
+                [
+                  675.0,
+                  561.5
+                ],
+                [
+                  690.0,
+                  543.8
+                ],
+                [
+                  705.0,
+                  526.0
+                ],
+                [
+                  720.0,
+                  508.2
+                ],
+                [
+                  735.0,
+                  490.4
+                ],
+                [
+                  750.0,
+                  472.6
+                ],
+                [
+                  765.0,
+                  454.9
+                ],
+                [
+                  780.0,
+                  437.3
+                ],
+                [
+                  795.0,
+                  419.8
+                ],
+                [
+                  810.0,
+                  402.6
+                ],
+                [
+                  825.0,
+                  385.7
+                ],
+                [
+                  840.0,
+                  369.2
+                ],
+                [
+                  855.0,
+                  353.2
+                ],
+                [
+                  870.0,
+                  338.1
+                ],
+                [
+                  885.0,
+                  323.9
+                ],
+                [
+                  900.0,
+                  311.2
+                ],
+                [
+                  915.0,
+                  300.3
+                ],
+                [
+                  930.0,
+                  291.9
+                ],
+                [
+                  945.0,
+                  286.5
+                ],
+                [
+                  960.0,
+                  284.7
+                ],
+                [
+                  975.0,
+                  286.5
+                ],
+                [
+                  990.0,
+                  291.9
+                ],
+                [
+                  1005.0,
+                  300.3
+                ],
+                [
+                  1020.0,
+                  311.2
+                ],
+                [
+                  1035.0,
+                  323.9
+                ],
+                [
+                  1050.0,
+                  338.1
+                ],
+                [
+                  1065.0,
+                  353.2
+                ],
+                [
+                  1080.0,
+                  369.2
+                ],
+                [
+                  1095.0,
+                  385.7
+                ],
+                [
+                  1110.0,
+                  402.6
+                ],
+                [
+                  1125.0,
+                  419.8
+                ],
+                [
+                  1140.0,
+                  437.3
+                ],
+                [
+                  1155.0,
+                  454.9
+                ],
+                [
+                  1170.0,
+                  472.6
+                ],
+                [
+                  1185.0,
+                  490.4
+                ],
+                [
+                  1200.0,
+                  508.2
+                ],
+                [
+                  1215.0,
+                  526.0
+                ],
+                [
+                  1230.0,
+                  543.8
+                ],
+                [
+                  1245.0,
+                  561.5
+                ],
+                [
+                  1260.0,
+                  579.1
+                ],
+                [
+                  1275.0,
+                  596.6
+                ],
+                [
+                  1290.0,
+                  614.0
+                ],
+                [
+                  1305.0,
+                  631.1
+                ],
+                [
+                  1320.0,
+                  648.1
+                ],
+                [
+                  1335.0,
+                  664.9
+                ],
+                [
+                  1350.0,
+                  681.5
+                ],
+                [
+                  1365.0,
+                  697.8
+                ],
+                [
+                  1380.0,
+                  713.8
+                ],
+                [
+                  1395.0,
+                  729.4
+                ]
+              ],
+              "colour": "orange"
+            },
+            {
+              "chip": [
+                640,
+                186
+              ],
+              "text": "June · 15 h of daylight"
+            },
+            {
+              "curve": [
+                [
+                  690.0,
+                  735.3
+                ],
+                [
+                  705.0,
+                  720.4
+                ],
+                [
+                  720.0,
+                  705.9
+                ],
+                [
+                  735.0,
+                  692.0
+                ],
+                [
+                  750.0,
+                  678.5
+                ],
+                [
+                  765.0,
+                  665.7
+                ],
+                [
+                  780.0,
+                  653.4
+                ],
+                [
+                  795.0,
+                  641.9
+                ],
+                [
+                  810.0,
+                  631.1
+                ],
+                [
+                  825.0,
+                  621.0
+                ],
+                [
+                  840.0,
+                  611.9
+                ],
+                [
+                  855.0,
+                  603.6
+                ],
+                [
+                  870.0,
+                  596.3
+                ],
+                [
+                  885.0,
+                  590.0
+                ],
+                [
+                  900.0,
+                  584.8
+                ],
+                [
+                  915.0,
+                  580.7
+                ],
+                [
+                  930.0,
+                  577.7
+                ],
+                [
+                  945.0,
+                  575.9
+                ],
+                [
+                  960.0,
+                  575.3
+                ],
+                [
+                  975.0,
+                  575.9
+                ],
+                [
+                  990.0,
+                  577.7
+                ],
+                [
+                  1005.0,
+                  580.7
+                ],
+                [
+                  1020.0,
+                  584.8
+                ],
+                [
+                  1035.0,
+                  590.0
+                ],
+                [
+                  1050.0,
+                  596.3
+                ],
+                [
+                  1065.0,
+                  603.6
+                ],
+                [
+                  1080.0,
+                  611.9
+                ],
+                [
+                  1095.0,
+                  621.0
+                ],
+                [
+                  1110.0,
+                  631.1
+                ],
+                [
+                  1125.0,
+                  641.9
+                ],
+                [
+                  1140.0,
+                  653.4
+                ],
+                [
+                  1155.0,
+                  665.7
+                ],
+                [
+                  1170.0,
+                  678.5
+                ],
+                [
+                  1185.0,
+                  692.0
+                ],
+                [
+                  1200.0,
+                  705.9
+                ],
+                [
+                  1215.0,
+                  720.4
+                ],
+                [
+                  1230.0,
+                  735.3
+                ]
+              ],
+              "colour": "blue"
+            },
+            {
+              "chip": [
+                660,
+                478
+              ],
+              "text": "December · 9 h 20 min"
+            },
+            {
+              "line": [
+                509.0,
+                774,
+                1411.0,
+                774
+              ],
+              "colour": "orange",
+              "width": 12
+            },
+            {
+              "line": [
+                680.0,
+                798,
+                1240.0,
+                798
+              ],
+              "colour": "blue",
+              "width": 12
+            },
+            {
+              "label": [
+                1560,
+                200
+              ],
+              "text": "the Sun's path, 40° N",
+              "size": 46,
+              "colour": "white"
+            },
+            {
+              "cut": "the chart folds into a card"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "act": "recap",
+      "type": "recap",
+      "start": 48.14,
+      "end": 51.628,
+      "caption": "Steep light and long days: that's *summer.*",
+      "teaches": "The whole answer in one frame: the tilt, the steep light, the long day.",
+      "screen": "Three glass cards in a row, each 520 x 420: 'The axis leans 23.4°' with a small Earth and its axis; 'Steep light, small patch' with the steep amber beam beside the low blue one on their two patches; 'Long days: 15 h against 9' with the two Sun paths and their day bars. Above them: 'What makes a summer'.",
+      "motion": "The cards rise in turn with a slight forward tilt and settle, the second with 'steep light', the third with 'long days'; they breathe; at the end they shrink together toward the centre.",
+      "carries": "The amber of the three cards, which gathers into the flash.",
+      "transition": "The cards collapse to the centre and a flash opens the last frame.",
+      "sound": "Three soft card sounds as they land, before and between the words.",
+      "check": "Each small picture agrees with its big one: the axis at 23.4 degrees, the patches about 1 to 2.1, the June path higher and wider than December's.",
+      "facts": [
+        "f1",
+        "f7",
+        "f8"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "Three cards rise, one after another, each with the small picture of its idea.",
+          "draw": [
+            {
+              "glow": [
+                960,
+                600,
+                520
+              ],
+              "colour": "orange"
+            },
+            {
+              "label": [
+                960,
+                170
+              ],
+              "text": "What makes a summer",
+              "size": 50,
+              "colour": "white"
+            },
+            {
+              "card": [
+                120,
+                250,
+                520,
+                420
+              ],
+              "label": "The axis leans 23.4°"
+            },
+            {
+              "planet": [
+                380,
+                420,
+                110
+              ]
+            },
+            {
+              "line": [
+                320,
+                559,
+                440,
+                281
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "move": [
+                960,
+                760,
+                960,
+                660
+              ],
+              "text": "cards rise"
+            }
+          ]
+        },
+        {
+          "at": 0.5,
+          "note": "All three are up: the tilt, the steep light on a small patch, the long day.",
+          "draw": [
+            {
+              "glow": [
+                960,
+                600,
+                520
+              ],
+              "colour": "orange"
+            },
+            {
+              "label": [
+                960,
+                170
+              ],
+              "text": "What makes a summer",
+              "size": 50,
+              "colour": "white"
+            },
+            {
+              "card": [
+                120,
+                250,
+                520,
+                420
+              ],
+              "label": "The axis leans 23.4°"
+            },
+            {
+              "planet": [
+                380,
+                420,
+                110
+              ]
+            },
+            {
+              "line": [
+                320,
+                559,
+                440,
+                281
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "card": [
+                700,
+                250,
+                520,
+                420
+              ],
+              "label": "Steep light, small patch"
+            },
+            {
+              "arrow": [
+                1010,
+                290,
+                940,
+                520
+              ],
+              "colour": "orange"
+            },
+            {
+              "arrow": [
+                1070,
+                290,
+                1000,
+                520
+              ],
+              "colour": "orange"
+            },
+            {
+              "line": [
+                800,
+                530,
+                1120,
+                530
+              ],
+              "width": 7
+            },
+            {
+              "card": [
+                1280,
+                250,
+                520,
+                420
+              ],
+              "label": "Long days: 15 h against 9"
+            },
+            {
+              "curve": [
+                [
+                  1340,
+                  540
+                ],
+                [
+                  1420,
+                  400
+                ],
+                [
+                  1540,
+                  320
+                ],
+                [
+                  1660,
+                  400
+                ],
+                [
+                  1740,
+                  540
+                ]
+              ],
+              "colour": "orange"
+            },
+            {
+              "curve": [
+                [
+                  1440,
+                  540
+                ],
+                [
+                  1500,
+                  490
+                ],
+                [
+                  1540,
+                  470
+                ],
+                [
+                  1580,
+                  490
+                ],
+                [
+                  1640,
+                  540
+                ]
+              ],
+              "colour": "blue"
+            },
+            {
+              "line": [
+                1320,
+                540,
+                1760,
+                540
+              ],
+              "width": 6
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "The cards hold, breathing, then gather toward the centre for the last line.",
+          "draw": [
+            {
+              "glow": [
+                960,
+                600,
+                520
+              ],
+              "colour": "orange"
+            },
+            {
+              "label": [
+                960,
+                170
+              ],
+              "text": "What makes a summer",
+              "size": 50,
+              "colour": "white"
+            },
+            {
+              "card": [
+                120,
+                250,
+                520,
+                420
+              ],
+              "label": "The axis leans 23.4°"
+            },
+            {
+              "planet": [
+                380,
+                420,
+                110
+              ]
+            },
+            {
+              "line": [
+                320,
+                559,
+                440,
+                281
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "card": [
+                700,
+                250,
+                520,
+                420
+              ],
+              "label": "Steep light, small patch"
+            },
+            {
+              "arrow": [
+                1010,
+                290,
+                940,
+                520
+              ],
+              "colour": "orange"
+            },
+            {
+              "arrow": [
+                1070,
+                290,
+                1000,
+                520
+              ],
+              "colour": "orange"
+            },
+            {
+              "line": [
+                800,
+                530,
+                1120,
+                530
+              ],
+              "width": 7
+            },
+            {
+              "card": [
+                1280,
+                250,
+                520,
+                420
+              ],
+              "label": "Long days: 15 h against 9"
+            },
+            {
+              "curve": [
+                [
+                  1340,
+                  540
+                ],
+                [
+                  1420,
+                  400
+                ],
+                [
+                  1540,
+                  320
+                ],
+                [
+                  1660,
+                  400
+                ],
+                [
+                  1740,
+                  540
+                ]
+              ],
+              "colour": "orange"
+            },
+            {
+              "curve": [
+                [
+                  1440,
+                  540
+                ],
+                [
+                  1500,
+                  490
+                ],
+                [
+                  1540,
+                  470
+                ],
+                [
+                  1580,
+                  490
+                ],
+                [
+                  1640,
+                  540
+                ]
+              ],
+              "colour": "blue"
+            },
+            {
+              "line": [
+                1320,
+                540,
+                1760,
+                540
+              ],
+              "width": 6
+            },
+            {
+              "move": [
+                300,
+                720,
+                800,
+                720
+              ],
+              "text": "gather"
+            },
+            {
+              "cut": "flash into the last line"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "act": "recap",
+      "type": "endcard",
+      "start": 51.628,
+      "end": 56.512,
+      "script": "It's the tilt, not the distance.",
+      "teaches": "The line to remember, said and then held as a poster.",
+      "screen": "The Earth, 380 px across, at the top centre (960, 300), leaning on its amber axis and turning. Under it, two lines of metal type: 'It's the tilt,' with 'tilt' in amber, and 'not the distance.' Under them a small line in mono capitals: 'EARTH'S AXIS · 23.4°'. A warm light on the floor below.",
+      "motion": "A flash; the Earth settles from large to its place; the two lines arrive by letter with the voice; a sheen crosses; then the frame holds for two seconds after the last word, the light swelling and a 2% push in.",
+      "transition": "The film ends on this frame; the music fades under it.",
+      "sound": "The second big hit on the cut, before the line; the bed fades over the hold.",
+      "check": "The line is fully readable at least two seconds before the end; nothing moves abruptly in the hold.",
+      "facts": [
+        "f1",
+        "f2"
+      ],
+      "frames": [
+        {
+          "at": 0.0,
+          "note": "A flash; the Earth settles at the top of the frame, leaning, still turning.",
+          "draw": [
+            {
+              "glow": [
+                960,
+                760,
+                460
+              ],
+              "colour": "orange"
+            },
+            {
+              "planet": [
+                960,
+                300,
+                190
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                856,
+                541,
+                1064,
+                59
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "camera": "pull"
+            }
+          ]
+        },
+        {
+          "at": 0.5,
+          "note": "The line to remember arrives by letter under it.",
+          "draw": [
+            {
+              "glow": [
+                960,
+                760,
+                460
+              ],
+              "colour": "orange"
+            },
+            {
+              "planet": [
+                960,
+                300,
+                190
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                856,
+                541,
+                1064,
+                59
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "title": [
+                960,
+                660
+              ],
+              "text": "It's the tilt,\nnot the distance.",
+              "size": 124,
+              "accent": "tilt,"
+            }
+          ]
+        },
+        {
+          "at": 1.0,
+          "note": "The poster holds for more than two seconds, breathing: the light swells and the frame pushes in a little.",
+          "draw": [
+            {
+              "glow": [
+                960,
+                760,
+                460
+              ],
+              "colour": "orange"
+            },
+            {
+              "planet": [
+                960,
+                300,
+                190
+              ],
+              "light": "left"
+            },
+            {
+              "line": [
+                856,
+                541,
+                1064,
+                59
+              ],
+              "colour": "orange",
+              "width": 7
+            },
+            {
+              "title": [
+                960,
+                660
+              ],
+              "text": "It's the tilt,\nnot the distance.",
+              "size": 124,
+              "accent": "tilt,"
+            },
+            {
+              "label": [
+                960,
+                910
+              ],
+              "text": "EARTH'S AXIS · 23.4°",
+              "size": 46,
+              "colour": "white"
+            },
+            {
+              "camera": "push"
+            },
+            {
+              "cut": "end"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
