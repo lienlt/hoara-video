@@ -1,1 +1,5 @@
 /out/
+/context/
+__pycache__/
+/docs/brief.md
+/.sources/

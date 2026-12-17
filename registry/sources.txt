@@ -1,0 +1,17 @@
+https://github.com/blender/blender
+https://github.com/mrdoob/three.js
+https://github.com/godotengine/godot
+https://github.com/remotion-dev/remotion
+https://github.com/FFmpeg/FFmpeg
+https://github.com/DvaitAI-tech/anim-studio
+https://github.com/AsimAslah/AI-Cartoon-Studio
+https://github.com/Sttrevens/GameDirector
+https://github.com/sapatevaibhav/gamescene
+https://github.com/jbqneto/programing-video-engine
+https://github.com/htekdev/explainer-3d
+https://github.com/pmndrs/react-three-fiber
+https://github.com/pmndrs/drei
+https://github.com/dimforge/rapier
+https://github.com/ManimCommunity/manim
+https://github.com/Hmzbo/animation-skills
+https://github.com/Leonxlnx/escapement
