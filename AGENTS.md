@@ -1,4 +1,5 @@
 # Quy trình HÓA RA
+Luồng LIÊN hiện dùng editorial/ với React SVG và năm PNG riêng. Dùng ./hoara render editorial. Các mẫu 3D chỉ để kiểm thử tương thích.
 Áp dụng tám nhóm trong channel/README.md và channel/patterns.json cho mọi tập. Ghi bằng chứng Mute Test, Squint Test và Claim Ledger. Đọc context/00-MASTER-CONTEXT.md khi có và spec của tập. Kiểm tra quyền, phê duyệt góc và trạng thái rig trước sản xuất. Giữ HOLD khi thiếu đầu vào. Không đưa tài liệu riêng vào Git.
 
 Tra registry/capability-registry.json và components trước khi viết thêm. Chỉ dùng năng lực đã kiểm định trong đúng phạm vi. Cập nhật registry, hợp đồng và test khi thêm component.

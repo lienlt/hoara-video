@@ -80,8 +80,8 @@
   {
     "id": "14",
     "name": "Acting và gesture",
-    "module": null,
-    "status": "DEFERRED"
+    "module": "editorial/index.jsx",
+    "status": "TEST_FIXTURE"
   },
   {
     "id": "15",
@@ -182,8 +182,8 @@
   {
     "id": "31",
     "name": "Scene transitions",
-    "module": null,
-    "status": "DEFERRED"
+    "module": "editorial/index.jsx",
+    "status": "TEST_FIXTURE"
   },
   {
     "id": "32",
@@ -194,8 +194,8 @@
   {
     "id": "33",
     "name": "Visual effects",
-    "module": null,
-    "status": "DEFERRED"
+    "module": "editorial/index.jsx",
+    "status": "TEST_FIXTURE"
   },
   {
     "id": "34",

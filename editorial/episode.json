@@ -1,0 +1,52 @@
+{
+  "id": "LienEditorial",
+  "renderer": "Remotion React SVG",
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "frames": 480,
+  "audio": [],
+  "assets": {
+    "lien/0.png": "2901ecab11a4a9b2673d27fd7cee198c19d85a9897698986c230789c75f9faba",
+    "lien/1.png": "a473c421b50b98b32a13b068fa01a808843d585dcc0a808bc9acba03d062e66e",
+    "lien/2.png": "5405b13b9d456c43db8cabbe74f5bdd516b21fb297a6501f2bf8caeb90f61ffa",
+    "lien/3.png": "9205b0083bf357db3ed0eb13ca3b72505861eafda771d4fcb49e6d00a5754a61",
+    "lien/4.png": "623ca484f472dee998e9c8a12c5b3245d978dddc2347aaa712152a2f155987ef"
+  },
+  "poses": [
+    "phone",
+    "reaction",
+    "self-check",
+    "guide",
+    "smile"
+  ],
+  "review": "HOLD",
+  "timeline": {
+    "W02": [
+      0,
+      100
+    ],
+    "clipPath": [
+      101,
+      122
+    ],
+    "W04": [
+      123,
+      215
+    ],
+    "A-DUAL": [
+      216,
+      371
+    ],
+    "A-UI-CTRL": [
+      287,
+      302
+    ],
+    "return": [
+      372,
+      479
+    ]
+  }
+}

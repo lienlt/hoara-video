@@ -20,7 +20,7 @@
   },
   {
     "id": "mechanism", "title": "Cơ chế", "domains": [8, 9, 13, 14, 16, 20],
-    "rule": "Dùng 3D hoặc mô phỏng cho cấu trúc không gian và chuyển động vật lý. Lớp SVG/2D HUD giữ nhãn thuật ngữ, mũi tên, vòng phóng to PiP và đối chứng A/B rõ trên điện thoại. Dùng duy nhất màu nhấn amber #E9AC43 trên nền navy để chỉ điểm thay đổi hoặc bất ổn định.",
+    "rule": "Dùng 2D Editorial Vector với Remotion/React SVG thuần, không WebGL hoặc 3D. LIÊN dùng năm pose PNG tách nền và mí mắt SVG. W02 là bối cảnh, clipPath kính tròn chuyển vào mặt cắt W04. Dựng A-DUAL và nút gạt A-UI-CTRL bằng SVG/CSS theo frame. Giữ nhãn và mũi tên rõ trên điện thoại. Dùng duy nhất màu nhấn amber #E9AC43 trên nền navy để chỉ điểm thay đổi hoặc bất ổn định.",
     "accent": "#E9AC43", "background": "navy", "squint_test_seconds": 1,
     "acceptance": "Squint Test 1s bắt buộc. Nhìn lướt trên điện thoại trong một giây vẫn phân biệt ngay A và B."
   },

@@ -1,8 +1,20 @@
 # HÓA RA · Universal Video Engine
 
-Lệnh chính là `./hoara`. Bản thử nghiệm chạy trên CPU, dựng mô hình kiểm thử bằng Blender và ghép tiêu đề, âm thanh, video bằng FFmpeg. Chỉ nhận TEST_FIXTURE. Chưa duyệt sản xuất kênh.
+Luồng chính của LIÊN là [2D Editorial Vector](editorial/README.md), dùng React, Remotion, SVG/CSS và năm PNG riêng. Cài Python theo requirements.txt, Node 24, Chromium, FFmpeg và ffprobe. Đặt gói pose vào editorial/public/lien trước khi chạy.
 
-## Chạy nhanh
+```sh
+npm ci --prefix editorial
+./hoara validate editorial
+./hoara inspect-assets editorial
+./hoara compile editorial
+./hoara render editorial
+./hoara qa editorial
+./hoara export editorial
+```
+
+Tệp xuất ở out/editorial/full/LIEN-Editorial.mp4. Dùng --preview cho cả render, qa và export nếu cần bản 540 × 960. Tuyến này chạy độc lập với Blender.
+
+## Bộ kiểm thử 3D cũ
 
 Dùng Python 3.12 trong virtualenv, Blender 4.3.2, FFmpeg 7.1.5 có ffprobe, flite, drawtext, libx264 và font DejaVu Sans. Chạy từ thư mục gốc.
 

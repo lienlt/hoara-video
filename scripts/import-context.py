@@ -9,6 +9,9 @@ import zipfile
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(root))
+from engine.channel_style import apply
+
 target = root / "context"
 archive = Path(sys.argv[1])
 patterns = (root / "channel/patterns.json").read_text()
@@ -112,6 +115,7 @@ with tempfile.TemporaryDirectory(
             z.extractall(base)
         else:
             sys.exit("Unknown archive")
+    apply(base)
     if (base / "pattern-bank/patterns.json").read_text() != patterns:
         sys.exit("Stale pattern bank")
     if target.exists():
