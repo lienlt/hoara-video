@@ -17,13 +17,15 @@ def context():
     base = ROOT / "context"
     if not base.exists():
         return "TEST_FIXTURE_ONLY"
-    if "version: 1.3.0" not in (base / "00-MASTER-CONTEXT.md").read_text():
+    if "version: 1.4.0" not in (base / "00-MASTER-CONTEXT.md").read_text():
         raise ValueError("Wrong context version")
+    if read(base / "pattern-bank/patterns.json") != read("channel/patterns.json"):
+        raise ValueError("Stale channel patterns")
     character = read(base / "registries/registry.json")["character"]
     if not (base / character["master"]).is_file():
         raise ValueError("BLOCKED_ASSET master")
     return dict(
-        version="1.3.0",
+        version="1.4.0",
         character=character["id"],
         rig=character["rig_status"],
         approval="HOLD",
@@ -86,6 +88,9 @@ def compile_spec(path, preview=False):
             raise ValueError("Missing capability " + key)
     if any(c["frame"] >= cursor for c in spec["audio"]):
         raise ValueError("Cue outside timeline")
+    spec["channel"] = dict(
+        version="1.4.0", patterns=read("channel/patterns.json"), review="NOT_RUN"
+    )
     spec.update(context=context(), frames=cursor, required=sorted(required))
     jsonschema.validate(spec, read("contracts/production-ir.json"))
     return spec

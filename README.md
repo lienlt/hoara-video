@@ -18,8 +18,12 @@ python -m pip install -r requirements.txt
 
 Mở `out/demo/preview/episode/demo.mp4`. Bỏ --preview ở cả ba lệnh cuối để dựng và xuất 1080 × 1920. Tập reuse minh họa ghép cảnh từ hai bộ dựng.
 
-## Context V1.3
+## Context V1.4
 
-Chạy `python scripts/import-context.py /path/to/HOARA-MASTER-CONTEXT-V1.3.zip` một lần. Trình nhập kiểm SHA-256 trước khi giải nén. Context, tài liệu gốc, ảnh riêng và video nằm ngoài Git. Nếu chưa nhập, CLI chỉ chạy mẫu độc lập. Nếu đã nhập, kiểm phiên bản, registry và ảnh chuẩn, ghi HOLD vào IR. Chưa thực thi toàn bộ 24 miền hoặc Human Gate V4.0.
+[Đặc tả toàn kênh](channel/README.md) và [tám pattern](channel/patterns.json) thay thế kho cũ. Compiler đưa đầy đủ quy tắc vào channel.patterns trong IR kể cả khi thiếu ZIP. Trạng thái NOT_RUN yêu cầu kiểm nội dung riêng. QA kỹ thuật không tự chấm Mute Test, Squint Test hoặc xác thực Claim Ledger.
+
+- Cài mới bằng `python scripts/import-context.py /path/to/HOARA-MASTER-CONTEXT-V1.4.zip`. Có thể dùng ZIP gốc V1.3 để tạo V1.4.
+- Nâng cấp bản V1.3 nguyên gốc bằng `python scripts/import-context.py /path/to/HOARA-MASTER-CONTEXT-V1.3.zip --upgrade`. Giữ ZIP cũ để đối chiếu. Nếu có chỉnh sửa riêng, script dừng trước khi thay thư mục.
+- Ảnh nhận diện và context đầy đủ nằm ngoài Git. Thiếu rig hoặc phê duyệt vẫn giữ HOLD.
 
 Xem [kiến trúc](docs/architecture.md), [spec](docs/production-spec-contract.md), [quy trình](docs/render-workflow.md), [kiểm thử](docs/testing.md) và [báo cáo](reports/HOARA-ENGINE-ACQUISITION-REPORT.md). Motion Educator cùng các script cũ vẫn dùng được riêng theo [hướng dẫn cũ](docs/ENGINE_RUNTIME_MAP.md).
