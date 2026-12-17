@@ -1,5 +1,8 @@
 # HÓA RA • 2D Editorial Vector
 
+[HOARA-CHANNEL-SPEC-v0.3-2D-LOCKED](../channel/README.md) áp dụng cho mọi tập mới và audit. Chỉ khóa thiết kế. Mẫu 24 fps im lặng và các bài kiểm thử Blender cũ không đạt chuẩn xuất bản 30 fps. Khi có context riêng đã giải nén, chạy `python -m engine.channel_style` từ gốc repo để đồng bộ quy tắc.
+
+
 Mẫu dọc 20 giây về chớp mắt, 1080 × 1920, 24 fps. Bản duyệt hình im lặng. Các câu về nước mắt và hình giải phẫu cần duyệt chuyên môn trước phát hành. Đây là sơ đồ diễn giải, không mô phỏng tốc độ khô thực tế.
 
 ## Chạy độc lập

@@ -1,41 +1,62 @@
-"""Apply the current visual policy to private imports without changing identity files."""
-from pathlib import Path
-import shutil
+"""Synchronize the design contract while retaining local assets and approvals."""
+import hashlib
 import json
+import shutil
+from pathlib import Path
 
-OLD = "Dùng 3D hoặc mô phỏng cho cấu trúc không gian và chuyển động vật lý. Lớp SVG/2D HUD giữ nhãn thuật ngữ, mũi tên, vòng phóng to PiP và đối chứng A/B rõ trên điện thoại."
-NEW = ("Dùng 2D Editorial Vector với Remotion/React SVG thuần, không WebGL hoặc 3D. "
-       "LIÊN dùng năm pose PNG tách nền và mí mắt SVG. W02 là bối cảnh, clipPath kính tròn chuyển vào mặt cắt W04. "
-       "Dựng A-DUAL và nút gạt A-UI-CTRL bằng SVG/CSS theo frame. Giữ nhãn và mũi tên rõ trên điện thoại.")
+ROOT = Path(__file__).resolve().parents[1]
+CHANNEL = ROOT / "channel"
 
 
-STRUCTURE = "Chia phần giải thích thành đoạn ngắn có nhãn rõ."
-CLEAN = "Chia phần giải thích thành đoạn ngắn. Ảnh và video không hiện số trang, tên phần, mã cảnh, ID tài sản, logo góc hay tag cấu trúc. Chỉ hiện lời thoại, thuật ngữ và điều kiện cần so sánh."
-EYE = "Dùng A-EYE-2D và A-FILM-2D cho mặt cắt. A-DUAL-2D xếp dọc hai bản cùng viewBox, chỉ đổi nhịp chớp hoặc độ khép. Không vẽ vết nứt mô."
+def policy():
+    data = json.loads((CHANNEL / "policy.json").read_text())
+    if hashlib.sha256((CHANNEL / data["source"]).read_bytes()).hexdigest() != data["sha256"]:
+        raise ValueError("Channel specification hash mismatch")
+    return data
 
 
 def apply(base):
-    for p in Path(base).rglob('*'):
-        if p.suffix in ('.md', '.json'):
-            old = p.read_text()
-            updated = old.replace(OLD, NEW).replace('Ưu tiên 3D cách điệu', 'Dùng 2D Editorial Vector')
-            updated = updated.replace(STRUCTURE, CLEAN).replace("Dựng A-DUAL và nút gạt A-UI-CTRL bằng SVG/CSS theo frame.", EYE)
-            if updated != old:
-                p.write_text(updated)
+    base = Path(base)
+    lock = policy()
+    bank = base / "pattern-bank"
+    previous = json.loads((bank / "patterns.json").read_text())
+    rules = {r["id"]: r for r in json.loads((CHANNEL / "patterns.json").read_text())}
+    for p in base.rglob("*.md"):
+        if p.parent == bank:
+            continue
+        text = old = p.read_text()
+        for r in previous:
+            if r["id"] in rules:
+                for field in ("rule", "acceptance"):
+                    text = text.replace(r[field], rules[r["id"]][field])
+        if text != old:
+            p.write_text(text)
+    for name in ("patterns.json", "README.md", "policy.json", lock["source"]):
+        shutil.copyfile(CHANNEL / name, bank / name)
+    shutil.copyfile(CHANNEL / "eye-assets.json", base / "registries/eye-assets.json")
+    master = base / "00-MASTER-CONTEXT.md"
+    text = master.read_text().replace("status: READY_FOR_REVIEW", "status: DESIGN_ONLY")
+    for old in ("Ưu tiên 3D cách điệu", "Dùng 2D Editorial Vector"):
+        text = text.replace(old + ", 9:16, 60–90 giây linh hoạt.",
+                            "Dùng 2D Editorial Vector, 9:16, chọn thời lượng theo mode A/B/C.")
+    if lock["id"] not in text:
+        intro = (f"## Điều phối\nĐọc [{lock['id']}](pattern-bank/{lock['source']}) trước khi thiết kế. "
+                 "Chuẩn này thay các chỉ dẫn sáng tạo và kỹ thuật xung đột. "
+                 "Chỉ khóa thiết kế. Giữ nguyên kiểm chứng nguồn, quyền và phê duyệt.\n")
+        text = text.replace("## Điều phối", intro, 1)
+    master.write_text(text)
+    registry = base / "registries/registry.json"
+    data = json.loads(registry.read_text())
+    data.update(channel_spec="pattern-bank/" + lock["source"], policy="pattern-bank/policy.json",
+                design_status=lock["scope"], eye_assets="registries/eye-assets.json",
+                export_policy=lock["export_policy"])
+    character = data["character"]
+    character.update(active_asset="A-LIEN", active_renderer="2D Editorial Vector",
+                     asset_status=lock["shared"]["A-LIEN"])
+    character.pop("editorial", None)
+    character["legacy_demo"] = json.loads((ROOT / "editorial/episode.json").read_text())
+    registry.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
 
-    master = Path(base) / "00-MASTER-CONTEXT.md"
-    if master.exists():
-        source = Path(__file__).resolve().parents[1] / "channel/eye-assets.json"
-        shutil.copyfile(source, Path(base) / "registries/eye-assets.json")
-        if "registries/eye-assets.json" not in master.read_text():
-            master.write_text(master.read_text().replace("## Điều phối", "## Điều phối\n" + CLEAN + " Xem [tài sản mắt 2D](registries/eye-assets.json).\n"))
 
-        registry = Path(base) / "registries/registry.json"
-        data = json.loads(registry.read_text())
-        data["eye_assets"] = "registries/eye-assets.json"
-        data["export_policy"] = json.loads(source.read_text())["export_policy"]
-        spec = source.parents[1] / "editorial/episode.json"
-        if spec.exists():
-            data["character"]["editorial"] = json.loads(spec.read_text())
-            data["character"]["active_renderer"] = "2D Editorial Vector"
-        registry.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+if __name__ == "__main__":
+    apply(ROOT / "context")

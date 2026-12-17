@@ -40,3 +40,18 @@ class Channel(unittest.TestCase):
         for rule in read("channel/patterns.json"):
             for key in ("title", "rule", "acceptance"):
                 self.assertIn(rule[key], text)
+
+    def test_design_lock(self):
+        from engine.channel_style import policy
+        lock = policy()
+        self.assertEqual(lock["id"], "HOARA-CHANNEL-SPEC-v0.3-2D-LOCKED")
+        self.assertEqual(lock["scope"], "DESIGN_ONLY")
+        self.assertEqual(lock["video"]["fps"], [30, 1])
+        self.assertEqual(lock["audio"]["samples_per_frame"] * 30, lock["audio"]["rate_hz"])
+        self.assertEqual(lock["zoom"]["boundaries"], [0, 6, 14, 20, 24])
+        self.assertEqual(set(lock["modes"]), {"A", "B", "C"})
+        self.assertEqual(len(lock["shared"]), 10)
+        self.assertEqual(len(lock["gates"]), 5)
+        self.assertEqual(len(lock["prototype_order"]), 4)
+        self.assertTrue(set(lock["shared"]).isdisjoint(lock["episode_specific"]["H01"]))
+        self.assertEqual(compile_spec(ROOT / "episodes/demo/spec.md")["channel"]["policy"], lock)

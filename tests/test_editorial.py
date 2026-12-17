@@ -9,8 +9,7 @@ from engine.editorial import ROOT, run_editorial
 
 class Editorial(unittest.TestCase):
     def test_private_assets_required(self):
-        spec = (ROOT / "editorial/episode.json").read_text()
-        with patch.object(Path, "read_text", return_value=spec), patch.object(
+        with patch.object(
             Path, "is_file", return_value=False
         ), self.assertRaisesRegex(SystemExit, "BLOCKED_ASSET"):
             run_editorial(SimpleNamespace(shot=None, preview=False))

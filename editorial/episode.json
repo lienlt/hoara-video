@@ -49,5 +49,12 @@
     "A-EYE-2D",
     "A-FILM-2D",
     "A-DUAL-2D"
+  ],
+  "scope": "LEGACY_DEMO_ONLY",
+  "policy_gaps": [
+    "24 fps",
+    "silent",
+    "legacy palette and safe zones",
+    "unverified poses and zoom"
   ]
 }

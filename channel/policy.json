@@ -1,0 +1,115 @@
+{
+  "id": "HOARA-CHANNEL-SPEC-v0.3-2D-LOCKED",
+  "source": "hoara-channel-spec-v0-3-2d-locked.md",
+  "sha256": "6c7e8e12cd42966b132116448fc84595742e0a256fb6a1d48930a0d69806d5ec",
+  "status": "CHANNEL_SPEC_LOCKED",
+  "scope": "DESIGN_ONLY",
+  "renderer": "Remotion + React/SVG/CSS + alpha PNG",
+  "video": {
+    "size": [
+      1080,
+      1920
+    ],
+    "fps": [
+      30,
+      1
+    ],
+    "interval": "[start,end)",
+    "color": "Rec.709",
+    "safe_px": {
+      "left": 108,
+      "right": 108,
+      "top": 192,
+      "bottom": 346
+    },
+    "font": "Be Vietnam Pro",
+    "max_lines": 2,
+    "min_contrast": 7
+  },
+  "audio": {
+    "rate_hz": 48000,
+    "samples_per_frame": 1600,
+    "mono_check": true,
+    "lufs": -14,
+    "max_dbtp": -1,
+    "sfx_tolerance_frames": 1
+  },
+  "palette": {
+    "ivory": "#F6F4ED",
+    "navy": "#334E68",
+    "sage": "#8FAF9C",
+    "auburn": "#925B48",
+    "amber": "#E9AC43"
+  },
+  "modes": {
+    "A": [
+      "causal",
+      45,
+      90
+    ],
+    "B": [
+      "dual",
+      90,
+      135
+    ],
+    "C": [
+      "myth_rebuttal",
+      120,
+      180
+    ]
+  },
+  "zoom": {
+    "frames": 24,
+    "boundaries": [
+      0,
+      6,
+      14,
+      20,
+      24
+    ],
+    "directions": [
+      "in",
+      "out"
+    ],
+    "subtitles": false,
+    "cues": {
+      "lens_click": 0,
+      "whoosh_peak": 12,
+      "low_tick": 18
+    },
+    "optional_soft_chime": 20
+  },
+  "shared": {
+    "A-LIEN": "PROTOTYPE_REQUIRED",
+    "A-OFFICE": "PROTOTYPE_REQUIRED",
+    "A-TRANS-ZOOM": "PROTOTYPE_REQUIRED",
+    "A-UI-SUB": "PROTOTYPE_REQUIRED",
+    "A-UI-LABEL": "PROTOTYPE_REQUIRED",
+    "A-UI-CTRL": "PROTOTYPE_REQUIRED",
+    "A-UI-ARROW": "PROTOTYPE_REQUIRED",
+    "A-UI-PIP": "PROTOTYPE_REQUIRED",
+    "A-VOICE-REF": "MISSING",
+    "A-SOUND-KIT": "MISSING"
+  },
+  "episode_specific": {
+    "H01": [
+      "A-EYE-2D",
+      "A-FILM-2D",
+      "A-DUAL-2D"
+    ]
+  },
+  "gates": [
+    "Claim Ledger",
+    "Mute Test 3s",
+    "Squint Test 1s",
+    "Nhịp lời & Safe Zone",
+    "Kỹ thuật âm & video"
+  ],
+  "prototype_order": [
+    "PT-RIG-01",
+    "PT-TRANS-01",
+    "PT-SVG-01",
+    "PT-AUDIO-01"
+  ],
+  "export_policy": "Ảnh và video chỉ hiện nội dung. Không in số trang, tên phần, chỉ số cảnh, mã tài sản, logo góc hay tag quy trình. Cho phép thuật ngữ, lời thoại và điều kiện so sánh."
+}

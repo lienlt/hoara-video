@@ -1,6 +1,7 @@
 import hashlib, json, re
 from pathlib import Path
 import jsonschema
+from .channel_style import policy
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -89,7 +90,7 @@ def compile_spec(path, preview=False):
     if any(c["frame"] >= cursor for c in spec["audio"]):
         raise ValueError("Cue outside timeline")
     spec["channel"] = dict(
-        version="1.4.0", patterns=read("channel/patterns.json"), review="NOT_RUN"
+        version="1.4.0", policy=policy(), patterns=read("channel/patterns.json"), review="NOT_RUN"
     )
     spec.update(context=context(), frames=cursor, required=sorted(required))
     jsonschema.validate(spec, read("contracts/production-ir.json"))

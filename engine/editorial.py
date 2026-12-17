@@ -6,6 +6,7 @@ import subprocess
 from pathlib import Path
 
 from .compiler import ROOT
+from .channel_style import policy
 from .pipeline import qa
 
 
@@ -13,6 +14,7 @@ def run_editorial(args):
     base = ROOT / 'editorial'
     spec = json.loads((base / 'episode.json').read_text())
     spec['channel'] = json.loads((ROOT / 'channel/patterns.json').read_text())
+    spec['channel_policy'] = policy()
     spec['eye_assets'] = json.loads((ROOT / 'channel/eye-assets.json').read_text())
     if args.shot:
         raise SystemExit('Editorial uses a continuous composition. Omit --shot.')

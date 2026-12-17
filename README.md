@@ -1,5 +1,8 @@
 # HÓA RA · Universal Video Engine
 
+[HOARA-CHANNEL-SPEC-v0.3-2D-LOCKED](channel/README.md) áp dụng cho mọi tập mới và audit. Chỉ khóa thiết kế. Mẫu 24 fps im lặng và các bài kiểm thử Blender cũ không đạt chuẩn xuất bản 30 fps. Khi có context riêng đã giải nén, chạy `python -m engine.channel_style` từ gốc repo để đồng bộ quy tắc.
+
+
 Luồng chính của LIÊN là [2D Editorial Vector](editorial/README.md), dùng React, Remotion, SVG/CSS và năm PNG riêng. Cài Python theo requirements.txt, Node 24, Chromium, FFmpeg và ffprobe. Đặt gói pose vào editorial/public/lien trước khi chạy.
 
 ```sh
