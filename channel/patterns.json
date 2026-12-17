@@ -29,18 +29,11 @@
       14,
       20
     ],
-    "rule": "Khóa nhất quán **1 bộ `A-LIEN` (5 PNG tách nền + lớp mí mắt SVG)** vừa trải nghiệm thật vừa dẫn khám phá (tùy chọn *host cue* góc nhỏ), có tối thiểu **1 nhịp phản ứng đời thường gần gũi** (bất ngờ, tự kiểm tra, bật cười nhẹ). Không nhân hóa não, tế bào hay cơ quan nội tạng.",
-    "lead": "LIÊN",
+    "rule": "Casting theo trải nghiệm, nghề, bối cảnh và hành động của từng tập. Giữ nhất quán từng người trong tập. Có ít nhất một phản ứng đời thường. Không nhân hóa não, tế bào hoặc nội tạng.",
+    "lead": "EPISODE_SPECIFIC",
     "min_reactions": 1,
-    "acceptance": "Một LIÊN duy nhất, ít nhất một phản ứng. Không nhân hóa não, tế bào hoặc nội tạng.",
-    "asset": "A-LIEN",
-    "poses": [
-      "typing",
-      "pause",
-      "observe",
-      "smile",
-      "point"
-    ]
+    "acceptance": "Đối chiếu khuôn mặt, vóc dáng, tóc, trang phục, giọng, đạo cụ và rig giữa các shot. Phản ứng phải đọc được khi tắt tiếng.",
+    "continuity": "within_episode"
   },
   {
     "id": "structure",
@@ -77,11 +70,11 @@
       16,
       20
     ],
-    "rule": "**100% 2D Vector Cutaway / SVG thuần**: nhãn thuật ngữ, mũi tên nén/xả (`A-UI-ARROW`), nút gạt trạng thái (`A-UI-CTRL`), khung phóng to đơn hoặc cụm 2–4 vòng (`A-UI-PIP`) và khung so sánh A/B chung `viewBox`. Dùng `amber #E9AC43` trên nền `navy #334E68` cho điểm biến đổi/bất ổn; vượt **Squint Test 1s**.",
+    "rule": "Dựng cơ chế bằng mô phỏng hoặc mặt cắt 3D trong Blender. Đối chứng chỉ thay một biến, giữ hình học, tỉ lệ, thời gian, góc máy và ánh sáng tương đương. Dùng amber #E9AC43 trên navy #334E68 để nhấn điểm thay đổi.",
     "accent": "#E9AC43",
     "background": "navy",
     "squint_test_seconds": 1,
-    "acceptance": "Squint Test 1s trên điện thoại. Cyan chỉ dùng với nhãn (mô phỏng). Không minh họa loang thành vết nứt mô.",
+    "acceptance": "Squint Test 1s trên điện thoại. Nhãn rõ, ghi mô phỏng khi cần. Không suy ra số đo từ hoạt hình hoặc vẽ tổn thương giả.",
     "navy": "#334E68"
   },
   {
@@ -106,10 +99,9 @@
       15,
       16
     ],
-    "rule": "Chuyển đổi theo **mục đích nhận thức**: *Close-up* đồng cảm ở Hook → **chuyển cảnh chữ ký `A-TRANS-ZOOM` (vòng kính tròn `24f`)** vào `W04` → khung `SVG` khóa tĩnh khi đọc nhãn hoặc so sánh đối chứng A/B.",
-    "acceptance": "Kiểm tâm kính, không có frame đen hoặc phụ đề trong chuyển cảnh. Giữ khung tĩnh khi đọc nhãn hoặc so A/B.",
-    "transition": "A-TRANS-ZOOM",
-    "frames": 24
+    "rule": "Cận cảnh hành động để tạo đồng cảm. Dùng dolly, tracking hoặc match cut có động cơ để đi từ đời thường vào cơ chế. Khóa macro hoặc orthographic khi đọc nhãn và đối chứng.",
+    "acceptance": "Ghi tiêu cự, điểm nét, trục nhìn, chuyển động và thời lượng theo shot. Độ sâu trường ảnh không che thông tin. Kiểm tra liên tục ở hai đầu chuyển cảnh.",
+    "transition": "SHOT_SPECIFIC"
   },
   {
     "id": "sound",

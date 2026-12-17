@@ -1,4 +1,4 @@
-"""Create the private V1.4 context from the pinned original or a V1.4 export."""
+"""Migrate a pinned legacy bundle to the private V2.0 context."""
 
 import hashlib
 import json

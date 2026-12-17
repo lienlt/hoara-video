@@ -10,9 +10,9 @@
       "properties":{"start":{"type":"integer","minimum":0},"version":{"type":"integer","minimum":1}}
     }},
     "channel":{"type":"object","required":["version","patterns","review"],"properties":{
-      "version":{"const":"1.4.0"},"review":{"const":"NOT_RUN"},
+      "version":{"const":"2.0.0"},"review":{"const":"NOT_RUN"},
       "patterns":{"type":"array","minItems":8,"maxItems":8,"uniqueItems":true,"items":{"type":"object","required":["id","title","rule","acceptance"]}}
     }},
-    "context":{"oneOf":[{"const":"TEST_FIXTURE_ONLY"},{"type":"object","required":["character","version","approval"],"properties":{"approval":{"const":"HOLD"},"version":{"const":"1.4.0"}}}]}
+    "context":{"oneOf":[{"const":"TEST_FIXTURE_ONLY"},{"type":"object","required":["character","version","approval"],"properties":{"approval":{"const":"HOLD"},"version":{"const":"2.0.0"}}}]}
   }
 }
