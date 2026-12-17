@@ -30,6 +30,15 @@ def context():
     )
 
 
+def unique_fields(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError("Duplicate field " + key)
+        result[key] = value
+    return result
+
+
 def compile_spec(path, preview=False):
     text = path.read_text()
     if path.suffix == ".md":
@@ -37,7 +46,7 @@ def compile_spec(path, preview=False):
         if len(blocks) != 1:
             raise ValueError("Expected one JSON block")
         text = blocks[0]
-    spec = json.loads(text)
+    spec = json.loads(text, object_pairs_hook=unique_fields)
     jsonschema.validate(spec, read("contracts/production-spec.json"))
     assets = read("registry/assets.json")
     caps = {c["id"]: c for c in read("registry/capability-registry.json")}
@@ -52,7 +61,7 @@ def compile_spec(path, preview=False):
     cursor = 0
     seen = set()
     for index, shot in enumerate(spec["shots"]):
-        if shot["id"] in seen or any(c[2] <= 0 for c in shot["camera"]):
+        if shot["id"] in seen or any(c[2] <= 0 for c in shot.get("camera", [])):
             raise ValueError(f"shots[{index}] invalid camera or duplicate ID")
         seen.add(shot["id"])
         asset = assets.get(shot["asset"])
@@ -63,6 +72,8 @@ def compile_spec(path, preview=False):
             or not (ROOT / asset["source"]).is_file()
         ):
             raise ValueError(f'BLOCKED_ASSET shots[{index}] {shot["asset"]}')
+        if shot["asset"] == "title":
+            required.add("32")
         if shot["action"] == "walk":
             required.add("13")
         shot.update(start=cursor, version=asset["version"])
@@ -76,4 +87,5 @@ def compile_spec(path, preview=False):
     if any(c["frame"] >= cursor for c in spec["audio"]):
         raise ValueError("Cue outside timeline")
     spec.update(context=context(), frames=cursor, required=sorted(required))
+    jsonschema.validate(spec, read("contracts/production-ir.json"))
     return spec

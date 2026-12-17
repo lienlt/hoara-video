@@ -1,13 +1,10 @@
-import json, subprocess, shutil
+import json, subprocess
+from adapters.title import render_title
 from .compiler import ROOT, digest
 
 
 def run(args, **opts):
     return subprocess.run(args, check=True, **opts)
-
-
-def ff(*args):
-    run(["ffmpeg", "-loglevel", "error", "-y", *args])
 
 
 def render(ir, out, force=False):
@@ -19,7 +16,13 @@ def render(ir, out, force=False):
     concat = []
     for shot in ir["shots"]:
         job = dict(shot, size=ir["size"], fps=ir["fps"])
-        folder = out / digest([version, code, job])
+        title = job["asset"] == "title"
+        key = (
+            [(ROOT / "adapters/title.py").read_text(), job]
+            if title
+            else [version, code, job]
+        )
+        folder = out / digest(key)
         folder.mkdir(exist_ok=True)
         source = folder / "job.json"
         source.write_text(json.dumps(job))
@@ -31,24 +34,27 @@ def render(ir, out, force=False):
         ):
             (folder / "done").unlink(missing_ok=True)
             with (folder / "render.log").open("w") as log:
-                run(
-                    [
-                        "blender",
-                        "-b",
-                        "--factory-startup",
-                        "-t",
-                        "4",
-                        "--python-exit-code",
-                        "1",
-                        "-P",
-                        ROOT / "adapters/blender/render.py",
-                        "--",
-                        source,
-                        folder,
-                    ],
-                    stdout=log,
-                    stderr=subprocess.STDOUT,
-                )
+                if title:
+                    render_title(job, folder, log)
+                else:
+                    run(
+                        [
+                            "blender",
+                            "-b",
+                            "--factory-startup",
+                            "-t",
+                            "4",
+                            "--python-exit-code",
+                            "1",
+                            "-P",
+                            ROOT / "adapters/blender/render.py",
+                            "--",
+                            source,
+                            folder,
+                        ],
+                        stdout=log,
+                        stderr=subprocess.STDOUT,
+                    )
             if not all(f.is_file() for f in frames):
                 raise ValueError("Incomplete shot")
             (folder / "done").touch()

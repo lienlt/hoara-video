@@ -1,4 +1,27 @@
 {
- "toy":{"status":"TEST_FIXTURE","actions":["walk","sit"],"version":1,"source":"components/stage.py"},
- "orb":{"status":"TEST_FIXTURE","actions":["bounce"],"version":1,"source":"components/stage.py"}
+  "toy": {
+    "status": "TEST_FIXTURE",
+    "actions": [
+      "walk",
+      "sit"
+    ],
+    "version": 1,
+    "source": "components/stage.py"
+  },
+  "orb": {
+    "status": "TEST_FIXTURE",
+    "actions": [
+      "bounce"
+    ],
+    "version": 1,
+    "source": "components/stage.py"
+  },
+  "title": {
+    "status": "TEST_FIXTURE",
+    "actions": [
+      "fade"
+    ],
+    "version": 1,
+    "source": "adapters/title.py"
+  }
 }

@@ -34,55 +34,95 @@
     "shots": {
       "type": "array",
       "items": {
-        "type": "object",
-        "required": [
-          "id",
-          "asset",
-          "action",
-          "frames",
-          "light",
-          "camera"
-        ],
-        "properties": {
-          "id": {
-            "type": "string",
-            "pattern": "^[a-z][a-z0-9_-]{0,40}$"
-          },
-          "asset": {
-            "type": "string",
-            "pattern": "^[a-z][a-z0-9_-]{0,40}$"
-          },
-          "action": {
-            "type": "string",
-            "pattern": "^[a-z][a-z0-9_-]{0,40}$"
-          },
-          "frames": {
-            "type": "integer",
-            "minimum": 2,
-            "maximum": 9000
-          },
-          "light": {
-            "type": "integer",
-            "minimum": 1,
-            "maximum": 5000
-          },
-          "camera": {
-            "type": "array",
-            "items": {
-              "type": "array",
-              "items": {
-                "type": "number",
-                "minimum": -100,
-                "maximum": 100
+        "oneOf": [
+          {
+            "type": "object",
+            "required": [
+              "id",
+              "asset",
+              "action",
+              "frames",
+              "light",
+              "camera"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{0,40}$"
               },
-              "minItems": 3,
-              "maxItems": 3
+              "asset": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{0,40}$",
+                "not": {
+                  "const": "title"
+                }
+              },
+              "action": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{0,40}$"
+              },
+              "frames": {
+                "type": "integer",
+                "minimum": 2,
+                "maximum": 9000
+              },
+              "light": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5000
+              },
+              "camera": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": -100,
+                    "maximum": 100
+                  },
+                  "minItems": 3,
+                  "maxItems": 3
+                },
+                "minItems": 2,
+                "maxItems": 2
+              }
             },
-            "minItems": 2,
-            "maxItems": 2
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{0,40}$"
+              },
+              "asset": {
+                "const": "title"
+              },
+              "action": {
+                "const": "fade"
+              },
+              "frames": {
+                "type": "integer",
+                "minimum": 2,
+                "maximum": 9000
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 18
+              }
+            },
+            "required": [
+              "id",
+              "asset",
+              "action",
+              "frames",
+              "text"
+            ]
           }
-        },
-        "additionalProperties": false
+        ]
       },
       "minItems": 1,
       "maxItems": 100

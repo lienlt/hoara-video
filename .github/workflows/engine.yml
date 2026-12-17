@@ -1,0 +1,33 @@
+name: Engine qualification
+on: [pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y blender ffmpeg fonts-dejavu-core
+          python -m pip install -r requirements.txt pip-audit
+          test -s vendor/motion-educator/LICENSE
+          test -s vendor/motion-educator/kit/engine/LICENSE-reanimate
+          ffmpeg -filters 2>&1 | grep flite
+          python -m pip check
+      - run: scripts/smoke.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fixture-preview
+          path: |
+            out/**/video.mp4
+            out/**/qa.json
+            out/**/render.log
+      - run: pip-audit -r requirements.txt

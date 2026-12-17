@@ -188,8 +188,8 @@
   {
     "id": "32",
     "name": "Text và infographic",
-    "module": null,
-    "status": "DEFERRED"
+    "module": "adapters/title.py",
+    "status": "TEST_FIXTURE"
   },
   {
     "id": "33",
