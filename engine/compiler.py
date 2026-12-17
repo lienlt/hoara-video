@@ -1,49 +1,79 @@
-import hashlib,json,re
+import hashlib, json, re
 from pathlib import Path
 import jsonschema
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[1]
+
+
 def read(file):
-    return json.loads((ROOT/file).read_text())
+    return json.loads((ROOT / file).read_text())
+
 
 def digest(data):
-    return hashlib.sha256(json.dumps(data,sort_keys=True).encode()).hexdigest()
+    return hashlib.sha256(json.dumps(data, sort_keys=True).encode()).hexdigest()
+
 
 def context():
-    base=ROOT/'context'
-    if not base.exists():return 'TEST_FIXTURE_ONLY'
-    if 'version: 1.3.0' not in (base/'00-MASTER-CONTEXT.md').read_text():raise ValueError('Wrong context version')
-    character=read(base/'registries/registry.json')['character']
-    if not (base/character['master']).is_file():raise ValueError('BLOCKED_ASSET master')
-    return dict(version='1.3.0',character=character['id'],rig=character['rig_status'],approval='HOLD')
+    base = ROOT / "context"
+    if not base.exists():
+        return "TEST_FIXTURE_ONLY"
+    if "version: 1.3.0" not in (base / "00-MASTER-CONTEXT.md").read_text():
+        raise ValueError("Wrong context version")
+    character = read(base / "registries/registry.json")["character"]
+    if not (base / character["master"]).is_file():
+        raise ValueError("BLOCKED_ASSET master")
+    return dict(
+        version="1.3.0",
+        character=character["id"],
+        rig=character["rig_status"],
+        approval="HOLD",
+    )
 
-def compile_spec(path,preview=False):
-    text=path.read_text()
-    if path.suffix=='.md':
-        blocks=re.findall(r'^```json\s*\n(.*?)^```\s*$',text,re.M|re.S)
-        if len(blocks)!=1:raise ValueError('Expected one JSON block')
-        text=blocks[0]
-    spec=json.loads(text)
-    jsonschema.validate(spec,read('contracts/production-spec.json'))
-    assets=read('registry/assets.json')
-    caps={c['id']:c for c in read('registry/capability-registry.json')}
-    required={'02','03','30','39','40','41','27','26','17'}
-    if spec['audio']:required.update(['37','38'])
-    w,h=spec['size']
-    if w%2 or h%2:raise ValueError('Even dimensions required')
-    if preview:spec['size']=[max(2,round(n*180/max(w,h))*2) for n in (w,h)]
-    cursor=0
-    seen=set()
-    for index,shot in enumerate(spec['shots']):
-        if shot['id'] in seen or any(c[2]<=0 for c in shot['camera']):raise ValueError(f'shots[{index}] invalid camera or duplicate ID')
-        seen.add(shot['id'])
-        asset=assets.get(shot['asset'])
-        if not asset or asset['status']!=spec['mode'] or shot['action'] not in asset['actions'] or not (ROOT/asset['source']).is_file():raise ValueError(f'BLOCKED_ASSET shots[{index}] {shot["asset"]}')
-        if shot['action']=='walk':required.add('13')
-        shot.update(start=cursor,version=asset['version'])
-        cursor+=shot['frames']
+
+def compile_spec(path, preview=False):
+    text = path.read_text()
+    if path.suffix == ".md":
+        blocks = re.findall(r"^```json\s*\n(.*?)^```\s*$", text, re.M | re.S)
+        if len(blocks) != 1:
+            raise ValueError("Expected one JSON block")
+        text = blocks[0]
+    spec = json.loads(text)
+    jsonschema.validate(spec, read("contracts/production-spec.json"))
+    assets = read("registry/assets.json")
+    caps = {c["id"]: c for c in read("registry/capability-registry.json")}
+    required = {"02", "03", "30", "39", "40", "41", "27", "26", "17"}
+    if spec["audio"]:
+        required.update(["37", "38"])
+    w, h = spec["size"]
+    if w % 2 or h % 2:
+        raise ValueError("Even dimensions required")
+    if preview:
+        spec["size"] = [max(2, round(n * 180 / max(w, h)) * 2) for n in (w, h)]
+    cursor = 0
+    seen = set()
+    for index, shot in enumerate(spec["shots"]):
+        if shot["id"] in seen or any(c[2] <= 0 for c in shot["camera"]):
+            raise ValueError(f"shots[{index}] invalid camera or duplicate ID")
+        seen.add(shot["id"])
+        asset = assets.get(shot["asset"])
+        if (
+            not asset
+            or asset["status"] != spec["mode"]
+            or shot["action"] not in asset["actions"]
+            or not (ROOT / asset["source"]).is_file()
+        ):
+            raise ValueError(f'BLOCKED_ASSET shots[{index}] {shot["asset"]}')
+        if shot["action"] == "walk":
+            required.add("13")
+        shot.update(start=cursor, version=asset["version"])
+        cursor += shot["frames"]
     for key in sorted(required):
-        if caps[key]['status']=='DEFERRED' or not (ROOT/caps[key]['module']).is_file():raise ValueError('Missing capability '+key)
-    if any(c['frame']>=cursor for c in spec['audio']):raise ValueError('Cue outside timeline')
-    spec.update(context=context(),frames=cursor,required=sorted(required))
+        if (
+            caps[key]["status"] == "DEFERRED"
+            or not (ROOT / caps[key]["module"]).is_file()
+        ):
+            raise ValueError("Missing capability " + key)
+    if any(c["frame"] >= cursor for c in spec["audio"]):
+        raise ValueError("Cue outside timeline")
+    spec.update(context=context(), frames=cursor, required=sorted(required))
     return spec

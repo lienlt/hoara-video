@@ -1,0 +1,52 @@
+#!/usr/bin/env python3
+import argparse, json, shutil
+from pathlib import Path
+from engine.compiler import compile_spec, digest, ROOT
+from engine.pipeline import render, qa
+
+p = argparse.ArgumentParser()
+p.add_argument(
+    "cmd", choices="validate compile inspect-assets render qa export".split()
+)
+p.add_argument("path", type=Path)
+for arg in ["preview", "dry-run", "force"]:
+    p.add_argument("--" + arg, action="store_true")
+p.add_argument("--shot")
+a = p.parse_args()
+path = a.path / "spec.md" if a.path.is_dir() else a.path
+ir = compile_spec(path, a.preview)
+if a.shot:
+    shot = next((s for s in ir["shots"] if s["id"] == a.shot), None)
+    if not shot:
+        p.error("Unknown shot")
+    start = shot["start"]
+    ir["shots"] = [shot]
+    ir["frames"] = shot["frames"]
+    ir["audio"] = [
+        dict(c, frame=c["frame"] - start)
+        for c in ir["audio"]
+        if start <= c["frame"] < start + ir["frames"]
+    ]
+    shot["start"] = 0
+out = (
+    ROOT
+    / "out"
+    / ir["id"]
+    / ("preview" if a.preview else "full")
+    / (a.shot or "episode")
+)
+if a.dry_run or a.cmd in ["validate", "inspect-assets"]:
+    print(json.dumps(ir, indent=2))
+else:
+    out.mkdir(parents=True, exist_ok=True)
+    if a.cmd in ["compile", "render"]:
+        (out / "ir.json").write_text(json.dumps(ir, indent=2))
+    if a.cmd == "render":
+        render(ir, out, a.force)
+    if a.cmd in ["qa", "export"]:
+        if (out / "signature").read_text() != digest(ir):
+            p.error("Stale render")
+        print(qa(ir, out / "video.mp4"))
+        if a.cmd == "export":
+            shutil.copyfile(out / "video.mp4", out / (ir["id"] + ".mp4"))
+    print(out)
