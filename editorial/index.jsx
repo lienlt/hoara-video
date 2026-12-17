@@ -1,3 +1,4 @@
+import { Dual2D, EyeFilm, viewBox } from "./eye";
 import React from "react";
 import {
   AbsoluteFill,
@@ -111,37 +112,6 @@ export const Lien = ({ pose, x, y, width, closed }) => (
     </svg>
   </div>
 );
-const Brand = ({ step, dark = false }) => (
-  <g>
-    <circle
-      cx="82"
-      cy="102"
-      r="19"
-      fill="none"
-      stroke={amber}
-      strokeWidth="10"
-    />
-    <path
-      d="M95 115l17 17"
-      stroke={amber}
-      strokeWidth="10"
-      strokeLinecap="round"
-    />
-    <T
-      x={134}
-      y={116}
-      size={42}
-      w={800}
-      align="start"
-      color={dark ? navy : paper}
-    >
-      HÓA RA
-    </T>
-    <T x={1012} y={114} size={31} align="end" color={dark ? navy : faint}>
-      {step}
-    </T>
-  </g>
-);
 export const W02 = () => (
   <Svg>
     <rect width="1080" height="1920" fill={paper} />
@@ -178,7 +148,6 @@ const Home = ({ f, end }) => {
         closed={blink(f, [24, 58, 92, 412, 459])}
       />
       <Svg>
-        <Brand step={end ? "04   /   TRỞ LẠI" : "01   /   TỰ KIỂM TRA"} dark />
         <rect width="1080" height="324" y="1596" fill={navy} />
         <T y={312} size={83} w={800} color={navy}>
           {end ? "HÓA RA…" : "Nãy giờ bạn có"}
@@ -204,95 +173,37 @@ const Home = ({ f, end }) => {
     </>
   );
 };
-const Layer = ({ x, y, spread = 1 }) => (
-  <g transform={`translate(${x} ${y})`}>
-    <path d="M0 0Q-47 144 0 288L65 288Q18 144 65 0Z" fill="#EEE2CD" />
-    <path
-      d="M-9 0Q-56 144-9 288"
-      fill="none"
-      stroke={teal}
-      strokeWidth="14"
-      strokeDasharray={`${64 + spread * 245} ${34 * (1 - spread)}`}
-      strokeLinecap="round"
-    />
-  </g>
-);
 export const W04 = ({ f }) => {
-  const sweep = progress(f, 150, 34);
+  const wipe = progress(f, 143, 28);
+  const q = wipe * (1 - progress(f, 171, 23));
   return (
     <>
       <Svg>
         <rect width="1080" height="1920" fill={navy} />
-        <Brand step="02   /   CƠ CHẾ" />
-        <T y={295} size={76} w={800}>
+        <T y={260} size={76} w={800}>
           Một lớp nước mỏng
         </T>
-        <T y={385} color={teal} size={43}>
-          Mặt cắt bề mặt mắt
+        <T y={349} size={43} color={teal}>
+          phủ lên bề mặt mắt
         </T>
-        <g transform="translate(98 514)">
-          <path
-            d="M898 0C438 0 421 160 336 256Q137 450 336 644C421 740 438 900 898 900Z"
-            fill="#E2EBE4"
+        <svg x="8" y="563" width="1064" height="698" viewBox={viewBox}>
+          <EyeFilm
+            q={q}
+            state={wipe === 1 ? "uniform" : "patchy"}
+            wipe={wipe}
           />
-          <path
-            d="M898 66C502 64 476 195 390 299Q236 450 390 601C476 705 502 836 898 834Z"
-            fill="#B6D9DD"
-          />
-          <ellipse
-            cx="606"
-            cy="450"
-            rx="101"
-            ry="191"
-            fill="#E6F2EC"
-            stroke="#79AEB8"
-            strokeWidth="10"
-          />
-          <path
-            d="M476 214L478 376M476 522L478 688"
-            stroke="#396676"
-            strokeWidth="41"
-            strokeLinecap="round"
-          />
-          <path
-            id="film"
-            d="M336 235Q115 450 336 665"
-            pathLength="1"
-            fill="none"
-          />
-          <use
-            href="#film"
-            stroke={teal}
-            strokeWidth="20"
-            strokeDasharray={`${0.21 + 0.79 * sweep} ${0.046 * (1 - sweep)}`}
-          />
-          <circle
-            cx={336 - 442 * sweep * (1 - sweep)}
-            cy={235 + 430 * sweep}
-            r="22"
-            fill={amber}
-          />
-          <path
-            d="M-25 290h149l115 100"
-            stroke={paper}
-            strokeWidth="4"
-            fill="none"
-          />
-          <T x={-36} y={256} size={32} align="start">
-            Màng nước mắt
-          </T>
-          <T x={484} y={799} size={36} color={ink} align="start">
-            Giác mạc
-          </T>
-          <path
-            d="M469 786H361L277 608"
-            stroke={ink}
-            strokeWidth="4"
-            fill="none"
-          />
+        </svg>
+        <g stroke={paper} strokeWidth="4" fill="none">
+          <path d="M70 515H255L312 702" />
+          <path d="M86 1340H268L317 1129" />
         </g>
-        <T y={1460} size={28} color={faint}>
-          Minh họa giản lược · Không theo tỷ lệ
+        <circle cx="312" cy="702" r="10" fill={teal} />
+        <circle cx="317" cy="1129" r="10" fill={paper} />
+        <T x={68} y={488} size={42} align="start" color={teal}>
+          Màng nước mắt
+        </T>
+        <T x={84} y={1400} size={42} align="start">
+          Giác mạc
         </T>
         <T x={64} y={1640} size={46} align="start" color={amber}>
           Mỗi lần chớp,
@@ -308,84 +219,32 @@ export const W04 = ({ f }) => {
     </>
   );
 };
-export const AUiCtrl = ({ u }) => (
-  <g transform="translate(340 1400)">
-    <rect
-      width="400"
-      height="130"
-      rx="65"
-      fill="#213F56"
-      stroke={teal}
-      strokeWidth="3"
-    />
-    <rect x={8 + 200 * u} y="8" width="184" height="114" rx="57" fill={amber} />
-    {["A", "B"].map((v, i) => (
-      <T
-        key={v}
-        x={100 + 200 * i}
-        y={85}
-        size={55}
-        color={i === Math.round(u) ? navy : paper}
-      >
-        {v}
-      </T>
-    ))}
-  </g>
-);
-export const ADual = ({ f }) => {
-  const u = progress(f, 287, 15);
+export const ADual = ({ f, mode }) => {
+  const timing = mode === "timing";
   return (
     <Svg>
       <rect width="1080" height="1920" fill={navy} />
-      <Brand step="03   /   ĐỐI CHỨNG" />
-      <T y={300} size={75} w={800}>
-        Cùng một đôi mắt
+      <T y={177} size={68} w={800}>
+        {timing ? "Nếu chớp ít hơn?" : "Nếu mí chưa khép kín?"}
       </T>
-      <T y={388} size={39} color={teal}>
-        Chỉ đổi thời gian giữa hai lần chớp
+      <T y={262} size={40} color={teal}>
+        {timing
+          ? "Cùng độ khép, khác nhịp chớp"
+          : "Cùng nhịp chớp, khác độ khép"}
       </T>
-      {[0, 1].map((i) => (
-        <g key={i} transform={`translate(${56 + 500 * i} 520)`}>
-          <rect
-            width="468"
-            height="726"
-            rx="45"
-            fill="#19374E"
-            stroke={i === Math.round(u) ? amber : "#375268"}
-            strokeWidth="7"
-          />
-          <T
-            x={234}
-            y={121}
-            size={76}
-            color={i === Math.round(u) ? amber : paper}
-          >
-            {i ? "B" : "A"}
-          </T>
-          <T x={234} y={208} size={44}>
-            {i ? "Lâu chưa chớp" : "Vừa chớp"}
-          </T>
-          <g transform="translate(273 300) scale(-2.5 1)">
-            <Layer x={0} y={0} spread={i ? 0 : 1} />
-          </g>
-          <T x={234} y={670} size={35} color={teal}>
-            {i ? "Có thể đứt quãng" : "Màng nước trải đều"}
-          </T>
-        </g>
-      ))}
-      <AUiCtrl u={u} />
-      <T y={1688} size={47} color={amber}>
-        {u < 0.5 ? "Mí mắt vừa quét qua." : "Nếu khoảng nghỉ dài hơn…"}
+      <Dual2D frame={f} reset_signal={216} mode={mode} />
+      <T y={1710} size={48} color={amber}>
+        {timing ? "Giữa hai lần chớp," : "Khi mí chưa khép hết,"}
       </T>
-      <T y={1770} size={39} w={500}>
-        {u < 0.5
-          ? "Lớp nước mắt được dàn lại."
-          : "Một số vùng có thể bắt đầu khô."}
+      <T y={1790} size={42} w={500}>
+        {timing
+          ? "màng nước mắt có thể phủ không đều."
+          : "một vùng có thể chưa được phủ đều."}
       </T>
     </Svg>
   );
 };
-export function Editorial() {
+export function Editorial({ mode = "timing" }) {
   const f = useCurrentFrame(),
     r = 61 + 1900 * progress(f, 101, 22);
   return (
@@ -415,7 +274,7 @@ export function Editorial() {
           </Svg>
         </>
       )}
-      {f >= 216 && f < 372 && <ADual f={f} />}
+      {f >= 216 && f < 372 && <ADual f={f} mode={mode} />}
       {f >= 372 && <Home f={f} end />}
     </AbsoluteFill>
   );

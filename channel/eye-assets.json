@@ -1,0 +1,31 @@
+{
+  "module": "editorial/eye.jsx",
+  "format": "React SVG",
+  "viewBox": "0 0 640 420",
+  "export_policy": "Ảnh và video chỉ hiện nội dung. Không in số trang, tên phần, chỉ số cảnh, mã tài sản, logo góc hay tag quy trình. Cho phép thuật ngữ, lời thoại và điều kiện so sánh.",
+  "assets": {
+    "A-EYE-2D": {
+      "component": "Eye2D",
+      "layers": ["cornea", "iris", "upper", "lower"],
+      "upper_lid_q": {"range": [0,1], "open": 0, "closed": 1},
+      "show_cutaway": true
+    },
+    "A-FILM-2D": {
+      "component": "Film2D",
+      "state": ["uniform", "patchy"],
+      "wipe_progress": {"range": [0,1], "direction": "top-to-bottom"},
+      "film": "#9DEDE8",
+      "edge": "#E9AC43",
+      "constraint": "Mask chỉ tác động lên dải nước mắt. Giữ nguyên bề mặt mô."
+    },
+    "A-DUAL-2D": {
+      "component": "Dual2D",
+      "layout": "vertical",
+      "copies": 2,
+      "mode": {"timing": "period", "closure": "maxQ"},
+      "b_max_q": 0.7,
+      "reset_signal": "Frame bắt đầu lại, mặc định 0. Dùng cùng một mốc cho hai mắt.",
+      "note": "Thông số minh họa định tính, không dùng để suy ra ngưỡng y khoa."
+    }
+  }
+}

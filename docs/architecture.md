@@ -5,4 +5,4 @@ Bộ điều phối chạy tuần tự trong một tiến trình. Không chạy 
 
 ## Luồng 2D của LIÊN
 
-Đối số editorial trên CLI đi thẳng vào engine/editorial.py. Registry ảnh riêng nằm ở editorial/episode.json. Trình dựng kiểm SHA-256 của năm PNG trước khi gọi Remotion. W02, W04, ADual và AUiCtrl dùng chung timeline React ở editorial/index.jsx. Xuất qua bộ QA FFmpeg. Các đường dẫn episodes/demo và episodes/reuse giữ bộ thử cũ riêng biệt.
+Đối số editorial trên CLI đi thẳng vào engine/editorial.py. Registry ảnh riêng nằm ở editorial/episode.json. Trình dựng kiểm SHA-256 của năm PNG trước khi gọi Remotion. W02, W04 và Dual2D dùng chung timeline React ở editorial/index.jsx. Xuất qua bộ QA FFmpeg. Các đường dẫn episodes/demo và episodes/reuse giữ bộ thử cũ riêng biệt.

@@ -13,6 +13,7 @@ def run_editorial(args):
     base = ROOT / 'editorial'
     spec = json.loads((base / 'episode.json').read_text())
     spec['channel'] = json.loads((ROOT / 'channel/patterns.json').read_text())
+    spec['eye_assets'] = json.loads((ROOT / 'channel/eye-assets.json').read_text())
     if args.shot:
         raise SystemExit('Editorial uses a continuous composition. Omit --shot.')
     if args.preview:
@@ -22,7 +23,7 @@ def run_editorial(args):
         if not file.is_file() or hashlib.sha256(file.read_bytes()).hexdigest() != expected:
             raise SystemExit('BLOCKED_ASSET ' + rel)
     spec['source'] = hashlib.sha256(b''.join((base / n).read_bytes() for n in
-        ['index.jsx', 'package-lock.json', 'render.sh'])).hexdigest()
+        ['index.jsx', 'eye.jsx', 'package-lock.json', 'render.sh'])).hexdigest()
     if args.dry_run or args.cmd in ['validate', 'inspect-assets']:
         print(json.dumps(spec, ensure_ascii=False, indent=2))
         return

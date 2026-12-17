@@ -13,14 +13,14 @@
   },
   {
     "id": "structure", "title": "Cấu trúc", "domains": [5, 10, 12, 18, 19, 21],
-    "rule": "Ba hồi liên tục gồm Tình huống → Cơ chế và đối chứng → Giải tỏa. Chia phần giải thích thành đoạn ngắn có nhãn rõ. Đổi trạng thái thị giác hoặc thông tin mỗi 3–5 giây.",
+    "rule": "Ba hồi liên tục gồm Tình huống → Cơ chế và đối chứng → Giải tỏa. Chia phần giải thích thành đoạn ngắn. Ảnh và video không hiện số trang, tên phần, mã cảnh, ID tài sản, logo góc hay tag cấu trúc. Chỉ hiện lời thoại, thuật ngữ và điều kiện cần so sánh. Đổi trạng thái thị giác hoặc thông tin mỗi 3–5 giây.",
     "change_seconds": [3, 5],
     "bonus": {"max": 1, "position": "after_payoff", "source_status": "VERIFIED", "ledger_match": true},
     "acceptance": "Đánh dấu các lần đổi trạng thái trên timeline. Sau payoff chỉ tùy chọn thêm một Verified Curiosity Bonus khi nguồn VERIFIED khớp đúng claim trong Claim Ledger. Thiếu bằng chứng thì cắt bonus."
   },
   {
     "id": "mechanism", "title": "Cơ chế", "domains": [8, 9, 13, 14, 16, 20],
-    "rule": "Dùng 2D Editorial Vector với Remotion/React SVG thuần, không WebGL hoặc 3D. LIÊN dùng năm pose PNG tách nền và mí mắt SVG. W02 là bối cảnh, clipPath kính tròn chuyển vào mặt cắt W04. Dựng A-DUAL và nút gạt A-UI-CTRL bằng SVG/CSS theo frame. Giữ nhãn và mũi tên rõ trên điện thoại. Dùng duy nhất màu nhấn amber #E9AC43 trên nền navy để chỉ điểm thay đổi hoặc bất ổn định.",
+    "rule": "Dùng 2D Editorial Vector với Remotion/React SVG thuần, không WebGL hoặc 3D. LIÊN dùng năm pose PNG tách nền và mí mắt SVG. W02 là bối cảnh, clipPath kính tròn chuyển vào mặt cắt W04. Dùng A-EYE-2D và A-FILM-2D cho mặt cắt. A-DUAL-2D xếp dọc hai bản cùng viewBox, chỉ đổi nhịp chớp hoặc độ khép. Không vẽ vết nứt mô. Giữ nhãn và mũi tên rõ trên điện thoại. Dùng duy nhất màu nhấn amber #E9AC43 trên nền navy để chỉ điểm thay đổi hoặc bất ổn định.",
     "accent": "#E9AC43", "background": "navy", "squint_test_seconds": 1,
     "acceptance": "Squint Test 1s bắt buộc. Nhìn lướt trên điện thoại trong một giây vẫn phân biệt ngay A và B."
   },

@@ -39,3 +39,7 @@ Mở `out/demo/preview/episode/demo.mp4`. Bỏ --preview ở cả ba lệnh cu�
 - Ảnh nhận diện và context đầy đủ nằm ngoài Git. Thiếu rig hoặc phê duyệt vẫn giữ HOLD.
 
 Xem [kiến trúc](docs/architecture.md), [spec](docs/production-spec-contract.md), [quy trình](docs/render-workflow.md), [kiểm thử](docs/testing.md) và [báo cáo](reports/HOARA-ENGINE-ACQUISITION-REPORT.md). Motion Educator cùng các script cũ vẫn dùng được riêng theo [hướng dẫn cũ](docs/ENGINE_RUNTIME_MAP.md).
+
+## Tài sản mắt 2D
+
+Xem [hợp đồng ba tài sản](channel/eye-assets.json) và [cách dùng React/SVG](editorial/README.md). Sau khi cài npm, chạy `bash editorial/export-assets.sh` để xuất SVG và kiểm thử độc lập với ảnh LIÊN. Bản HOARA-Context-2D.zip dùng cùng trình nhập context trên bản cài mới. Thư mục assets/lien trong ZIP chứa năm PNG riêng để đặt vào editorial/public/lien. Không thêm tài sản nhận diện vào Git.

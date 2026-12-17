@@ -111,7 +111,10 @@ with tempfile.TemporaryDirectory(
                 [name for name in z.namelist() if not name.startswith("pattern-bank/")],
             )
             upgrade(base)
-        elif sha == (root / "channel/context.sha256").read_text().strip():
+        elif sha in {
+            (root / "channel/context.sha256").read_text().strip(),
+            (root / "channel/context-2d.sha256").read_text().strip(),
+        }:
             z.extractall(base)
         else:
             sys.exit("Unknown archive")
