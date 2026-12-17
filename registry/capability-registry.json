@@ -1,0 +1,278 @@
+[
+  {
+    "id": "01",
+    "name": "Production orchestration",
+    "module": "engine/pipeline.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "02",
+    "name": "Spec parsing và compilation",
+    "module": "engine/compiler.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "03",
+    "name": "Asset management",
+    "module": "engine/compiler.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "04",
+    "name": "Character generation",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "05",
+    "name": "Character consistency",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "06",
+    "name": "Mesh generation",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "07",
+    "name": "Rigging",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "08",
+    "name": "Inverse kinematics",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "09",
+    "name": "Forward kinematics",
+    "module": "components/stage.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "10",
+    "name": "Animation retargeting",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "11",
+    "name": "Facial animation",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "12",
+    "name": "Lip synchronization",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "13",
+    "name": "Character locomotion",
+    "module": "components/stage.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "14",
+    "name": "Acting và gesture",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "15",
+    "name": "Object interaction",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "16",
+    "name": "Environment generation",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "17",
+    "name": "Procedural geometry",
+    "module": "components/stage.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "18",
+    "name": "Anatomy visualization",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "19",
+    "name": "Cross-section và cutaway",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "20",
+    "name": "Scientific visualization",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "21",
+    "name": "Mechanism simulation",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "22",
+    "name": "Fluid simulation",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "23",
+    "name": "Particle systems",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "24",
+    "name": "Physics",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "25",
+    "name": "Material và shader",
+    "module": "components/stage.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "26",
+    "name": "Lighting",
+    "module": "adapters/blender/render.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "27",
+    "name": "Camera control",
+    "module": "adapters/blender/render.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "28",
+    "name": "Cinematic composition",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "29",
+    "name": "Motion choreography",
+    "module": "components/stage.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "30",
+    "name": "Animation timeline",
+    "module": "engine/compiler.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "31",
+    "name": "Scene transitions",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "32",
+    "name": "Text và infographic",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "33",
+    "name": "Visual effects",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "34",
+    "name": "Voice integration",
+    "module": "engine/pipeline.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "35",
+    "name": "Sound effects và foley",
+    "module": "engine/pipeline.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "36",
+    "name": "Background music",
+    "module": "engine/pipeline.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "37",
+    "name": "Audio mixing",
+    "module": "engine/pipeline.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "38",
+    "name": "Audio-visual synchronization",
+    "module": "engine/pipeline.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "39",
+    "name": "Frame rendering",
+    "module": "adapters/blender/render.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "40",
+    "name": "Video encoding",
+    "module": "engine/pipeline.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "41",
+    "name": "Render validation",
+    "module": "engine/pipeline.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "42",
+    "name": "Visual quality control",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "43",
+    "name": "Regression testing",
+    "module": "tests/test_engine.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "44",
+    "name": "Cloud rendering",
+    "module": null,
+    "status": "DEFERRED"
+  },
+  {
+    "id": "45",
+    "name": "Performance optimization",
+    "module": "engine/pipeline.py",
+    "status": "TEST_FIXTURE"
+  },
+  {
+    "id": "10",
+    "name": "Cập nhật registry khi có component mới",
+    "module": null,
+    "status": "DEFERRED"
+  }
+]
