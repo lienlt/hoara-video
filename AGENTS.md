@@ -1,0 +1,5 @@
+# Quy trình HÓA RA
+Đọc context/00-MASTER-CONTEXT.md khi có và spec của tập. Kiểm tra quyền, phê duyệt góc và trạng thái rig trước sản xuất. Giữ HOLD khi thiếu đầu vào. Không đưa tài liệu riêng vào Git.
+
+Tra registry/capability-registry.json và components trước khi viết thêm. Chỉ dùng năng lực đã kiểm định trong đúng phạm vi. Cập nhật registry, hợp đồng và test khi thêm component.
+Chạy validate, inspect-assets, compile, kiểm timeline, render --preview và qa --preview. Xem hình và nghe âm thanh trước render toàn tập, qa và export. Chạy scripts/smoke.sh trước PR. Không gắn nhãn chính thức cho TEST_FIXTURE.
