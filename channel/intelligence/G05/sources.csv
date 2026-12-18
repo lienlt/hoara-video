@@ -1,0 +1,28 @@
+id,source,scope,license,qualification
+SRC01,Blender Ellie Rig,Rig chuyên nghiệp,CC-BY,CARRY_FORWARD
+SRC02,Three-VRM,Nhân vật và biểu cảm,MIT,CARRY_FORWARD
+SRC03,CharacterStudio,Kiến trúc avatar,UNRESOLVED,CARRY_FORWARD
+SRC04,Quaternius Base,Nhân vật,CC0,CARRY_FORWARD
+SRC05,SkeletonUtils,Retargeting,MIT,CARRY_FORWARD
+SRC06,CCDIKSolver,IK,MIT,CARRY_FORWARD
+SRC07,Kenney Furniture,Nội thất,CC0,CARRY_FORWARD
+SRC08,Quaternius Nature,Thiên nhiên,PACKAGE_PENDING,CARRY_FORWARD
+SRC09,glTF Transform,Chuẩn hóa asset,MIT,CARRY_FORWARD
+SRC10,Three.js Stencil,Bịt mặt cắt,MIT,CARRY_FORWARD
+SRC11,BVH CSG,Boolean geometry,MIT,CARRY_FORWARD
+SRC12,Drei Portal,Xuyên không gian,COMMIT_PENDING,CARRY_FORWARD
+SRC13,Threejs-Portal,Portal,UNRESOLVED,CARRY_FORWARD
+SRC14,Kitware/vtk-js,K073–K079 hình học trường và màu,BSD-3-Clause,PINNED_FILES
+SRC15,Kitware/VTK,K074 tích phân đường dòng,BSD-3-Clause,PINNED_HEADERS
+SRC16,molstar/molstar,K057 K058 K064 bề mặt phân tử,MIT,PINNED_FILES
+SRC17,RCSB PDB,Tọa độ và metadata,CC0-1.0 trừ nguồn ngoài,POLICY_ONLY
+SRC18,mesoscope/cellpack,K059 K079 phân bố sinh học,MIT mã nguồn riêng dữ liệu cần kiểm,PINNED_FILES
+SRC19,Motion Educator,K087 timeline và seed,MIT upstream,VENDORED
+SRC20,Three.js GTAOPass,K068 K089 K090,MIT,PINNED_FILES
+SRC21,Three.js EffectComposer,K089 K090 K093,MIT cùng SRC20,PINNED_FILES
+SRC22,Poly Haven,HDRI 1K và 2K,CC0 asset không gồm API,METADATA_ONLY
+SRC23,OpenColorIO,K093 quản lý màu,BSD-3-Clause,PINNED_HEADERS
+SRC24,Pixelmatch,Visual regression,ISC,PINNED_FILES
+SRC25,Playwright,Visual comparison,Apache-2.0,PINNED_DOCS
+SRC26,FFmpeg và ffprobe,Media QA,GPL build cục bộ kiểm lại khi phân phối,LOCAL_BUILD
+SRC27,Motion Educator Native QA,Kiểm định phim,MIT upstream và script nội bộ,VENDORED

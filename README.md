@@ -33,3 +33,7 @@ Xem [kiến trúc](docs/architecture.md), [spec](docs/production-spec-contract.m
 ## Thử mặt cắt 3D đang vận hành
 
 Chạy `./hoara render episodes/cutaway --preview` rồi `./hoara export episodes/cutaway --preview`. Mẫu 120 frame không âm thanh, thử Boolean trên vỏ ống trong lúc trục chạy. Xem [quy tắc đối chuẩn](channel/intelligence/README.md) và [ma trận khoảng trống](channel/intelligence/G04.csv). Đường chạy thử không có quyền phát hành tự động.
+
+## G05 · Targeted Implementation Discovery
+
+[27 nguồn, 28 component đề xuất và sáu sprint](channel/intelligence/G05/README.md). Ưu tiên thử module nhỏ trên Motion Educator. Duyệt bằng bằng chứng render riêng.

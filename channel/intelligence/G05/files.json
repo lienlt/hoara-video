@@ -1,0 +1,212 @@
+[
+  {
+    "id": "SRC14",
+    "repo": "Kitware/vtk-js",
+    "commit": "cb48b0d21ca4e228cc06cd53086617f03dde3cef",
+    "path": "LICENSE",
+    "blob": "14ed3a9dcc776c759a0f3a5f052f467fcee008cd"
+  },
+  {
+    "id": "SRC14",
+    "repo": "Kitware/vtk-js",
+    "commit": "cb48b0d21ca4e228cc06cd53086617f03dde3cef",
+    "path": "Sources/Common/DataModel/ImageData/index.js",
+    "blob": "ec523b18d674c3ef4fd4231d3f5d6a2a3648256e"
+  },
+  {
+    "id": "SRC14",
+    "repo": "Kitware/vtk-js",
+    "commit": "cb48b0d21ca4e228cc06cd53086617f03dde3cef",
+    "path": "Sources/Common/DataModel/PolyData/index.js",
+    "blob": "cd10adeb984fb372d1e6edfed3529d5e7702a560"
+  },
+  {
+    "id": "SRC14",
+    "repo": "Kitware/vtk-js",
+    "commit": "cb48b0d21ca4e228cc06cd53086617f03dde3cef",
+    "path": "Sources/Filters/General/ImageMarchingCubes/index.js",
+    "blob": "9d418b64454944bb8eaf8efda1850d2763eeb30b"
+  },
+  {
+    "id": "SRC14",
+    "repo": "Kitware/vtk-js",
+    "commit": "cb48b0d21ca4e228cc06cd53086617f03dde3cef",
+    "path": "Sources/Rendering/Core/ColorTransferFunction/index.js",
+    "blob": "d841ddbdbe376c18162a2e848a2484fd21d72349"
+  },
+  {
+    "id": "SRC15",
+    "repo": "Kitware/VTK",
+    "commit": "fcd7ad92caf60ca5b26451635729ca1b1cafe4c3",
+    "path": "Common/Math/vtkRungeKutta4.h",
+    "blob": "ba9908e0970bced53bd2836a112006af9f72f168"
+  },
+  {
+    "id": "SRC15",
+    "repo": "Kitware/VTK",
+    "commit": "fcd7ad92caf60ca5b26451635729ca1b1cafe4c3",
+    "path": "Common/Math/vtkRungeKutta45.h",
+    "blob": "73c60aef8eeb6c649b7e5691603af7915f0e2042"
+  },
+  {
+    "id": "SRC15",
+    "repo": "Kitware/VTK",
+    "commit": "fcd7ad92caf60ca5b26451635729ca1b1cafe4c3",
+    "path": "Copyright.txt",
+    "blob": "42f1028a1d075d437f0a23b247cdf52fcf14e886"
+  },
+  {
+    "id": "SRC15",
+    "repo": "Kitware/VTK",
+    "commit": "fcd7ad92caf60ca5b26451635729ca1b1cafe4c3",
+    "path": "Filters/FlowPaths/vtkStreamTracer.h",
+    "blob": "93db2e412d547f799f01277d068ddb6febb695f4"
+  },
+  {
+    "id": "SRC16",
+    "repo": "molstar/molstar",
+    "commit": "e6918d9ee9a7e165e648e7936cc1973113677c5a",
+    "path": "LICENSE",
+    "blob": "28cd5a5a9fa4ddcf561eaab15bfcd47b0d0b71cc"
+  },
+  {
+    "id": "SRC16",
+    "repo": "molstar/molstar",
+    "commit": "e6918d9ee9a7e165e648e7936cc1973113677c5a",
+    "path": "packages/graphics/src/repr/structure/visual/gaussian-surface-mesh.ts",
+    "blob": "b12049ef5f2bacd754292d6b6361f600bf17aa2f"
+  },
+  {
+    "id": "SRC16",
+    "repo": "molstar/molstar",
+    "commit": "e6918d9ee9a7e165e648e7936cc1973113677c5a",
+    "path": "packages/graphics/src/repr/structure/visual/molecular-surface-mesh.ts",
+    "blob": "2cf985aee753f061342d3c04028028c7e8157a5b"
+  },
+  {
+    "id": "SRC18",
+    "repo": "mesoscope/cellpack",
+    "commit": "5b614e0d8519f75824b853c69e6f04b75e2af3a2",
+    "path": "cellpack/autopack/Environment.py",
+    "blob": "a9805dae14cd48968047ad8b727c570a1679d0c3"
+  },
+  {
+    "id": "SRC18",
+    "repo": "mesoscope/cellpack",
+    "commit": "5b614e0d8519f75824b853c69e6f04b75e2af3a2",
+    "path": "LICENSE",
+    "blob": "11e8eec7b9e67f506a04560b8c39517db91dc056"
+  },
+  {
+    "id": "SRC20",
+    "repo": "mrdoob/three.js",
+    "commit": "beab9e845f9e5ae11d648f55b24a0e910b56a85a",
+    "path": "examples/jsm/postprocessing/GTAOPass.js",
+    "blob": "ad0a76214bbcbc09fcb89f78ea62168af9797221"
+  },
+  {
+    "id": "SRC20",
+    "repo": "mrdoob/three.js",
+    "commit": "beab9e845f9e5ae11d648f55b24a0e910b56a85a",
+    "path": "LICENSE",
+    "blob": "d33709fbf00f10b928bae20baf72a5c6da92d03a"
+  },
+  {
+    "id": "SRC21",
+    "repo": "mrdoob/three.js",
+    "commit": "beab9e845f9e5ae11d648f55b24a0e910b56a85a",
+    "path": "examples/jsm/loaders/RGBELoader.js",
+    "blob": "f2ac6e15f25aeccf9ed07a9b3ffd6f115745e912"
+  },
+  {
+    "id": "SRC21",
+    "repo": "mrdoob/three.js",
+    "commit": "beab9e845f9e5ae11d648f55b24a0e910b56a85a",
+    "path": "examples/jsm/postprocessing/BokehPass.js",
+    "blob": "7ee11685e24a4d311b95a7bee927a7b4e704ab39"
+  },
+  {
+    "id": "SRC21",
+    "repo": "mrdoob/three.js",
+    "commit": "beab9e845f9e5ae11d648f55b24a0e910b56a85a",
+    "path": "examples/jsm/postprocessing/EffectComposer.js",
+    "blob": "110eabc8e6025e01cce12da0c99269a4c457d656"
+  },
+  {
+    "id": "SRC21",
+    "repo": "mrdoob/three.js",
+    "commit": "beab9e845f9e5ae11d648f55b24a0e910b56a85a",
+    "path": "examples/jsm/postprocessing/LUTPass.js",
+    "blob": "d3372fd207d315e359e640eb05b83cf96f38360f"
+  },
+  {
+    "id": "SRC21",
+    "repo": "mrdoob/three.js",
+    "commit": "beab9e845f9e5ae11d648f55b24a0e910b56a85a",
+    "path": "examples/jsm/postprocessing/OutputPass.js",
+    "blob": "63febaf1e78585d86391fc4aed1be5e34ce7948e"
+  },
+  {
+    "id": "SRC21",
+    "repo": "mrdoob/three.js",
+    "commit": "beab9e845f9e5ae11d648f55b24a0e910b56a85a",
+    "path": "examples/jsm/postprocessing/RenderPass.js",
+    "blob": "c60e92d333501e09a44ccd7313e6be909d89bfb9"
+  },
+  {
+    "id": "SRC21",
+    "repo": "mrdoob/three.js",
+    "commit": "beab9e845f9e5ae11d648f55b24a0e910b56a85a",
+    "path": "examples/jsm/postprocessing/SMAAPass.js",
+    "blob": "2f816a19b86ef0d326e51eb0316fa9c2d1ff281b"
+  },
+  {
+    "id": "SRC21",
+    "repo": "mrdoob/three.js",
+    "commit": "beab9e845f9e5ae11d648f55b24a0e910b56a85a",
+    "path": "src/extras/PMREMGenerator.js",
+    "blob": "c0429ed7ee5814d6e40aa980bf5b1a816b60b19f"
+  },
+  {
+    "id": "SRC23",
+    "repo": "AcademySoftwareFoundation/OpenColorIO",
+    "commit": "056325d88424627381572baa039c297ec9411de3",
+    "path": "include/OpenColorIO/OpenColorIO.h",
+    "blob": "17205cdba01e615a72966cfdd6447aca376d9d6b"
+  },
+  {
+    "id": "SRC23",
+    "repo": "AcademySoftwareFoundation/OpenColorIO",
+    "commit": "056325d88424627381572baa039c297ec9411de3",
+    "path": "LICENSE",
+    "blob": "a934d463c1526d2dfe3ba72fb18f1e455d416995"
+  },
+  {
+    "id": "SRC24",
+    "repo": "mapbox/pixelmatch",
+    "commit": "40558aa7a835ce822771b564c88b644b455627df",
+    "path": "index.js",
+    "blob": "295058ad3e01bba4ba4b9d67726190c6cd11806d"
+  },
+  {
+    "id": "SRC24",
+    "repo": "mapbox/pixelmatch",
+    "commit": "40558aa7a835ce822771b564c88b644b455627df",
+    "path": "LICENSE",
+    "blob": "3194b3cb888599efb819d814c89e4642f70b70c1"
+  },
+  {
+    "id": "SRC25",
+    "repo": "microsoft/playwright",
+    "commit": "74b29298955d1c2f1142c88e5ee5cfca945357c8",
+    "path": "docs/src/test-snapshots-js.md",
+    "blob": "40b5a343e4bbcfcd925685304fd2e6e04f66f6dd"
+  },
+  {
+    "id": "SRC25",
+    "repo": "microsoft/playwright",
+    "commit": "74b29298955d1c2f1142c88e5ee5cfca945357c8",
+    "path": "LICENSE",
+    "blob": "df112373eb2e23e459bf93ec412be1764dc5a38b"
+  }
+]

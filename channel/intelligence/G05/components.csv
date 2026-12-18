@@ -1,0 +1,29 @@
+wp,component,sources,duty,tests
+WP01,CharacterLoader,SRC02 SRC03 SRC04 SRC09,Nạp glTF hoặc VRM,T01
+WP01,CharacterRig,SRC01 SRC02 SRC05,Rig và retarget,T01 T03
+WP01,FacialController,SRC02,Điều khiển biểu cảm,T02
+WP01,CharacterIK,SRC06,Khóa tiếp xúc tay,T03
+WP01,SecondaryMotion,SRC02,SpringBone và tóc,T02 T03
+WP02,ShapeGrammar,SRC07 SRC08,Quy tắc hình khối riêng HÓA RA,T04
+WP02,AssetNormalizer,SRC09,Chuẩn hóa tỉ lệ và trục,T04 T05
+WP02,RoomBuilder,SRC07 SRC08,Nội thất và môi trường,T04
+WP02,SetDressing,SRC19,Bố trí có ràng buộc,T04
+WP02,AmbientLife,SRC19,Chuyển động nền theo clock,T04
+WP03,SemanticAssembly,SRC19,Phân cấp bộ phận,T06
+WP03,SectionCap,SRC10 SRC11,Bịt mặt cắt,T07
+WP03,CutawayController,SRC19,Điều khiển mở đóng,T07 T08
+WP03,MechanismState,SRC19,Trạng thái độc lập với mặt cắt,T06 T08
+WP03,ExplodedAssembly,SRC19,Tách lắp cấu trúc,T08
+WP04,LensPortal,SRC12 SRC13,Cổng 24 frame,T10
+WP04,ScaleJourney,SRC19,Neo khi đổi cấp,T11
+WP04,ParallelReality,SRC19,Đồng bộ hai thế giới,T12
+WP05,FieldDataset,SRC14 SRC15,Trường có đơn vị và hệ trục,T13
+WP05,StreamlineFX,SRC15,Tích phân đường dòng,T13
+WP05,IsosurfaceFX,SRC14,Ngưỡng đẳng trị,T13
+WP05,MolecularAsset,SRC16 SRC17,Cấu trúc định danh,T09
+WP05,MicroPopulation,SRC18 SRC19,Phân bố có ràng buộc,T09
+WP06,HoaraLook,SRC19 SRC22 SRC23,Palette và ánh sáng môi trường,T14
+WP06,CinematicLighting,SRC19 SRC20,Bóng tiếp xúc và đèn từng shot,T14
+WP06,CinematicFinish,SRC21 SRC23,Điều phối pass và biến đổi màu,T14
+WP07,VisualRegression,SRC24 SRC25 SRC27,Đối chiếu baseline đã duyệt,T16
+WP07,RenderQualityGate,SRC26 SRC27,Kiểm hình tiếng và tính lặp,T15 T16

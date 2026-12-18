@@ -63,3 +63,7 @@ Chốt ý đồ và timeline → tách nhân vật, môi trường, cơ chế, a
 - Powers of Ten, Three.js Examples, Khronos glTF cho chuyển cấp và tài sản. ParaView 6.2, VTK, Veritasium cho trường dữ liệu và quan hệ nhân quả.
 
 Chưa phân tích toàn bộ phim từng frame hoặc kiểm file sản xuất gốc. G04 chỉ tính module được gọi trong engine nội bộ. Tài liệu, vendor rời, tên repo và ảnh concept không đủ chứng minh. Không dùng tác phẩm tham chiếu làm tài sản. Chỉ nâng mức khi có đường chạy, file, review và bằng chứng tái dùng theo phạm vi cụ thể.
+
+## G05
+
+Xem [khảo sát nguồn và kế hoạch kiểm định](G05/README.md) trước khi đề xuất adapter hoặc nâng mức năng lực.
