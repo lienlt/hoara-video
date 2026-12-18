@@ -12,4 +12,4 @@ hash_video() {
 first=$(hash_video)
 ./hoara render episodes/demo --preview --force
 test "$first" = "$(hash_video)"
-echo "T11 matched $first"
+echo "Fixture repeatability matched $first"

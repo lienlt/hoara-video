@@ -1,0 +1,60 @@
+Q01 Visual Identity
+Shape Language|Hình khối chủ đạo|Tỷ lệ cong|Độ bo góc|Độ nhọn|Nhịp hình dạng|Tương phản hình khối
+Silhouette|Khả năng nhận diện|Khoảng âm|Phân cấp hình dạng|Đường bao|Tỷ lệ bộ phận|Độ rõ từ xa
+Detail Hierarchy|Chi tiết lớn|Trung bình|Nhỏ|Mật độ|Vùng nghỉ|Điểm nhấn
+Style Coherence|Bảng màu|Tỷ lệ cách điệu|Mức hiện thực|Ngôn ngữ chất liệu|Độ phức tạp|Nhất quán tài sản
+Q02 Character Engineering
+Character Modeling|Tỷ lệ đầu|Thân|Chi|Bàn tay|Cấu trúc khuôn mặt|Đường bao
+Facial Architecture|Hình mắt|Mí mắt|Lông mày|Miệng|Má|Biến dạng khuôn mặt
+Hair & Costume|Cụm tóc|Hướng tóc|Độ dày|Chuyển động tóc|Nếp trang phục|Phụ kiện
+Rig Architecture|Skeleton|Skin weights|IK/FK|Constraints|Corrective shapes|Facial controls
+Q03 Living Environment
+Spatial Design|Bố cục phòng|Vùng chức năng|Tỷ lệ nội thất|Lối di chuyển|Tầm nhìn|Quan hệ không gian
+Set Dressing|Vật dụng|Cụm vật thể|Dấu vết sử dụng|Vật trang trí|Chi tiết kể chuyện|Mật độ
+Procedural Variation|Biến thiên kích thước|Xoay|Màu|Hình dạng|Phân bố|Quy tắc tránh chồng lấn
+Environmental Life|Chuyển động nền|Hơi nước|Rèm|Thực vật|Ánh sáng động|Tương tác môi trường
+Q04 Material Engineering
+Surface Response|Base color|Roughness|Specular|Metallic|Transmission|Subsurface scattering
+Stylized Texture|Gradient|Biến thiên màu|Texture scale|Edge treatment|Noise|Texture masks
+Material Identity|Gỗ|Gốm|Vải|Kính|Nhựa|Vật liệu sinh học
+Material Continuity|Đồng nhất palette|Phản ứng ánh sáng|Mức chi tiết|UV|Phân cấp bề mặt|Tương thích hậu kỳ
+Q05 Performance Animation
+Body Mechanics|Trọng tâm|Thăng bằng|Trọng lượng|Lực|Quán tính|Tiếp xúc
+Animation Principles|Anticipation|Squash/stretch|Follow-through|Overlap|Arcs|Timing
+Facial Performance|Gaze|Blink|Saccade|Biểu cảm|Lip sync|Chuyển đổi cảm xúc
+Interaction|Hand IK|Foot IK|Cầm nắm|Chuyển điểm neo|Phản ứng vật thể|Va chạm
+Q06 Mechanism Engineering
+Structural Modeling|Phân rã bộ phận|Độ dày|Topology|Mặt trong|Điểm lắp|Hệ tọa độ
+Mechanical Relations|Trục quay|Khớp trượt|Bánh răng|Cam|Lò xo|Ràng buộc hành trình
+State Modeling|Trạng thái ban đầu|Kích hoạt|Chuyển tiếp|Vận hành|Kết quả|Phục hồi
+Physical Behavior|Lực|Áp suất|Dòng chảy|Biến dạng|Ma sát|Truyền năng lượng
+Q07 Living Cutaway
+Section Geometry|Mặt cắt|Clipping plane|Boolean|Section cap|Shell thickness|Cut normals
+Layer Revelation|Thứ tự mở|Vùng mở|Độ trong suốt|Tách lớp|Hướng mở|Vùng giữ lại
+Mechanism Continuity|Giữ trạng thái|Giữ chuyển động|Giữ vị trí|Đồng bộ bộ phận|Quan hệ vật lý|Camera continuity
+Cutaway Choreography|Thời điểm mở|Tốc độ|Easing|Điểm nhấn|SFX|Đóng lớp
+Q08 Micro World
+Scientific Geometry|Màng|Sợi|Phân tử|Tế bào|Bào quan|Bề mặt sinh học
+Population System|Mật độ|Phân bố|Kích thước|Hướng|Khoảng cách|Phân cụm
+Micro Behavior|Brownian motion|Khuếch tán|Liên kết|Vận chuyển|Biến dạng|Phản ứng
+Micro Cinematography|Tỷ lệ|DOF|Thể tích|Độ sâu|Màu chức năng|Điểm chú ý
+Q09 Cinematic Engineering
+Camera Optics|Tiêu cự|FOV|Góc nhìn|DOF|Điểm nét|Phối cảnh
+Camera Movement|Dolly|Truck|Orbit|Crane|Tracking|Macro approach
+Lighting|Key|Fill|Rim|Ambient|Contact shadows|Indirect light
+Composition|Phân tầng|Khoảng âm|Leading lines|Framing|Điểm nhấn|Cân bằng
+Q10 Scientific Visualization
+Invisible Fields|Nhiệt|Áp suất|Điện trường|Từ trường|Dòng khí|Lực
+Flow Representation|Streamlines|Particles|Vector arrows|Scalar gradients|Pathlines|Streaklines
+Causal Representation|Tác nhân|Biến can thiệp|Trình tự|Trung gian|Phản hồi|Hệ quả
+Scientific Semantics|Màu chức năng|Ký hiệu|Chú thích|Đơn vị|Tỷ lệ|Mức độ chắc chắn
+Q11 World Transition
+Lens Portal|Điểm neo|Aperture|Mask|Render target|Parallax|Handoff
+Scale Journey|Scale mapping|LOD|Camera match|Spatial anchor|Đơn vị|Scene switching
+Parallel Reality|Nhân bản scene|Camera sync|State sync|Biến can thiệp|Split view|Đối chứng
+Spatial Continuity|Hướng nhìn|Screen position|Motion matching|Ánh sáng|Màu|Chuyển đổi ngược
+Q12 Perceptual Finishing
+Render Quality|Anti-aliasing|Shadow resolution|Sampling|Temporal stability|Color management|Artifact control
+Compositing|Render passes|Depth|Masks|Bloom|Grading|Exposure
+Audio Choreography|Foley|SFX|BGM|Voice|Spatial sound|Transient sync
+Editing & Attention|Shot duration|Rhythm|Continuity|Visual focus|Information density|Reveal timing

@@ -35,12 +35,9 @@ def apply(base):
     for name in ("patterns.json", "README.md", "policy.json", lock["source"]):
         shutil.copyfile(CHANNEL / name, bank / name)
 
+    shutil.copytree(CHANNEL / "intelligence", bank / "intelligence", dirs_exist_ok=True)
     bible = base / "02-creative/HC06-Character-Bible.md"
     if bible.exists() and "# HC06 — Nhân vật LIÊN" in bible.read_text():
-        archive = bank / "legacy-HC06.md"
-        if archive.exists() and archive.read_bytes() != bible.read_bytes():
-            raise ValueError("Conflicting archived character bible")
-        shutil.copyfile(bible, archive)
         shutil.copyfile(CHANNEL / "casting.md", bible)
     master = base / "00-MASTER-CONTEXT.md"
     text = master.read_text().replace("status: READY_FOR_REVIEW", "status: DESIGN_ONLY")
@@ -54,23 +51,20 @@ def apply(base):
         text = text.replace(old + ", 9:16,", "Dùng Blender Python, 9:16,")
     if lock["id"] not in text:
         intro = (f"## Điều phối\nĐọc [{lock['id']}](pattern-bank/{lock['source']}) trước khi thiết kế. "
-                 "Casting từng tập. Mọi yêu cầu LIÊN hoặc 2D trong tài liệu cũ chỉ để tham khảo. "
+                 "Casting từng tập. Chỉ dùng Blender Python cho cảnh 3D. "
                  "Giữ nguyên kiểm chứng nguồn, quyền và phê duyệt.\n")
         text = text.replace("## Điều phối", intro, 1)
+    text = text.replace("Mọi yêu cầu LIÊN hoặc 2D trong tài liệu cũ chỉ để tham khảo.", "Chỉ dùng Blender Python cho cảnh 3D.")
     master.write_text(text)
     registry = base / "registries/registry.json"
     data = json.loads(registry.read_text())
     data.update(version="2.0.0", channel_spec="pattern-bank/" + lock["source"],
                 policy="pattern-bank/policy.json", design_status=lock["scope"],
                 export_policy=lock["export_policy"])
-    if "character_universe" in data:
-        data["legacy_character_universe"] = data.pop("character_universe")
+    for key in ("character_universe", "eye_assets", "legacy_character",
+                "legacy_character_universe", "legacy_eye_assets"):
+        data.pop(key, None)
     data["casting"] = "02-creative/HC06-Character-Bible.md"
-    if "eye_assets" in data:
-        data["legacy_eye_assets"] = data.pop("eye_assets")
-    character = data.get("character", {})
-    if character and character.get("id") != "EPISODE_SPECIFIC":
-        data["legacy_character"] = character
     data["character"] = dict(id="EPISODE_SPECIFIC", active_renderer=lock["renderer"],
                              rig_status="REQUIRES_EPISODE_BINDING", **lock["casting"])
     registry.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")

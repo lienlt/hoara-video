@@ -19,6 +19,9 @@ def shape(pos, size, color, round=True):
 
 
 def build(job):
+    if job["asset"] == "sleeve":
+        from components.cutaway import build as section
+        return section(job)
     ink = (0.019, 0.046, 0.09)
     teal = (0.02, 0.56, 0.55)
     amber = (1, 0.4, 0.065)

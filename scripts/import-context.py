@@ -113,8 +113,6 @@ with tempfile.TemporaryDirectory(
             upgrade(base)
         elif sha in {
             (root / "channel/context.sha256").read_text().strip(),
-            (root / "channel/context-2d.sha256").read_text().strip(),
-            (root / "channel/context-locked.sha256").read_text().strip(),
         }:
             z.extractall(base)
         else:

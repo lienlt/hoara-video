@@ -13,10 +13,6 @@ for arg in ["preview", "dry-run", "force"]:
     p.add_argument("--" + arg, action="store_true")
 p.add_argument("--shot")
 a = p.parse_args()
-if a.path == Path("editorial"):
-    from engine.editorial import run_editorial
-    run_editorial(a)
-    raise SystemExit
 path = a.path / "spec.md" if a.path.is_dir() else a.path
 ir = compile_spec(path, a.preview)
 if a.shot:

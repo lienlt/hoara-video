@@ -1,0 +1,96 @@
+H Shape Grammar
+H Silhouette Optimization
+H Primary–Secondary–Tertiary Forms
+H Bevel Geometry
+H Subdivision Modeling
+H Weighted Normals
+H Curvature-driven Shading
+H Stylized Proportion Mapping
+P Skeletal Rigging
+P Skin Weight Painting
+P Corrective Shape Keys
+D Facial Morph Targets
+P Hair Cluster Modeling
+P Rigged Hair
+P Eye Highlight Rig
+D Pose-space Deformation
+D Modular Environment
+H Procedural Set Dressing
+H Seeded Variation
+D Geometry Instancing
+H Spatial Constraint Placement
+H Nested Diorama
+H Environmental Storytelling
+H Ambient Life Loops
+H Stylized PBR
+H Roughness Zoning
+P Controlled Specular
+H Subsurface Scattering
+H Fresnel Response
+H Procedural Color Variation
+H Material Layering
+H UV & Texture Baking
+D Animation Blending
+D Additive Animation
+D Inverse Kinematics
+H Prop Constraint Switching
+H Gaze Targeting
+H Anticipation Curves
+P Secondary Motion
+H Contact-aware Locomotion
+H Semantic Part Hierarchy
+H Parametric Geometry
+H Kinematic Chain
+H Joint Constraints
+H Mechanism State Machine
+P Procedural Motion
+H Equation-driven Animation
+D Baked Simulation
+D Animated Clipping Plane
+D Stencil Section Capping
+D Boolean Sectioning
+H Nested Shell Geometry
+H Selective Transparency
+H Exploded Assembly
+H Mechanism State Preservation
+H Reversible Cutaway
+D Molecular Data Import
+D Molecular Surface Generation
+D Cellular Packing
+P Brownian Motion
+H Diffusion Animation
+H Membrane Deformation
+H Binding State Animation
+H Multi-scale Geometry
+P Color Scripting
+P Shot-specific Lighting
+P Eye Light Control
+H Contact Shadowing
+H Camera Spline
+H Focus Pull
+H Foreground Parallax
+P Light Continuity Mapping
+D Vector Field Visualization
+D Streamline Integration
+H Particle Advection
+H Scalar Field Mapping
+H Isosurface Visualization
+H Wave Propagation
+D Density Visualization
+H Causal Highlighting
+D Render Target Portal
+D Stencil Aperture
+D Oblique Near-plane Clipping
+H Camera Transform Matching
+H Semantic Scale Handoff
+H Screen-space Anchor
+H Synchronized Scene Cloning
+H Reversible Transition State
+P Multi-pass Rendering
+H Depth-aware Compositing
+H Temporal Anti-aliasing
+H Motion Blur
+H Color Management
+H Frame-locked Audio
+H Foley Layering
+H Attention-driven Editing

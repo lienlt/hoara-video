@@ -11,7 +11,7 @@ def render(ir, out, force=False):
     version = subprocess.check_output(["blender", "-v"]).decode().splitlines()[0]
     code = [
         (ROOT / file).read_text()
-        for file in ["components/stage.py", "adapters/blender/render.py"]
+        for file in ["components/stage.py", "components/cutaway.py", "adapters/blender/render.py"]
     ]
     concat = []
     for shot in ir["shots"]:

@@ -2,23 +2,9 @@
 
 [HOARA V2.0 · Cinematic 3D](channel/README.md) áp dụng cho tập mới. Dựng bằng Blender Python, casting theo tập, giữ nhất quán trong tập. Không hiện tag kỹ thuật. Kiểm keyframe và đoạn thử trước render toàn tập. Chỉ khóa thiết kế. Chạy `python -m engine.channel_style` để đồng bộ context riêng đã giải nén.
 
-## Tái lập demo 2D cũ
+## Blender Cycles · kiểm thử 3D ở 30 fps
 
-Mẫu cũ của LIÊN là [2D Editorial Vector](editorial/README.md), dùng React, Remotion, SVG/CSS và năm PNG riêng. Cài Python theo requirements.txt, Node 24, Chromium, FFmpeg và ffprobe. Đặt gói pose vào editorial/public/lien trước khi chạy.
-
-```sh
-npm ci --prefix editorial
-./hoara validate editorial
-./hoara inspect-assets editorial
-./hoara compile editorial
-./hoara render editorial
-./hoara qa editorial
-./hoara export editorial
-```
-
-Tệp xuất ở out/editorial/full/LIEN-Editorial.mp4. Dùng --preview cho cả render, qa và export nếu cần bản 540 × 960. Tuyến này chạy độc lập với Blender.
-
-## Bộ kiểm thử 3D cũ
+Cảnh thử dùng để kiểm kết xuất, chưa có phê duyệt phát hành.
 
 Dùng Python 3.12 trong virtualenv, Blender 4.3.2, FFmpeg 7.1.5 có ffprobe, flite, drawtext, libx264 và font DejaVu Sans. Chạy từ thư mục gốc.
 
@@ -44,6 +30,6 @@ Mở `out/demo/preview/episode/demo.mp4`. Bỏ --preview ở cả ba lệnh cu�
 
 Xem [kiến trúc](docs/architecture.md), [spec](docs/production-spec-contract.md), [quy trình](docs/render-workflow.md), [kiểm thử](docs/testing.md) và [báo cáo](reports/HOARA-ENGINE-ACQUISITION-REPORT.md). Motion Educator cùng các script cũ vẫn dùng được riêng theo [hướng dẫn cũ](docs/ENGINE_RUNTIME_MAP.md).
 
-## Tài sản mắt 2D lưu trữ
+## Thử mặt cắt 3D đang vận hành
 
-Xem [hợp đồng ba tài sản](channel/eye-assets.json) và [cách dùng React/SVG](editorial/README.md). Sau khi cài npm, chạy `bash editorial/export-assets.sh` để xuất SVG và kiểm thử độc lập với ảnh LIÊN. Bản HOARA-Context-2D.zip dùng cùng trình nhập context trên bản cài mới. Thư mục assets/lien trong ZIP chứa năm PNG riêng để đặt vào editorial/public/lien. Không thêm tài sản nhận diện vào Git.
+Chạy `./hoara render episodes/cutaway --preview` rồi `./hoara export episodes/cutaway --preview`. Mẫu 120 frame không âm thanh, thử Boolean trên vỏ ống trong lúc trục chạy. Xem [quy tắc đối chuẩn](channel/intelligence/README.md) và [ma trận khoảng trống](channel/intelligence/G04.csv). Đường chạy thử không có quyền phát hành tự động.

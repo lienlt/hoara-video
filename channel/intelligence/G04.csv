@@ -1,0 +1,97 @@
+id,technique,input_evidence,system,priority,code,component,render,benchmark,reuse,composition,tests,observation,next
+K001,Shape Grammar,H,Q01,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T01,,Cần thử nghiệm tối thiểu và kiểm quyền
+K002,Silhouette Optimization,H,Q01,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T01,,Cần thử nghiệm tối thiểu và kiểm quyền
+K003,Primary–Secondary–Tertiary Forms,H,Q01,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T01,,Cần thử nghiệm tối thiểu và kiểm quyền
+K004,Bevel Geometry,H,Q01,P1,components/cutaway.py,FIXTURE_ONLY,cutaway,NOT_REVIEWED,UNPROVEN,UNPROVEN,T01,Bevel trên vỏ và piston,Đối chiếu frame và đo theo T
+K005,Subdivision Modeling,H,Q01,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T01,,Cần thử nghiệm tối thiểu và kiểm quyền
+K006,Weighted Normals,H,Q01,P1,components/cutaway.py,FIXTURE_ONLY,cutaway,NOT_REVIEWED,UNPROVEN,UNPROVEN,T01,Weighted normal sau bevel,Đối chiếu frame và đo theo T
+K007,Curvature-driven Shading,H,Q01,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T01,,Cần thử nghiệm tối thiểu và kiểm quyền
+K008,Stylized Proportion Mapping,H,Q01,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T01,,Cần thử nghiệm tối thiểu và kiểm quyền
+K009,Skeletal Rigging,P,Q02,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T01 T02,,Cần thử nghiệm tối thiểu và kiểm quyền
+K010,Skin Weight Painting,P,Q02,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T01 T02,,Cần thử nghiệm tối thiểu và kiểm quyền
+K011,Corrective Shape Keys,P,Q02,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T01 T02,,Cần thử nghiệm tối thiểu và kiểm quyền
+K012,Facial Morph Targets,D,Q02,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T01 T02,,Cần thử nghiệm tối thiểu và kiểm quyền
+K013,Hair Cluster Modeling,P,Q02,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T01 T02,,Cần thử nghiệm tối thiểu và kiểm quyền
+K014,Rigged Hair,P,Q02,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T01 T02,,Cần thử nghiệm tối thiểu và kiểm quyền
+K015,Eye Highlight Rig,P,Q02,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T01 T02,,Cần thử nghiệm tối thiểu và kiểm quyền
+K016,Pose-space Deformation,D,Q02,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T01 T02,,Cần thử nghiệm tối thiểu và kiểm quyền
+K017,Modular Environment,D,Q03,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T04,,Cần thử nghiệm tối thiểu và kiểm quyền
+K018,Procedural Set Dressing,H,Q03,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T04,,Cần thử nghiệm tối thiểu và kiểm quyền
+K019,Seeded Variation,H,Q03,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T04,,Cần thử nghiệm tối thiểu và kiểm quyền
+K020,Geometry Instancing,D,Q03,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T04,,Cần thử nghiệm tối thiểu và kiểm quyền
+K021,Spatial Constraint Placement,H,Q03,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T04,,Cần thử nghiệm tối thiểu và kiểm quyền
+K022,Nested Diorama,H,Q03,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T04,,Cần thử nghiệm tối thiểu và kiểm quyền
+K023,Environmental Storytelling,H,Q03,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T04,,Cần thử nghiệm tối thiểu và kiểm quyền
+K024,Ambient Life Loops,H,Q03,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T04,,Cần thử nghiệm tối thiểu và kiểm quyền
+K025,Stylized PBR,H,Q04,P1,components/cutaway.py,FIXTURE_ONLY,cutaway,NOT_REVIEWED,UNPROVEN,UNPROVEN,T05,"Một phần, màu, độ nhám và độ kim loại",Đối chiếu frame và đo theo T
+K026,Roughness Zoning,H,Q04,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T05,,Cần thử nghiệm tối thiểu và kiểm quyền
+K027,Controlled Specular,P,Q04,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T05,,Cần thử nghiệm tối thiểu và kiểm quyền
+K028,Subsurface Scattering,H,Q04,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T05,,Cần thử nghiệm tối thiểu và kiểm quyền
+K029,Fresnel Response,H,Q04,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T05,,Cần thử nghiệm tối thiểu và kiểm quyền
+K030,Procedural Color Variation,H,Q04,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T05,,Cần thử nghiệm tối thiểu và kiểm quyền
+K031,Material Layering,H,Q04,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T05,,Cần thử nghiệm tối thiểu và kiểm quyền
+K032,UV & Texture Baking,H,Q04,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T05,,Cần thử nghiệm tối thiểu và kiểm quyền
+K033,Animation Blending,D,Q05,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T02 T03,,Cần thử nghiệm tối thiểu và kiểm quyền
+K034,Additive Animation,D,Q05,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T02 T03,,Cần thử nghiệm tối thiểu và kiểm quyền
+K035,Inverse Kinematics,D,Q05,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T02 T03,,Cần thử nghiệm tối thiểu và kiểm quyền
+K036,Prop Constraint Switching,H,Q05,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T02 T03,,Cần thử nghiệm tối thiểu và kiểm quyền
+K037,Gaze Targeting,H,Q05,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T02 T03,,Cần thử nghiệm tối thiểu và kiểm quyền
+K038,Anticipation Curves,H,Q05,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T02 T03,,Cần thử nghiệm tối thiểu và kiểm quyền
+K039,Secondary Motion,P,Q05,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T02 T03,,Cần thử nghiệm tối thiểu và kiểm quyền
+K040,Contact-aware Locomotion,H,Q05,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T02 T03,,Cần thử nghiệm tối thiểu và kiểm quyền
+K041,Semantic Part Hierarchy,H,Q06,P0,components/cutaway.py,FIXTURE_ONLY,cutaway,NOT_REVIEWED,UNPROVEN,UNPROVEN,T06,Vòng và trục là con của piston,Đối chiếu frame và đo theo T
+K042,Parametric Geometry,H,Q06,P0,components/cutaway.py,FIXTURE_ONLY,cutaway,NOT_REVIEWED,UNPROVEN,UNPROVEN,T06,Bán kính và chiều dày truyền vào cylinder,Đối chiếu frame và đo theo T
+K043,Kinematic Chain,H,Q06,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T06,,Cần thử nghiệm tối thiểu và kiểm quyền
+K044,Joint Constraints,H,Q06,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T06,,Cần thử nghiệm tối thiểu và kiểm quyền
+K045,Mechanism State Machine,H,Q06,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T06,,Cần thử nghiệm tối thiểu và kiểm quyền
+K046,Procedural Motion,P,Q06,P0,components/stage.py,FIXTURE_ONLY,demo,NOT_REVIEWED,UNPROVEN,UNPROVEN,T06,Hàm pose và chuyển động tuần hoàn,Đối chiếu frame và đo theo T
+K047,Equation-driven Animation,H,Q06,P0,components/cutaway.py,FIXTURE_ONLY,cutaway,NOT_REVIEWED,UNPROVEN,UNPROVEN,T06,"Cosine điều khiển hành trình, không phải mô hình lực",Đối chiếu frame và đo theo T
+K048,Baked Simulation,D,Q06,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T06,,Cần thử nghiệm tối thiểu và kiểm quyền
+K049,Animated Clipping Plane,D,Q07,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T07 T08,,Cần thử nghiệm tối thiểu và kiểm quyền
+K050,Stencil Section Capping,D,Q07,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T07 T08,,Cần thử nghiệm tối thiểu và kiểm quyền
+K051,Boolean Sectioning,D,Q07,P0,components/cutaway.py,FIXTURE_ONLY,cutaway,NOT_REVIEWED,UNPROVEN,UNPROVEN,T07 T08,Boolean DIFFERENCE trên ống và lỗ dẫn,Đối chiếu frame và đo theo T
+K052,Nested Shell Geometry,H,Q07,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T07 T08,,Cần thử nghiệm tối thiểu và kiểm quyền
+K053,Selective Transparency,H,Q07,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T07 T08,,Cần thử nghiệm tối thiểu và kiểm quyền
+K054,Exploded Assembly,H,Q07,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T07 T08,,Cần thử nghiệm tối thiểu và kiểm quyền
+K055,Mechanism State Preservation,H,Q07,P0,components/cutaway.py,FIXTURE_ONLY,cutaway,NOT_REVIEWED,UNPROVEN,UNPROVEN,T07 T08,Pha piston độc lập với mức mở,Đối chiếu frame và đo theo T
+K056,Reversible Cutaway,H,Q07,P0,components/cutaway.py,FIXTURE_ONLY,cutaway,NOT_REVIEWED,UNPROVEN,UNPROVEN,T07 T08,"Đảo chiều dao cắt, thời gian vẫn tiến",Đối chiếu frame và đo theo T
+K057,Molecular Data Import,D,Q08,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T09,,Cần thử nghiệm tối thiểu và kiểm quyền
+K058,Molecular Surface Generation,D,Q08,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T09,,Cần thử nghiệm tối thiểu và kiểm quyền
+K059,Cellular Packing,D,Q08,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T09,,Cần thử nghiệm tối thiểu và kiểm quyền
+K060,Brownian Motion,P,Q08,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T09,,Cần thử nghiệm tối thiểu và kiểm quyền
+K061,Diffusion Animation,H,Q08,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T09,,Cần thử nghiệm tối thiểu và kiểm quyền
+K062,Membrane Deformation,H,Q08,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T09,,Cần thử nghiệm tối thiểu và kiểm quyền
+K063,Binding State Animation,H,Q08,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T09,,Cần thử nghiệm tối thiểu và kiểm quyền
+K064,Multi-scale Geometry,H,Q08,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T09,,Cần thử nghiệm tối thiểu và kiểm quyền
+K065,Color Scripting,P,Q09,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T14,,Cần thử nghiệm tối thiểu và kiểm quyền
+K066,Shot-specific Lighting,P,Q09,P1,adapters/blender/render.py,FIXTURE_ONLY,cutaway,NOT_REVIEWED,UNPROVEN,UNPROVEN,T14,"Đèn bù mặt cắt theo asset, năng lượng key theo shot",Đối chiếu frame và đo theo T
+K067,Eye Light Control,P,Q09,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T14,,Cần thử nghiệm tối thiểu và kiểm quyền
+K068,Contact Shadowing,H,Q09,P1,adapters/blender/render.py,FIXTURE_ONLY,cutaway,NOT_REVIEWED,UNPROVEN,UNPROVEN,T14,"Bóng từ Cycles, chưa có điều khiển bóng tiếp xúc riêng",Đối chiếu frame và đo theo T
+K069,Camera Spline,H,Q09,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T14,,Cần thử nghiệm tối thiểu và kiểm quyền
+K070,Focus Pull,H,Q09,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T14,,Cần thử nghiệm tối thiểu và kiểm quyền
+K071,Foreground Parallax,H,Q09,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T14,,Cần thử nghiệm tối thiểu và kiểm quyền
+K072,Light Continuity Mapping,P,Q09,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T14,,Cần thử nghiệm tối thiểu và kiểm quyền
+K073,Vector Field Visualization,D,Q10,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T13,,Cần thử nghiệm tối thiểu và kiểm quyền
+K074,Streamline Integration,D,Q10,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T13,,Cần thử nghiệm tối thiểu và kiểm quyền
+K075,Particle Advection,H,Q10,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T13,,Cần thử nghiệm tối thiểu và kiểm quyền
+K076,Scalar Field Mapping,H,Q10,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T13,,Cần thử nghiệm tối thiểu và kiểm quyền
+K077,Isosurface Visualization,H,Q10,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T13,,Cần thử nghiệm tối thiểu và kiểm quyền
+K078,Wave Propagation,H,Q10,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T13,,Cần thử nghiệm tối thiểu và kiểm quyền
+K079,Density Visualization,D,Q10,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T13,,Cần thử nghiệm tối thiểu và kiểm quyền
+K080,Causal Highlighting,H,Q10,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T13,,Cần thử nghiệm tối thiểu và kiểm quyền
+K081,Render Target Portal,D,Q11,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T10 T11 T12,,Cần thử nghiệm tối thiểu và kiểm quyền
+K082,Stencil Aperture,D,Q11,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T10 T11 T12,,Cần thử nghiệm tối thiểu và kiểm quyền
+K083,Oblique Near-plane Clipping,D,Q11,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T10 T11 T12,,Cần thử nghiệm tối thiểu và kiểm quyền
+K084,Camera Transform Matching,H,Q11,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T10 T11 T12,,Cần thử nghiệm tối thiểu và kiểm quyền
+K085,Semantic Scale Handoff,H,Q11,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T10 T11 T12,,Cần thử nghiệm tối thiểu và kiểm quyền
+K086,Screen-space Anchor,H,Q11,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T10 T11 T12,,Cần thử nghiệm tối thiểu và kiểm quyền
+K087,Synchronized Scene Cloning,H,Q11,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T10 T11 T12,,Cần thử nghiệm tối thiểu và kiểm quyền
+K088,Reversible Transition State,H,Q11,P0,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T10 T11 T12,,Cần thử nghiệm tối thiểu và kiểm quyền
+K089,Multi-pass Rendering,P,Q12,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T14 T15 T16,,Cần thử nghiệm tối thiểu và kiểm quyền
+K090,Depth-aware Compositing,H,Q12,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T14 T15 T16,,Cần thử nghiệm tối thiểu và kiểm quyền
+K091,Temporal Anti-aliasing,H,Q12,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T14 T15 T16,,Cần thử nghiệm tối thiểu và kiểm quyền
+K092,Motion Blur,H,Q12,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T14 T15 T16,,Cần thử nghiệm tối thiểu và kiểm quyền
+K093,Color Management,H,Q12,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T14 T15 T16,,Cần thử nghiệm tối thiểu và kiểm quyền
+K094,Frame-locked Audio,H,Q12,P1,engine/pipeline.py,FIXTURE_ONLY,demo,NOT_REVIEWED,UNPROVEN,UNPROVEN,T14 T15 T16,"adelay theo 48000 mẫu/giây, chưa đo transient đầu ra",Đối chiếu frame và đo theo T
+K095,Foley Layering,H,Q12,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T14 T15 T16,,Cần thử nghiệm tối thiểu và kiểm quyền
+K096,Attention-driven Editing,H,Q12,P1,NOT_FOUND,NOT_BOUND,NOT_RUN,NOT_REVIEWED,UNPROVEN,UNPROVEN,T14 T15 T16,,Cần thử nghiệm tối thiểu và kiểm quyền

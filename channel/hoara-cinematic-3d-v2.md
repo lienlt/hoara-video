@@ -1,10 +1,10 @@
 # HÓA RA · Production Spec V2.0 · Cinematic Stylized 3D
 
-Chuẩn cho tập mới và audit theo V2.0. Phạm vi DESIGN_ONLY. Giữ lịch sử, quyền và phê duyệt đúng phiên bản. Bản 2D-LOCKED, LIÊN, bộ năm PNG, mặt cắt SVG và zoom kính 24 frame chỉ dùng khi tái lập dự án cũ. Tập mới không phụ thuộc các tài sản đó. Khi có xung đột về dựng hình hoặc casting, dùng V2.0. Giữ nguyên Claim Ledger, Human Gate, Asset Gate và ranh giới thực thi.
+Chuẩn cho tập mới và audit theo V2.0. Phạm vi DESIGN_ONLY. Giữ lịch sử, quyền và phê duyệt đúng phiên bản. Tập mới sử dụng duy nhất tuyến 3D. Khi có xung đột về dựng hình hoặc casting, dùng V2.0. Giữ nguyên Claim Ledger, Human Gate, Asset Gate và ranh giới thực thi.
 
 ## Định hướng nghệ thuật
 
-Hoạt hình 3D cách điệu, hình khối mềm, vật liệu có chiều sâu, ánh sáng ấm – lạnh và viền sáng dịu. Giữ navy, ivory, sage và amber, motif âm thanh HÓA RA và giọng kể vi-VN ổn định toàn kênh. Tạo cảm giác không gian bằng tiền cảnh, chủ thể, hậu cảnh và bóng tiếp xúc. Chỉ thêm chuyển động môi trường khi có nguyên nhân. Không dùng SVG trong luồng dựng mới. Nhãn và phụ đề dùng chữ Blender hoặc hậu kỳ FFmpeg.
+Hoạt hình 3D cách điệu, hình khối mềm, vật liệu có chiều sâu, ánh sáng ấm – lạnh và viền sáng dịu. Giữ navy, ivory, sage và amber, motif âm thanh HÓA RA và giọng kể vi-VN ổn định toàn kênh. Tạo cảm giác không gian bằng tiền cảnh, chủ thể, hậu cảnh và bóng tiếp xúc. Chỉ thêm chuyển động môi trường khi có nguyên nhân. Nhãn và phụ đề dùng chữ Blender hoặc hậu kỳ FFmpeg.
 
 ## Tám tiêu chí
 
@@ -69,3 +69,7 @@ Trả lời câu hỏi mở, không ép tương tác. Nếu hỏi thuật ngữ,
 ## Ví dụ H01
 
 Một nhà thiết kế dừng tay trên bàn phím, nheo mắt và thử thay đổi độ sáng. Từ phản chiếu màn hình chuyển vào mặt cắt giác mạc. Hai mắt mô phỏng có cùng độ sáng và mức khép, chỉ khác nhịp chớp. Không gán tần suất giả. Trở về cửa sổ khi nhân vật nghỉ mắt. Đây là lựa chọn riêng của tập.
+
+## Living Cutaway 3D
+
+Đọc [G02–G04](intelligence/README.md). Ưu tiên F03. Định danh bộ phận, tách điều khiển mặt cắt khỏi thời gian vận hành. Nếu chọn F04 Lens Portal thì dùng đúng 24 frame, giữ neo và hỗ trợ chiều về. Khi dùng F05, chỉ thay một biến. Ghi ID kỹ thuật và trạng thái G04 vào hợp đồng shot. P, D, H là phân loại đầu vào. Đòi hỏi bằng chứng riêng trước khi công nhận chất lượng hoặc khả năng tái sử dụng.

@@ -1,4 +1,5 @@
 {
+  "sleeve": {"status":"TEST_FIXTURE","actions":["reveal"],"version":1,"source":"components/cutaway.py"},
   "toy": {
     "status": "TEST_FIXTURE",
     "actions": [

@@ -3,6 +3,6 @@ hoara đọc spec và gọi engine/compiler.py để kiểm schema, context, ass
 
 Bộ điều phối chạy tuần tự trong một tiến trình. Không chạy hai job cùng thư mục đầu ra. Bộ nhớ đệm theo shot chưa dùng chung giữa các tập. Không có dịch vụ cloud hoặc hàng đợi phân tán.
 
-## Luồng 2D của LIÊN
+## Kết xuất 3D
 
-Đối số editorial trên CLI đi thẳng vào engine/editorial.py. Registry ảnh riêng nằm ở editorial/episode.json. Trình dựng kiểm SHA-256 của năm PNG trước khi gọi Remotion. W02, W04 và Dual2D dùng chung timeline React ở editorial/index.jsx. Xuất qua bộ QA FFmpeg. Các đường dẫn episodes/demo và episodes/reuse giữ bộ thử cũ riêng biệt.
+Cảnh Blender Cycles dùng ánh chính ấm và viền lạnh, camera trực giao và 30 fps. FFmpeg ghép lời, âm thanh và tiêu đề hậu kỳ. Xem [đặc tả kênh](../channel/README.md).

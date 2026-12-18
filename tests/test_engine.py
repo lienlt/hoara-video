@@ -23,8 +23,8 @@ class Engine(unittest.TestCase):
 
     def test_ir(self):
         ir = self.compile()
-        self.assertEqual(ir["shots"][1]["start"], 18)
-        self.assertEqual(ir["frames"], 36)
+        self.assertEqual(ir["shots"][1]["start"], 45)
+        self.assertEqual(ir["frames"], 90)
 
     def test_t12(self):
         self.spec["shots"][0]["asset"] = "missing"
@@ -32,7 +32,7 @@ class Engine(unittest.TestCase):
             self.compile()
 
     def test_t13(self):
-        self.spec["audio"][0]["frame"] = 36
+        self.spec["audio"][0]["frame"] = 90
         with self.assertRaisesRegex(ValueError, "outside timeline"):
             self.compile()
 

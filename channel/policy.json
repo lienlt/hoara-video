@@ -1,7 +1,7 @@
 {
   "id": "HOARA-CHANNEL-SPEC-v2.0-CINEMATIC-3D",
   "source": "hoara-cinematic-3d-v2.md",
-  "sha256": "38803b162829880a6b56f4cbce0754a741c28ce79b88fa7cbcdc38c2b908deea",
+  "sha256": "68d5874a11231fd6f774b0f6992598fdddbb374ca304eb90188223fcae358c8b",
   "status": "CHANNEL_SPEC_LOCKED",
   "scope": "DESIGN_ONLY",
   "renderer": "Blender Python (bpy)",
@@ -101,5 +101,14 @@
     "keyframe_review",
     "motion_preview_review",
     "AG06"
-  ]
+  ],
+  "render_dimension": "3D",
+  "look": "Living Cutaway 3D",
+  "intelligence": "intelligence/README.md",
+  "lens_portal": {
+    "formula": "F04",
+    "frames": 24,
+    "reversible": true,
+    "required_for_all_shots": false
+  }
 }
